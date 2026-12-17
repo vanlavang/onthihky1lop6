@@ -4,14 +4,14 @@ window.TOBE_EXERCISES = [
     "title": "BÀI 1: TRẮC NGHIỆM LƯỢNG TỪ THƯỜNG GẶP",
     "shortTitle": "Bài 1: Trắc nghiệm Lượng từ",
     "rule": "many / a few + N đếm được số nhiều | much / a little + N không đếm được | some (khẳng định/mời) / any (phủ định/hỏi) + N số nhiều hoặc không đếm được.",
-    "image": "images/B1_Q01.jpg",
+    "image": "images/sunny_beach_park.jpg",
     "questions": [
       {
         "id": "B1_Q01",
         "type": "mc",
         "q": "We can see __________ small islands near the coast from the boat.",
         "speakQ": "We can see some small islands near the coast from the boat.",
-        "image": "images/B1_Q01.jpg",
+        "image": "images/sunny_beach_park.jpg",
         "opts": [
           [
             "A",
@@ -45,7 +45,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "The __________ around the waterfall is beautiful, but we cannot count it as separate items.",
         "speakQ": "The scenery around the waterfall is beautiful, but we cannot count it as separate items.",
-        "image": "images/B1_Q02.jpg",
+        "image": "images/waterfall_cave.jpg",
         "opts": [
           [
             "A",
@@ -79,7 +79,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "The map shows more than fifty caves, so there are __________ caves in this area.",
         "speakQ": "The map shows more than fifty caves, so there are many caves in this area.",
-        "image": "images/B1_Q03.jpg",
+        "image": "images/waterfall_cave.jpg",
         "opts": [
           [
             "A",
@@ -113,7 +113,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Only __________ water remains in the bottle - enough for one short drink.",
         "speakQ": "Only a little water remains in the bottle, enough for one short drink.",
-        "image": "images/B1_Q04.jpg",
+        "image": "images/river_picnic.jpg",
         "opts": [
           [
             "A",
@@ -147,7 +147,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "The guide asks only __________ questions before the walk - just two about safety.",
         "speakQ": "The guide asks only a few questions before the walk, just two about safety.",
-        "image": "images/B1_Q05.jpg",
+        "image": "images/waterfall_cave.jpg",
         "opts": [
           [
             "A",
@@ -181,7 +181,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "We don't have __________ time before the boat leaves, so please be quick.",
         "speakQ": "We don't have much time before the boat leaves, so please be quick.",
-        "image": "images/B1_Q06.jpg",
+        "image": "images/evening_walk.jpg",
         "opts": [
           [
             "A",
@@ -215,7 +215,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "The bay has __________ small islands, and a one-day trip cannot visit all of them.",
         "speakQ": "The bay has many small islands, and a one-day trip cannot visit all of them.",
-        "image": "images/B1_Q07.jpg",
+        "image": "images/sunny_beach_park.jpg",
         "opts": [
           [
             "A",
@@ -249,7 +249,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "We still have __________ time at the viewpoint - about ten minutes.",
         "speakQ": "We still have a little time at the viewpoint, about ten minutes.",
-        "image": "images/B1_Q08.jpg",
+        "image": "images/taking_photos.jpg",
         "opts": [
           [
             "A",
@@ -283,7 +283,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "How __________ islands can visitors see from this viewpoint?",
         "speakQ": "How many islands can visitors see from this viewpoint?",
-        "image": "images/B1_Q09.jpg",
+        "image": "images/taking_photos.jpg",
         "opts": [
           [
             "A",
@@ -317,7 +317,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "How __________ water should each visitor bring for the walk?",
         "speakQ": "How much water should each visitor bring for the walk?",
-        "image": "images/B1_Q10.jpg",
+        "image": "images/river_picnic.jpg",
         "opts": [
           [
             "A",
@@ -351,7 +351,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "The boat leaves in two minutes, so we have __________ time to buy anything else.",
         "speakQ": "The boat leaves in two minutes, so we have little time to buy anything else.",
-        "image": "images/B1_Q11.jpg",
+        "image": "images/evening_walk.jpg",
         "opts": [
           [
             "A",
@@ -385,7 +385,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "There is only __________ water at the small rest point, so each student should carry a bottle.",
         "speakQ": "There is only a little water at the small rest point, so each student should carry a bottle.",
-        "image": "images/B1_Q12.jpg",
+        "image": "images/river_picnic.jpg",
         "opts": [
           [
             "A",
@@ -419,7 +419,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Only __________ students are absent today.",
         "speakQ": "Only a few students are absent today.",
-        "image": "images/B1_Q13.jpg",
+        "image": "images/classroom.jpg",
         "opts": [
           [
             "A",
@@ -453,7 +453,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Only __________ students in our class wear glasses; most of us do not.",
         "speakQ": "Only a few students in our class wear glasses; most of us do not.",
-        "image": "images/B1_Q14.jpg",
+        "image": "images/glasses_class.jpg",
         "opts": [
           [
             "A",
@@ -487,7 +487,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "There is __________ special food on the table for our relatives.",
         "speakQ": "There is some special food on the table for our relatives.",
-        "image": "images/B1_Q15.jpg",
+        "image": "images/family_dinner.jpg",
         "opts": [
           [
             "A",
@@ -521,7 +521,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Are there __________ peach flowers in the living room?",
         "speakQ": "Are there any peach flowers in the living room?",
-        "image": "images/B1_Q16.jpg",
+        "image": "images/grandparents.jpg",
         "opts": [
           [
             "A",
@@ -555,7 +555,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "I can’t find __________ red envelopes in this box.",
         "speakQ": "I can't find any red envelopes in this box.",
-        "image": "images/B1_Q17.jpg",
+        "image": "images/red_envelopes.jpg",
         "opts": [
           [
             "A",
@@ -589,7 +589,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Can I have __________ coloured paper for my Tet card, please?",
         "speakQ": "Can I have some coloured paper for my Tet card, please?",
-        "image": "images/B1_Q18.jpg",
+        "image": "images/homework.jpg",
         "opts": [
           [
             "A",
@@ -623,7 +623,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "We do not have __________ peach flowers this year.",
         "speakQ": "We do not have any peach flowers this year.",
-        "image": "images/B1_Q19.jpg",
+        "image": "images/grandparents.jpg",
         "opts": [
           [
             "A",
@@ -659,14 +659,14 @@ window.TOBE_EXERCISES = [
     "title": "BÀI 2: HÒA HỢP ĐỘNG TỪ & DỰNG CÂU VỚI LƯỢNG TỪ",
     "shortTitle": "Bài 2: Hòa hợp động từ & Dựng câu",
     "rule": "There is + a little + N không đếm được | There are + a few + N đếm được số nhiều.",
-    "image": "images/B2_Q01.jpg",
+    "image": "images/river_picnic.jpg",
     "questions": [
       {
         "id": "B2_Q01",
         "type": "mc",
         "q": "There __________ a little water left in the bottle.",
         "speakQ": "There is a little water left in the bottle.",
-        "image": "images/B2_Q01.jpg",
+        "image": "images/river_picnic.jpg",
         "opts": [
           [
             "A",
@@ -700,7 +700,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "There __________ a few boats near the island this morning.",
         "speakQ": "There are a few boats near the island this morning.",
-        "image": "images/B2_Q02.jpg",
+        "image": "images/sunny_beach_park.jpg",
         "opts": [
           [
             "A",
@@ -734,7 +734,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "there / be / a few / visitors / at / the viewpoint / .",
         "speakQ": "There are a few visitors at the viewpoint.",
-        "image": "images/B2_Q03.jpg",
+        "image": "images/taking_photos.jpg",
         "opts": [
           [
             "A",
@@ -770,7 +770,7 @@ window.TOBE_EXERCISES = [
     "title": "BÀI 3: VIẾT LẠI CÂU DÙNG A LITTLE / A FEW",
     "shortTitle": "Bài 3: Viết lại câu",
     "rule": "a small amount of + N không đếm được = a little + N | a small number of + N số nhiều = a few + N.",
-    "image": "images/B3_Q01.jpg",
+    "image": "images/evening_walk.jpg",
     "questions": [
       {
         "id": "B3_Q01",
@@ -785,7 +785,7 @@ window.TOBE_EXERCISES = [
           "we have a little time"
         ],
         "speakQ": "Only a small amount of time remains.",
-        "image": "images/B3_Q01.jpg",
+        "image": "images/evening_walk.jpg",
         "exp": "“a small amount of time” = “a little time”: We have a little time left.",
         "audioQ": "audio/questions/B3_Q01.mp3",
         "audioAns": "audio/sentences/B3_Q01_ans.mp3"
@@ -801,7 +801,7 @@ window.TOBE_EXERCISES = [
           "boats here"
         ],
         "speakQ": "There are only a small number of boats here.",
-        "image": "images/B3_Q02.jpg",
+        "image": "images/river_picnic.jpg",
         "exp": "“a small number of boats” = “a few boats”: There are only a few boats here.",
         "audioQ": "audio/questions/B3_Q02.mp3",
         "audioAns": "audio/sentences/B3_Q02_ans.mp3"
@@ -813,7 +813,7 @@ window.TOBE_EXERCISES = [
     "title": "BÀI 4: SẮP XẾP TỪ THÀNH CÂU HOÀN CHỈNH",
     "shortTitle": "Bài 4: Sắp xếp từ thành câu",
     "rule": "How much + N không đếm được + do/does + S + V? | There are + a few + N số nhiều | Are there + any + N số nhiều?",
-    "image": "images/B4_Q01.jpg",
+    "image": "images/waterfall_cave.jpg",
     "questions": [
       {
         "id": "B4_Q01",
@@ -830,7 +830,7 @@ window.TOBE_EXERCISES = [
         "punct": "?",
         "answerSentence": "How much water do we have?",
         "speakQ": "How much water do we have?",
-        "image": "images/B4_Q01.jpg",
+        "image": "images/river_picnic.jpg",
         "exp": "How much + water + do + we + have?",
         "audioQ": "audio/questions/B4_Q01.mp3",
         "audioAns": "audio/sentences/B4_Q01_ans.mp3",
@@ -859,7 +859,7 @@ window.TOBE_EXERCISES = [
         "punct": ".",
         "answerSentence": "There are a few islands near the coast.",
         "speakQ": "There are a few islands near the coast.",
-        "image": "images/B4_Q02.jpg",
+        "image": "images/sunny_beach_park.jpg",
         "exp": "There are + a few islands + near the coast.",
         "audioQ": "audio/questions/B4_Q02.mp3",
         "audioAns": "audio/sentences/B4_Q02_ans.mp3",
@@ -887,7 +887,7 @@ window.TOBE_EXERCISES = [
         "punct": "?",
         "answerSentence": "Are there any fireworks tonight?",
         "speakQ": "Are there any fireworks tonight?",
-        "image": "images/B4_Q03.jpg",
+        "image": "images/river_picnic.jpg",
         "exp": "Are there + any fireworks + tonight?",
         "audioQ": "audio/questions/B4_Q03.mp3",
         "audioAns": "audio/sentences/B4_Q03_ans.mp3",
