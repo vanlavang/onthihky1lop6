@@ -113,7 +113,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "This is my __________ bedroom.",
         "speakQ": "This is my sister's bedroom.",
-        "image": "images/B1_Q04.jpg",
+        "image": "images/bedroom.jpg",
         "opts": [
           [
             "A",
@@ -147,7 +147,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "That is __________ new desk.",
         "speakQ": "That is Nam's new desk.",
-        "image": "images/B1_Q05.jpg",
+        "image": "images/homework.jpg",
         "opts": [
           [
             "A",
@@ -181,7 +181,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "My __________ room is next to the kitchen.",
         "speakQ": "My parents' room is next to the kitchen.",
-        "image": "images/B1_Q06.jpg",
+        "image": "images/family_dinner.jpg",
         "opts": [
           [
             "A",
@@ -353,14 +353,14 @@ window.TOBE_EXERCISES = [
     "title": "BÀI 2: CHỌN CÂU ĐỒNG NGHĨA / DỰNG CÂU TỪ GỢI Ý",
     "shortTitle": "Bài 2: Đồng nghĩa & Dựng câu",
     "rule": "Sở hữu cách (N’s / N’) tương đương với cấu trúc “belong to + người sở hữu”.",
-    "image": "images/B2_Q01.jpg",
+    "image": "images/bedroom.jpg",
     "questions": [
       {
         "id": "B2_Q01",
         "type": "mc",
         "q": "This is my parents' room.",
         "speakQ": "This is my parents' room.",
-        "image": "images/B2_Q01.jpg",
+        "image": "images/bedroom.jpg",
         "opts": [
           [
             "A",
@@ -394,7 +394,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "this / be / Lan / bedroom / ?",
         "speakQ": "Is this Lan's bedroom?",
-        "image": "images/B2_Q02.jpg",
+        "image": "images/bedroom.jpg",
         "opts": [
           [
             "A",
@@ -462,7 +462,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "The toys belong to the children.",
         "speakQ": "The toys belong to the children.",
-        "image": "images/B2_Q04.jpg",
+        "image": "images/children_toys_room.jpg",
         "opts": [
           [
             "A",
@@ -496,7 +496,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "that / be / my / sister / bicycle / .",
         "speakQ": "That is my sister's bicycle.",
-        "image": "images/B2_Q05.jpg",
+        "image": "images/bicycle_doorway.jpg",
         "opts": [
           [
             "A",
@@ -530,7 +530,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "This house belongs to my grandparents.",
         "speakQ": "This house belongs to my grandparents.",
-        "image": "images/B2_Q06.jpg",
+        "image": "images/grandparents.jpg",
         "opts": [
           [
             "A",
@@ -564,7 +564,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "where / be / Nam / school bag / ?",
         "speakQ": "Where is Nam's school bag?",
-        "image": "images/B2_Q07.jpg",
+        "image": "images/homework.jpg",
         "opts": [
           [
             "A",
@@ -598,7 +598,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "These books belong to the students.",
         "speakQ": "These books belong to the students.",
-        "image": "images/B2_Q08.jpg",
+        "image": "images/homework.jpg",
         "opts": [
           [
             "A",
@@ -632,7 +632,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Phong / room / be / next to / living room / .",
         "speakQ": "Phong's room is next to the living room.",
-        "image": "images/B2_Q09.jpg",
+        "image": "images/watch_tv.jpg",
         "opts": [
           [
             "A",
@@ -666,7 +666,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "This is my teacher’s desk.",
         "speakQ": "This is my teacher's desk.",
-        "image": "images/B2_Q10.jpg",
+        "image": "images/homework.jpg",
         "opts": [
           [
             "A",
@@ -731,7 +731,7 @@ window.TOBE_EXERCISES = [
           "this is lan's room"
         ],
         "speakQ": "This is Lan's room. She loves blue.",
-        "image": "images/B3_Q02.jpg",
+        "image": "images/bedroom.jpg",
         "exp": "Tên riêng số ít “Lan” thêm ’s: Lan’s.",
         "audioQ": "audio/questions/B3_Q02.mp3",
         "audioAns": "audio/sentences/B3_Q02_ans.mp3"
@@ -747,7 +747,7 @@ window.TOBE_EXERCISES = [
           "these are the children's toys in the living room"
         ],
         "speakQ": "These are the children's toys in the living room.",
-        "image": "images/B3_Q03.jpg",
+        "image": "images/children_toys_room.jpg",
         "exp": "“children” là danh từ số nhiều không có -s nên thêm ’s: children’s.",
         "audioQ": "audio/questions/B3_Q03.mp3",
         "audioAns": "audio/sentences/B3_Q03_ans.mp3"
@@ -763,7 +763,7 @@ window.TOBE_EXERCISES = [
           "that is my grandparents' house in the country"
         ],
         "speakQ": "That is my grandparents' house in the country.",
-        "image": "images/B3_Q04.jpg",
+        "image": "images/grandparents.jpg",
         "exp": "Ông bà là số nhiều “grandparents” kết thúc bằng -s nên chỉ thêm dấu nháy: grandparents’.",
         "audioQ": "audio/questions/B3_Q04.mp3",
         "audioAns": "audio/sentences/B3_Q04_ans.mp3"
@@ -779,7 +779,7 @@ window.TOBE_EXERCISES = [
           "the cat is sleeping on my brother's bed"
         ],
         "speakQ": "The cat is sleeping on my brother's bed.",
-        "image": "images/B3_Q05.jpg",
+        "image": "images/bedroom.jpg",
         "exp": "Danh từ số ít “brother” thêm ’s: brother’s.",
         "audioQ": "audio/questions/B3_Q05.mp3",
         "audioAns": "audio/sentences/B3_Q05_ans.mp3"
@@ -795,7 +795,7 @@ window.TOBE_EXERCISES = [
           "the students' bags are on the table"
         ],
         "speakQ": "The students' bags are on the table.",
-        "image": "images/B3_Q06.jpg",
+        "image": "images/homework.jpg",
         "exp": "“students” là danh từ số nhiều kết thúc bằng -s nên thêm dấu nháy: students’.",
         "audioQ": "audio/questions/B3_Q06.mp3",
         "audioAns": "audio/sentences/B3_Q06_ans.mp3"
@@ -811,7 +811,7 @@ window.TOBE_EXERCISES = [
           "the women's clothes are in that wardrobe"
         ],
         "speakQ": "The women's clothes are in that wardrobe.",
-        "image": "images/B3_Q07.jpg",
+        "image": "images/bedroom.jpg",
         "exp": "“women” là danh từ số nhiều không có -s nên thêm ’s: women’s.",
         "audioQ": "audio/questions/B3_Q07.mp3",
         "audioAns": "audio/sentences/B3_Q07_ans.mp3"
@@ -827,7 +827,7 @@ window.TOBE_EXERCISES = [
           "where is nam's new bicycle"
         ],
         "speakQ": "Where is Nam's new bicycle?",
-        "image": "images/B3_Q08.jpg",
+        "image": "images/bicycle_doorway.jpg",
         "exp": "Tên riêng số ít “Nam” thêm ’s: Nam’s.",
         "audioQ": "audio/questions/B3_Q08.mp3",
         "audioAns": "audio/sentences/B3_Q08_ans.mp3"
@@ -843,7 +843,7 @@ window.TOBE_EXERCISES = [
           "my friends' books are on the desk"
         ],
         "speakQ": "My friends' books are on the desk.",
-        "image": "images/B3_Q09.jpg",
+        "image": "images/homework.jpg",
         "exp": "“friends” là danh từ số nhiều có -s nên thêm dấu nháy: friends’.",
         "audioQ": "audio/questions/B3_Q09.mp3",
         "audioAns": "audio/sentences/B3_Q09_ans.mp3"
@@ -859,7 +859,7 @@ window.TOBE_EXERCISES = [
           "the men's shoes are near the door"
         ],
         "speakQ": "The men's shoes are near the door.",
-        "image": "images/B3_Q10.jpg",
+        "image": "images/bicycle_doorway.jpg",
         "exp": "“men” là danh từ số nhiều không có -s nên thêm ’s: men’s.",
         "audioQ": "audio/questions/B3_Q10.mp3",
         "audioAns": "audio/sentences/B3_Q10_ans.mp3"
@@ -916,7 +916,7 @@ window.TOBE_EXERCISES = [
           "lan's desk"
         ],
         "speakQ": "This desk belongs to Lan.",
-        "image": "images/B4_Q03.jpg",
+        "image": "images/homework.jpg",
         "exp": "Dùng sở hữu cách tên riêng “Lan’s + desk”.",
         "audioQ": "audio/questions/B4_Q03.mp3",
         "audioAns": "audio/sentences/B4_Q03_ans.mp3"
@@ -932,7 +932,7 @@ window.TOBE_EXERCISES = [
           "to mai"
         ],
         "speakQ": "This is Mai's picture.",
-        "image": "images/B4_Q04.jpg",
+        "image": "images/taking_photos.jpg",
         "exp": "Sở hữu cách “Mai’s picture” có thể đổi sang “belongs to Mai”.",
         "audioQ": "audio/questions/B4_Q04.mp3",
         "audioAns": "audio/sentences/B4_Q04_ans.mp3"
@@ -996,7 +996,7 @@ window.TOBE_EXERCISES = [
           "the children's toys"
         ],
         "speakQ": "These toys belong to the children.",
-        "image": "images/B4_Q08.jpg",
+        "image": "images/children_toys_room.jpg",
         "exp": "“children” là danh từ số nhiều không có -s nên dùng sở hữu cách “the children’s toys”.",
         "audioQ": "audio/questions/B4_Q08.mp3",
         "audioAns": "audio/sentences/B4_Q08_ans.mp3"
@@ -1012,7 +1012,7 @@ window.TOBE_EXERCISES = [
           "my grandparents' house"
         ],
         "speakQ": "This house belongs to my grandparents.",
-        "image": "images/B4_Q09.jpg",
+        "image": "images/grandparents.jpg",
         "exp": "“grandparents” là danh từ số nhiều có -s nên dùng “my grandparents’ house”.",
         "audioQ": "audio/questions/B4_Q09.mp3",
         "audioAns": "audio/sentences/B4_Q09_ans.mp3"
@@ -1028,7 +1028,7 @@ window.TOBE_EXERCISES = [
           "lamp is blue"
         ],
         "speakQ": "Nam has a blue lamp.",
-        "image": "images/B4_Q10.jpg",
+        "image": "images/lamp_desk.jpg",
         "exp": "“Nam has a blue lamp” tương đương với “Nam’s lamp is blue”.",
         "audioQ": "audio/questions/B4_Q10.mp3",
         "audioAns": "audio/sentences/B4_Q10_ans.mp3"
@@ -1080,7 +1080,7 @@ window.TOBE_EXERCISES = [
         "punct": ".",
         "answerSentence": "My parents' room is upstairs.",
         "speakQ": "My parents' room is upstairs.",
-        "image": "images/B5_Q02.jpg",
+        "image": "images/bedroom.jpg",
         "exp": "Cụm sở hữu “My parents’ room” làm chủ ngữ, sau đó dùng “is upstairs”.",
         "audioQ": "audio/questions/B5_Q02.mp3",
         "audioAns": "audio/sentences/B5_Q02_ans.mp3",
@@ -1106,7 +1106,7 @@ window.TOBE_EXERCISES = [
         "punct": ".",
         "answerSentence": "This is my sister's bedroom.",
         "speakQ": "This is my sister's bedroom.",
-        "image": "images/B5_Q03.jpg",
+        "image": "images/bedroom.jpg",
         "exp": "Trật tự đúng: “This is + my sister’s bedroom.”",
         "audioQ": "audio/questions/B5_Q03.mp3",
         "audioAns": "audio/sentences/B5_Q03_ans.mp3",
@@ -1132,7 +1132,7 @@ window.TOBE_EXERCISES = [
         "punct": ".",
         "answerSentence": "These are the children's toys.",
         "speakQ": "These are the children's toys.",
-        "image": "images/B5_Q04.jpg",
+        "image": "images/children_toys_room.jpg",
         "exp": "“children’s” là sở hữu cách của danh từ số nhiều không có -s: “These are the children’s toys.”",
         "audioQ": "audio/questions/B5_Q04.mp3",
         "audioAns": "audio/sentences/B5_Q04_ans.mp3",
@@ -1158,7 +1158,7 @@ window.TOBE_EXERCISES = [
         "punct": ".",
         "answerSentence": "That is my grandparents' house.",
         "speakQ": "That is my grandparents' house.",
-        "image": "images/B5_Q05.jpg",
+        "image": "images/grandparents.jpg",
         "exp": "Danh từ số nhiều có -s dùng dấu nháy: “That is my grandparents’ house.”",
         "audioQ": "audio/questions/B5_Q05.mp3",
         "audioAns": "audio/sentences/B5_Q05_ans.mp3",
@@ -1183,7 +1183,7 @@ window.TOBE_EXERCISES = [
         "punct": ".",
         "answerSentence": "Mai's bedroom is small.",
         "speakQ": "Mai's bedroom is small.",
-        "image": "images/B5_Q06.jpg",
+        "image": "images/bedroom.jpg",
         "exp": "Cụm sở hữu “Mai’s bedroom” làm chủ ngữ + “is small”.",
         "audioQ": "audio/questions/B5_Q06.mp3",
         "audioAns": "audio/sentences/B5_Q06_ans.mp3",
@@ -1208,7 +1208,7 @@ window.TOBE_EXERCISES = [
         "punct": ".",
         "answerSentence": "That is Nam's new desk.",
         "speakQ": "That is Nam's new desk.",
-        "image": "images/B5_Q07.jpg",
+        "image": "images/homework.jpg",
         "exp": "Tính từ “new” đứng trước danh từ “desk”: “That is Nam’s new desk.”",
         "audioQ": "audio/questions/B5_Q07.mp3",
         "audioAns": "audio/sentences/B5_Q07_ans.mp3",
@@ -1236,7 +1236,7 @@ window.TOBE_EXERCISES = [
         "punct": ".",
         "answerSentence": "The students' books are on the table.",
         "speakQ": "The students' books are on the table.",
-        "image": "images/B5_Q08.jpg",
+        "image": "images/homework.jpg",
         "exp": "“The students’ books” làm chủ ngữ số nhiều + “are on the table”.",
         "audioQ": "audio/questions/B5_Q08.mp3",
         "audioAns": "audio/sentences/B5_Q08_ans.mp3",
@@ -1262,7 +1262,7 @@ window.TOBE_EXERCISES = [
         "punct": "?",
         "answerSentence": "Is this Lan's bedroom?",
         "speakQ": "Is this Lan's bedroom?",
-        "image": "images/B5_Q09.jpg",
+        "image": "images/bedroom.jpg",
         "exp": "Câu hỏi với động từ to be “Is” đứng đầu câu: “Is this Lan’s bedroom?”.",
         "audioQ": "audio/questions/B5_Q09.mp3",
         "audioAns": "audio/sentences/B5_Q09_ans.mp3",
@@ -1287,7 +1287,7 @@ window.TOBE_EXERCISES = [
         "punct": ".",
         "answerSentence": "My brother's room is upstairs.",
         "speakQ": "My brother's room is upstairs.",
-        "image": "images/B5_Q10.jpg",
+        "image": "images/bedroom.jpg",
         "exp": "Cụm sở hữu “My brother’s room” làm chủ ngữ + “is upstairs”.",
         "audioQ": "audio/questions/B5_Q10.mp3",
         "audioAns": "audio/sentences/B5_Q10_ans.mp3",

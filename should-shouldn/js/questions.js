@@ -4,14 +4,14 @@ window.TOBE_EXERCISES = [
     "title": "BÀI 1: TRẮC NGHIỆM SHOULD / SHOULDN’T",
     "shortTitle": "Bài 1: Trắc nghiệm Should / Shouldn’t",
     "rule": "Khẳng định: S + should + V (nên làm) | Phủ định: S + shouldn’t + V (không nên làm).",
-    "image": "images/B1_Q01.jpg",
+    "image": "images/grandparents.jpg",
     "questions": [
       {
         "id": "B1_Q01",
         "type": "mc",
         "q": "You __________ greet grandparents politely; it is good manners.",
         "speakQ": "You should greet grandparents politely; it is good manners.",
-        "image": "images/B1_Q01.jpg",
+        "image": "images/grandparents.jpg",
         "opts": [
           [
             "A",
@@ -45,7 +45,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "You __________ talk loudly to grandparents; that is rude.",
         "speakQ": "You shouldn't talk loudly to grandparents; that is rude.",
-        "image": "images/B1_Q02.jpg",
+        "image": "images/grandparents.jpg",
         "opts": [
           [
             "A",
@@ -79,7 +79,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "You __________ wear neat clothes when visiting relatives; it is a good idea.",
         "speakQ": "You should wear neat clothes when visiting relatives; it is a good idea.",
-        "image": "images/B1_Q03.jpg",
+        "image": "images/family_dinner.jpg",
         "opts": [
           [
             "A",
@@ -113,7 +113,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Children __________ ask for lucky money; that is not polite.",
         "speakQ": "Children shouldn't ask for lucky money; that is not polite.",
-        "image": "images/B1_Q04.jpg",
+        "image": "images/red_envelopes.jpg",
         "opts": [
           [
             "A",
@@ -147,7 +147,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "You __________ say thank you after receiving lucky money.",
         "speakQ": "You should say thank you after receiving lucky money.",
-        "image": "images/B1_Q05.jpg",
+        "image": "images/red_envelopes.jpg",
         "opts": [
           [
             "A",
@@ -181,7 +181,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "You __________ shout in temples; that is rude.",
         "speakQ": "You shouldn't shout in temples; that is rude.",
-        "image": "images/B1_Q06.jpg",
+        "image": "images/traditional_temple.jpg",
         "opts": [
           [
             "A",
@@ -215,7 +215,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "You __________ help your parents prepare for Tet; be kind.",
         "speakQ": "You should help your parents prepare for Tet; be kind.",
-        "image": "images/B1_Q07.jpg",
+        "image": "images/grandparents.jpg",
         "opts": [
           [
             "A",
@@ -249,7 +249,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "You __________ ask for more lucky money; that’s rude.",
         "speakQ": "You shouldn't ask for more lucky money; that's rude.",
-        "image": "images/B1_Q08.jpg",
+        "image": "images/red_envelopes.jpg",
         "opts": [
           [
             "A",
@@ -283,7 +283,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "We __________ visit our grandparents on the first day of Tet.",
         "speakQ": "We should visit our grandparents on the first day of Tet.",
-        "image": "images/B1_Q09.jpg",
+        "image": "images/grandparents.jpg",
         "opts": [
           [
             "A",
@@ -317,7 +317,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Children __________ play loud music late at night.",
         "speakQ": "Children shouldn't play loud music late at night.",
-        "image": "images/B1_Q10.jpg",
+        "image": "images/piano.jpg",
         "opts": [
           [
             "A",
@@ -351,7 +351,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Children __________ behave politely when they visit older people at Tet.",
         "speakQ": "Children should behave politely when they visit older people at Tet.",
-        "image": "images/B1_Q11.jpg",
+        "image": "images/grandparents.jpg",
         "opts": [
           [
             "A",
@@ -387,14 +387,14 @@ window.TOBE_EXERCISES = [
     "title": "BÀI 2: GIAO TIẾP, CÂU ĐỒNG NGHĨA & DỰNG CÂU",
     "shortTitle": "Bài 2: Giao tiếp & Đồng nghĩa",
     "rule": "Should + S + V? | It is a good idea to V = should + V | shouldn’t = should not = are advised not to V.",
-    "image": "images/B2_Q01.jpg",
+    "image": "images/shopping.jpg",
     "questions": [
       {
         "id": "B2_Q01",
         "type": "mc",
         "q": "Nam: “Should I bring something to the family gathering?” — Hoa: “__________”",
         "speakQ": "Should I bring something to the family gathering? Yes. Some fruit would be nice.",
-        "image": "images/B2_Q01.jpg",
+        "image": "images/shopping.jpg",
         "opts": [
           [
             "A",
@@ -428,7 +428,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Children should greet older relatives politely.",
         "speakQ": "Children should greet older relatives politely.",
-        "image": "images/B2_Q02.jpg",
+        "image": "images/grandparents.jpg",
         "opts": [
           [
             "A",
@@ -462,7 +462,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "You shouldn't make loud noise at the temple.",
         "speakQ": "You shouldn't make loud noise at the temple.",
-        "image": "images/B2_Q03.jpg",
+        "image": "images/traditional_temple.jpg",
         "opts": [
           [
             "A",
@@ -496,7 +496,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "It is a good idea for children to greet older relatives politely at Tet.",
         "speakQ": "It is a good idea for children to greet older relatives politely at Tet.",
-        "image": "images/B2_Q04.jpg",
+        "image": "images/grandparents.jpg",
         "opts": [
           [
             "A",
@@ -530,7 +530,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Children shouldn't ask visitors for lucky money at Tet.",
         "speakQ": "Children shouldn't ask visitors for lucky money at Tet.",
-        "image": "images/B2_Q05.jpg",
+        "image": "images/red_envelopes.jpg",
         "opts": [
           [
             "A",
@@ -564,7 +564,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "children / should / wish / grandparents / good health / .",
         "speakQ": "Children should wish their grandparents good health.",
-        "image": "images/B2_Q06.jpg",
+        "image": "images/grandparents.jpg",
         "opts": [
           [
             "A",
@@ -598,7 +598,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "children / should not / make / noise / temple / .",
         "speakQ": "Children should not make noise at the temple.",
-        "image": "images/B2_Q07.jpg",
+        "image": "images/traditional_temple.jpg",
         "opts": [
           [
             "A",
@@ -634,7 +634,7 @@ window.TOBE_EXERCISES = [
     "title": "BÀI 3: VIẾT LẠI CÂU DÙNG SHOULD / SHOULDN’T",
     "shortTitle": "Bài 3: Viết lại câu",
     "rule": "It is a good idea to V ↔ S + should + V | It is not a good idea to V ↔ S + shouldn’t + V.",
-    "image": "images/B3_Q01.jpg",
+    "image": "images/traditional_temple.jpg",
     "questions": [
       {
         "id": "B3_Q01",
@@ -647,7 +647,7 @@ window.TOBE_EXERCISES = [
           "speak politely when visiting a temple"
         ],
         "speakQ": "It is a good idea to speak politely when visiting a temple.",
-        "image": "images/B3_Q01.jpg",
+        "image": "images/traditional_temple.jpg",
         "exp": "“It is a good idea to...” = “should + V”: You should speak politely when visiting a temple.",
         "audioQ": "audio/questions/B3_Q01.mp3",
         "audioAns": "audio/sentences/B3_Q01_ans.mp3"
@@ -664,7 +664,7 @@ window.TOBE_EXERCISES = [
           "make noise near the library"
         ],
         "speakQ": "It is not a good idea to be noisy near the library.",
-        "image": "images/B3_Q02.jpg",
+        "image": "images/grandparents.jpg",
         "exp": "“It is not a good idea to be noisy” = “shouldn’t make noise”.",
         "audioQ": "audio/questions/B3_Q02.mp3",
         "audioAns": "audio/sentences/B3_Q02_ans.mp3"
@@ -680,7 +680,7 @@ window.TOBE_EXERCISES = [
           "greet their relatives politely at tet"
         ],
         "speakQ": "It is a good idea for children to greet their relatives politely at Tet.",
-        "image": "images/B3_Q03.jpg",
+        "image": "images/grandparents.jpg",
         "exp": "It is a good idea for + O + to V = O + should + V.",
         "audioQ": "audio/questions/B3_Q03.mp3",
         "audioAns": "audio/sentences/B3_Q03_ans.mp3"
@@ -697,7 +697,7 @@ window.TOBE_EXERCISES = [
           "make noise when you visit a temple"
         ],
         "speakQ": "It is not a good idea to make noise when you visit a temple.",
-        "image": "images/B3_Q04.jpg",
+        "image": "images/traditional_temple.jpg",
         "exp": "It is not a good idea to = You shouldn’t + V.",
         "audioQ": "audio/questions/B3_Q04.mp3",
         "audioAns": "audio/sentences/B3_Q04_ans.mp3"
@@ -713,7 +713,7 @@ window.TOBE_EXERCISES = [
           "for children to greet older relatives politely at tet"
         ],
         "speakQ": "Children should greet older relatives politely at Tet.",
-        "image": "images/B3_Q05.jpg",
+        "image": "images/grandparents.jpg",
         "exp": "S + should + V ↔ It is a good idea for + S + to V.",
         "audioQ": "audio/questions/B3_Q05.mp3",
         "audioAns": "audio/sentences/B3_Q05_ans.mp3"
@@ -725,7 +725,7 @@ window.TOBE_EXERCISES = [
     "title": "BÀI 4: SẮP XẾP TỪ THÀNH CÂU HOÀN CHỈNH",
     "shortTitle": "Bài 4: Sắp xếp từ thành câu",
     "rule": "S + should / shouldn’t + V nguyên mẫu + ...",
-    "image": "images/B4_Q01.jpg",
+    "image": "images/grandparents.jpg",
     "questions": [
       {
         "id": "B4_Q01",
@@ -743,7 +743,7 @@ window.TOBE_EXERCISES = [
         "punct": ".",
         "answerSentence": "We should visit our grandparents at Tet.",
         "speakQ": "We should visit our grandparents at Tet.",
-        "image": "images/B4_Q01.jpg",
+        "image": "images/grandparents.jpg",
         "exp": "We + should + visit our grandparents + at Tet.",
         "audioQ": "audio/questions/B4_Q01.mp3",
         "audioAns": "audio/sentences/B4_Q01_ans.mp3",
@@ -773,7 +773,7 @@ window.TOBE_EXERCISES = [
         "punct": ".",
         "answerSentence": "Children shouldn't play loud music at night.",
         "speakQ": "Children shouldn't play loud music at night.",
-        "image": "images/B4_Q02.jpg",
+        "image": "images/piano.jpg",
         "exp": "Children + shouldn’t + play loud music + at night.",
         "audioQ": "audio/questions/B4_Q02.mp3",
         "audioAns": "audio/sentences/B4_Q02_ans.mp3",
@@ -803,7 +803,7 @@ window.TOBE_EXERCISES = [
         "punct": ".",
         "answerSentence": "You should not ask for lucky money.",
         "speakQ": "You should not ask for lucky money.",
-        "image": "images/B4_Q03.jpg",
+        "image": "images/red_envelopes.jpg",
         "exp": "You + should not + ask for lucky money.",
         "audioQ": "audio/questions/B4_Q03.mp3",
         "audioAns": "audio/sentences/B4_Q03_ans.mp3",
@@ -832,7 +832,7 @@ window.TOBE_EXERCISES = [
         "punct": ".",
         "answerSentence": "We should wish grandparents good health.",
         "speakQ": "We should wish grandparents good health.",
-        "image": "images/B4_Q04.jpg",
+        "image": "images/grandparents.jpg",
         "exp": "We + should + wish grandparents + good health.",
         "audioQ": "audio/questions/B4_Q04.mp3",
         "audioAns": "audio/sentences/B4_Q04_ans.mp3",

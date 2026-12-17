@@ -4,14 +4,14 @@ window.TOBE_EXERCISES = [
     "title": "BÀI 1: ĐỐI CHIẾU HIỆN TẠI ĐƠN & HIỆN TẠI TIẾP DIỄN (2 VẾ)",
     "shortTitle": "Bài 1: Đối chiếu 2 vế",
     "rule": "Thói quen thường ngày (often, usually, normally) → Hiện tại đơn | Hành động đang diễn ra/tạm thời (now, today, this week) → Hiện tại tiếp diễn.",
-    "image": "images/B1_Q01.jpg",
+    "image": "images/glasses_class.jpg",
     "questions": [
       {
         "id": "B1_Q01",
         "type": "mc",
         "q": "Mia often __________ glasses, but this week she __________ contact lenses.",
         "speakQ": "Mia often wears glasses, but this week she is wearing contact lenses.",
-        "image": "images/B1_Q01.jpg",
+        "image": "images/glasses_class.jpg",
         "opts": [
           [
             "A",
@@ -45,7 +45,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Tom normally __________ lunch at home, but today he __________ at school.",
         "speakQ": "Tom normally has lunch at home, but today he is eating at school.",
-        "image": "images/B1_Q02.jpg",
+        "image": "images/family_dinner.jpg",
         "opts": [
           [
             "A",
@@ -79,7 +79,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "We often __________ to school, but this morning we __________ the bus.",
         "speakQ": "We often walk to school, but this morning we are taking the bus.",
-        "image": "images/B1_Q03.jpg",
+        "image": "images/school_bus.jpg",
         "opts": [
           [
             "A",
@@ -113,7 +113,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Ben usually __________ early, but this month he __________ up late.",
         "speakQ": "Ben usually gets up early, but this month he is getting up late.",
-        "image": "images/B1_Q04.jpg",
+        "image": "images/homework.jpg",
         "opts": [
           [
             "A",
@@ -147,7 +147,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Dad normally __________ dinner, but Mum __________ tonight.",
         "speakQ": "Dad normally cooks dinner, but Mum is cooking tonight.",
-        "image": "images/B1_Q05.jpg",
+        "image": "images/family_dinner.jpg",
         "opts": [
           [
             "A",
@@ -181,7 +181,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Sara generally __________ jeans, but she __________ a dress today.",
         "speakQ": "Sara generally wears jeans, but she is wearing a dress today.",
-        "image": "images/B1_Q06.jpg",
+        "image": "images/homework.jpg",
         "opts": [
           [
             "A",
@@ -215,7 +215,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Nam usually __________ books at break time, but now he __________ chess.",
         "speakQ": "Nam usually reads books at break time, but now he is playing chess.",
-        "image": "images/B1_Q07.jpg",
+        "image": "images/chess.jpg",
         "opts": [
           [
             "A",
@@ -249,7 +249,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Our teacher often __________ by car, but today she __________ to work.",
         "speakQ": "Our teacher often travels by car, but today she is cycling to work.",
-        "image": "images/B1_Q08.jpg",
+        "image": "images/classroom.jpg",
         "opts": [
           [
             "A",
@@ -283,7 +283,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "The café usually __________ at seven, but this week it __________ at eight.",
         "speakQ": "The cafe usually opens at seven, but this week it is opening at eight.",
-        "image": "images/B1_Q09.jpg",
+        "image": "images/homework.jpg",
         "opts": [
           [
             "A",
@@ -317,7 +317,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "The children often __________ outside, but now they __________ a film.",
         "speakQ": "The children often play outside, but now they are watching a film.",
-        "image": "images/B1_Q10.jpg",
+        "image": "images/watch_tv.jpg",
         "opts": [
           [
             "A",
@@ -351,7 +351,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "My brother usually __________ glasses, but today he __________ contact lenses.",
         "speakQ": "My brother usually wears glasses, but today he is wearing contact lenses.",
-        "image": "images/B1_Q11.jpg",
+        "image": "images/glasses_class.jpg",
         "opts": [
           [
             "A",
@@ -387,14 +387,14 @@ window.TOBE_EXERCISES = [
     "title": "BÀI 2: NHẬN DIỆN HIỆN TẠI ĐƠN HAY HIỆN TẠI TIẾP DIỄN",
     "shortTitle": "Bài 2: Nhận diện thì",
     "rule": "every day/evening/weekend, usually → Hiện tại đơn (Do/Does + S + V?) | now, at the moment, Look!, Listen! → Hiện tại tiếp diễn (Am/Is/Are + S + V-ing?).",
-    "image": "images/B2_Q01.jpg",
+    "image": "images/homework.jpg",
     "questions": [
       {
         "id": "B2_Q01",
         "type": "mc",
         "q": "Look! Anna __________ a birthday card.",
         "speakQ": "Look! Anna is making a birthday card.",
-        "image": "images/B2_Q01.jpg",
+        "image": "images/homework.jpg",
         "opts": [
           [
             "A",
@@ -428,7 +428,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "The boys __________ basketball at the moment.",
         "speakQ": "The boys are playing basketball at the moment.",
-        "image": "images/B2_Q02.jpg",
+        "image": "images/basketball.jpg",
         "opts": [
           [
             "A",
@@ -462,7 +462,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "My sister __________ the piano every evening.",
         "speakQ": "My sister plays the piano every evening.",
-        "image": "images/B2_Q03.jpg",
+        "image": "images/piano.jpg",
         "opts": [
           [
             "A",
@@ -496,7 +496,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "They __________ TV right now; they are doing homework.",
         "speakQ": "They aren't watching TV right now; they are doing homework.",
-        "image": "images/B2_Q04.jpg",
+        "image": "images/watch_tv.jpg",
         "opts": [
           [
             "A",
@@ -530,7 +530,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Linh __________ quiet around new people.",
         "speakQ": "Linh is often quiet around new people.",
-        "image": "images/B2_Q05.jpg",
+        "image": "images/homework.jpg",
         "opts": [
           [
             "A",
@@ -564,7 +564,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Listen! Someone __________ at the door.",
         "speakQ": "Listen! Someone is knocking at the door.",
-        "image": "images/B2_Q06.jpg",
+        "image": "images/bicycle_doorway.jpg",
         "opts": [
           [
             "A",
@@ -598,7 +598,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "My classmates __________ hard for the project this week.",
         "speakQ": "My classmates are working hard for the project this week.",
-        "image": "images/B2_Q07.jpg",
+        "image": "images/classroom.jpg",
         "opts": [
           [
             "A",
@@ -632,7 +632,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "What __________ your brother doing in the kitchen?",
         "speakQ": "What is your brother doing in the kitchen?",
-        "image": "images/B2_Q08.jpg",
+        "image": "images/family_dinner.jpg",
         "opts": [
           [
             "A",
@@ -666,7 +666,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Jack __________ his grandparents every weekend.",
         "speakQ": "Jack visits his grandparents every weekend.",
-        "image": "images/B2_Q09.jpg",
+        "image": "images/grandparents.jpg",
         "opts": [
           [
             "A",
@@ -700,7 +700,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "__________ Mai usually help her mother after dinner?",
         "speakQ": "Does Mai usually help her mother after dinner?",
-        "image": "images/B2_Q10.jpg",
+        "image": "images/family_dinner.jpg",
         "opts": [
           [
             "A",
@@ -734,7 +734,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Every night, Mai __________ a little earlier to prepare.",
         "speakQ": "Every night, Mai studies a little earlier to prepare.",
-        "image": "images/B2_Q11.jpg",
+        "image": "images/evening_walk.jpg",
         "opts": [
           [
             "A",
@@ -768,7 +768,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Minh usually __________ his homework after dinner, not in the morning.",
         "speakQ": "Minh usually does his homework after dinner, not in the morning.",
-        "image": "images/B2_Q12.jpg",
+        "image": "images/family_dinner.jpg",
         "opts": [
           [
             "A",
@@ -802,7 +802,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Today, Lan __________ her desk closer to the window because she wants more light for reading.",
         "speakQ": "Today, Lan is moving her desk closer to the window because she wants more light for reading.",
-        "image": "images/B2_Q13.jpg",
+        "image": "images/homework.jpg",
         "opts": [
           [
             "A",
@@ -836,7 +836,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Right now, volunteers __________ the activity cards near the library.",
         "speakQ": "Right now, volunteers are preparing the activity cards near the library.",
-        "image": "images/B2_Q14.jpg",
+        "image": "images/homework.jpg",
         "opts": [
           [
             "A",
@@ -872,14 +872,14 @@ window.TOBE_EXERCISES = [
     "title": "BÀI 3: CÂU ĐỒNG NGHĨA & DỰNG CÂU HỎI",
     "shortTitle": "Bài 3: Đồng nghĩa & Dựng câu",
     "rule": "now = at the moment (hiện tại tiếp diễn) ≠ every day (hiện tại đơn) | Câu hỏi: Do/Does + S + V? ≠ Am/Is/Are + S + V-ing?",
-    "image": "images/B3_Q01.jpg",
+    "image": "images/homework.jpg",
     "questions": [
       {
         "id": "B3_Q01",
         "type": "mc",
         "q": "Mai is wearing a red T-shirt now.",
         "speakQ": "Mai is wearing a red T-shirt now.",
-        "image": "images/B3_Q01.jpg",
+        "image": "images/homework.jpg",
         "opts": [
           [
             "A",
@@ -913,7 +913,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "your friend / wear / glasses / now / ?",
         "speakQ": "Is your friend wearing glasses now?",
-        "image": "images/B3_Q02.jpg",
+        "image": "images/glasses_class.jpg",
         "opts": [
           [
             "A",

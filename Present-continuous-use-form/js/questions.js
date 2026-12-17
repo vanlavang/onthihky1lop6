@@ -4,14 +4,14 @@ window.TOBE_EXERCISES = [
     "title": "BÀI 1: TRẮC NGHIỆM THÌ HIỆN TẠI TIẾP DIỄN",
     "shortTitle": "Bài 1: Trắc nghiệm Hiện tại tiếp diễn",
     "rule": "Khẳng định: S + am/is/are + V-ing | Phủ định: S + am/is/are + not + V-ing | Nghi vấn: Am/Is/Are + S + V-ing? | Wh-: What + am/is/are + S + V-ing?",
-    "image": "images/B1_Q01.jpg",
+    "image": "images/homework.jpg",
     "questions": [
       {
         "id": "B1_Q01",
         "type": "mc",
         "q": "Look! Anna __________ a birthday card.",
         "speakQ": "Look! Anna is making a birthday card.",
-        "image": "images/B1_Q01.jpg",
+        "image": "images/homework.jpg",
         "opts": [
           [
             "A",
@@ -45,7 +45,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Mia often __________ glasses, but this week she __________ contact lenses.",
         "speakQ": "Mia often wears glasses, but this week she is wearing contact lenses.",
-        "image": "images/B1_Q02.jpg",
+        "image": "images/glasses_class.jpg",
         "opts": [
           [
             "A",
@@ -79,7 +79,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "The boys __________ basketball at the moment.",
         "speakQ": "The boys are playing basketball at the moment.",
-        "image": "images/B1_Q03.jpg",
+        "image": "images/basketball.jpg",
         "opts": [
           [
             "A",
@@ -113,7 +113,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Tom normally __________ lunch at home, but today he __________ at school.",
         "speakQ": "Tom normally has lunch at home, but today he is eating at school.",
-        "image": "images/B1_Q04.jpg",
+        "image": "images/family_dinner.jpg",
         "opts": [
           [
             "A",
@@ -147,7 +147,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "We often __________ to school, but this morning we __________ the bus.",
         "speakQ": "We often walk to school, but this morning we are taking the bus.",
-        "image": "images/B1_Q05.jpg",
+        "image": "images/school_bus.jpg",
         "opts": [
           [
             "A",
@@ -181,7 +181,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "They __________ TV right now; they are doing homework.",
         "speakQ": "They aren't watching TV right now; they are doing homework.",
-        "image": "images/B1_Q06.jpg",
+        "image": "images/watch_tv.jpg",
         "opts": [
           [
             "A",
@@ -215,7 +215,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Ben usually __________ early, but this month he __________ up late.",
         "speakQ": "Ben usually gets up early, but this month he is getting up late.",
-        "image": "images/B1_Q07.jpg",
+        "image": "images/classroom.jpg",
         "opts": [
           [
             "A",
@@ -249,7 +249,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Dad normally __________ dinner, but Mum __________ tonight.",
         "speakQ": "Dad normally cooks dinner, but Mum is cooking tonight.",
-        "image": "images/B1_Q08.jpg",
+        "image": "images/family_dinner.jpg",
         "opts": [
           [
             "A",
@@ -283,7 +283,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Listen! Someone __________ at the door.",
         "speakQ": "Listen! Someone is knocking at the door.",
-        "image": "images/B1_Q09.jpg",
+        "image": "images/bicycle_doorway.jpg",
         "opts": [
           [
             "A",
@@ -317,7 +317,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Sara generally __________ jeans, but she __________ a dress today.",
         "speakQ": "Sara generally wears jeans, but she is wearing a dress today.",
-        "image": "images/B1_Q10.jpg",
+        "image": "images/classroom.jpg",
         "opts": [
           [
             "A",
@@ -351,7 +351,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "My classmates __________ hard for the project this week.",
         "speakQ": "My classmates are working hard for the project this week.",
-        "image": "images/B1_Q11.jpg",
+        "image": "images/classroom.jpg",
         "opts": [
           [
             "A",
@@ -385,7 +385,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Nam usually __________ books at break time, but now he __________ chess.",
         "speakQ": "Nam usually reads books at break time, but now he is playing chess.",
-        "image": "images/B1_Q12.jpg",
+        "image": "images/chess.jpg",
         "opts": [
           [
             "A",
@@ -419,7 +419,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "What __________ your brother doing in the kitchen?",
         "speakQ": "What is your brother doing in the kitchen?",
-        "image": "images/B1_Q13.jpg",
+        "image": "images/family_dinner.jpg",
         "opts": [
           [
             "A",
@@ -453,7 +453,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Our teacher often __________ by car, but today she __________ to work.",
         "speakQ": "Our teacher often travels by car, but today she is cycling to work.",
-        "image": "images/B1_Q14.jpg",
+        "image": "images/classroom.jpg",
         "opts": [
           [
             "A",
@@ -487,7 +487,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "The café usually __________ at seven, but this week it __________ at eight.",
         "speakQ": "The cafe usually opens at seven, but this week it is opening at eight.",
-        "image": "images/B1_Q15.jpg",
+        "image": "images/classroom.jpg",
         "opts": [
           [
             "A",
@@ -521,7 +521,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "The children often __________ outside, but now they __________ a film.",
         "speakQ": "The children often play outside, but now they are watching a film.",
-        "image": "images/B1_Q16.jpg",
+        "image": "images/watch_tv.jpg",
         "opts": [
           [
             "A",
@@ -555,7 +555,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "My brother usually __________ glasses, but today he __________ contact lenses.",
         "speakQ": "My brother usually wears glasses, but today he is wearing contact lenses.",
-        "image": "images/B1_Q17.jpg",
+        "image": "images/glasses_class.jpg",
         "opts": [
           [
             "A",
@@ -589,7 +589,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Tom: “What is Lucy doing now?” — Lan: “__________”",
         "speakQ": "What is Lucy doing now? She is taking photos.",
-        "image": "images/B1_Q18.jpg",
+        "image": "images/taking_photos.jpg",
         "opts": [
           [
             "A",
@@ -623,7 +623,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Today, Lan __________ her desk closer to the window because she wants more light for reading.",
         "speakQ": "Today, Lan is moving her desk closer to the window because she wants more light for reading.",
-        "image": "images/B1_Q19.jpg",
+        "image": "images/homework.jpg",
         "opts": [
           [
             "A",
@@ -657,7 +657,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Right now, volunteers __________ the activity cards near the library.",
         "speakQ": "Right now, volunteers are preparing the activity cards near the library.",
-        "image": "images/B1_Q20.jpg",
+        "image": "images/homework.jpg",
         "opts": [
           [
             "A",
@@ -693,14 +693,14 @@ window.TOBE_EXERCISES = [
     "title": "BÀI 2: CÂU ĐỒNG NGHĨA & DỰNG CÂU TỪ GỢI Ý",
     "shortTitle": "Bài 2: Đồng nghĩa & Dựng câu",
     "rule": "now = at the moment = at present | Look! + S + am/is/are + V-ing | Am/Is/Are + S + V-ing?",
-    "image": "images/B2_Q01.jpg",
+    "image": "images/glasses_class.jpg",
     "questions": [
       {
         "id": "B2_Q01",
         "type": "mc",
         "q": "Tom is wearing glasses at the moment.",
         "speakQ": "Tom is wearing glasses at the moment.",
-        "image": "images/B2_Q01.jpg",
+        "image": "images/glasses_class.jpg",
         "opts": [
           [
             "A",
@@ -734,7 +734,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Mai is wearing a red T-shirt now.",
         "speakQ": "Mai is wearing a red T-shirt now.",
-        "image": "images/B2_Q02.jpg",
+        "image": "images/classroom.jpg",
         "opts": [
           [
             "A",
@@ -768,7 +768,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "Look / the boys / play / sports / .",
         "speakQ": "Look! The boys are playing sports.",
-        "image": "images/B2_Q03.jpg",
+        "image": "images/football.jpg",
         "opts": [
           [
             "A",
@@ -802,7 +802,7 @@ window.TOBE_EXERCISES = [
         "type": "mc",
         "q": "your friend / wear / glasses / now / ?",
         "speakQ": "Is your friend wearing glasses now?",
-        "image": "images/B2_Q04.jpg",
+        "image": "images/glasses_class.jpg",
         "opts": [
           [
             "A",
@@ -838,7 +838,7 @@ window.TOBE_EXERCISES = [
     "title": "BÀI 3: CHIA ĐỘNG TỪ TRONG NGOẶC",
     "shortTitle": "Bài 3: Chia động từ Hiện tại tiếp diễn",
     "rule": "Khẳng định: am/is/are + V-ing | Phủ định: am/is/are + not + V-ing | Nghi vấn: Am/Is/Are + S + V-ing? | Wh-: What + am/is/are + S + V-ing?",
-    "image": "images/B3_Q01.jpg",
+    "image": "images/basketball.jpg",
     "questions": [
       {
         "id": "B3_Q01",
@@ -851,7 +851,7 @@ window.TOBE_EXERCISES = [
           "the boys are playing basketball in the school yard now"
         ],
         "speakQ": "The boys are playing basketball in the school yard now.",
-        "image": "images/B3_Q01.jpg",
+        "image": "images/basketball.jpg",
         "exp": "“The boys” (số nhiều) + “now” → are playing.",
         "audioQ": "audio/questions/B3_Q01.mp3",
         "audioAns": "audio/sentences/B3_Q01_ans.mp3"
@@ -867,7 +867,7 @@ window.TOBE_EXERCISES = [
           "mia is writing a message on the card now because she wants to give it to her friend"
         ],
         "speakQ": "Mia is writing a message on the card now because she wants to give it to her friend.",
-        "image": "images/B3_Q02.jpg",
+        "image": "images/homework.jpg",
         "exp": "“Mia” (số ít) + “now” → is writing (bỏ e trước khi thêm -ing).",
         "audioQ": "audio/questions/B3_Q02.mp3",
         "audioAns": "audio/sentences/B3_Q02_ans.mp3"
@@ -882,7 +882,7 @@ window.TOBE_EXERCISES = [
           "is the girl swimming in the school pool at the moment"
         ],
         "speakQ": "Is the girl swimming in the school pool at the moment?",
-        "image": "images/B3_Q03.jpg",
+        "image": "images/classroom.jpg",
         "exp": "Câu hỏi nghi vấn với “the girl” (số ít) + “at the moment” → Is the girl swimming in the school pool at the moment?",
         "audioQ": "audio/questions/B3_Q03.mp3",
         "audioAns": "audio/sentences/B3_Q03_ans.mp3"
@@ -900,7 +900,7 @@ window.TOBE_EXERCISES = [
           "our class isn't taking photos now; we are listening to the teacher"
         ],
         "speakQ": "Our class is not taking photos now; we are listening to the teacher.",
-        "image": "images/B3_Q04.jpg",
+        "image": "images/taking_photos.jpg",
         "exp": "Phủ định với “Our class” (số ít) + “now” → is not taking / isn’t taking.",
         "audioQ": "audio/questions/B3_Q04.mp3",
         "audioAns": "audio/sentences/B3_Q04_ans.mp3"
@@ -915,7 +915,7 @@ window.TOBE_EXERCISES = [
           "what is ben doing at the club now"
         ],
         "speakQ": "What is Ben doing at the club now?",
-        "image": "images/B3_Q05.jpg",
+        "image": "images/classroom.jpg",
         "exp": "Câu hỏi Wh- với “Ben” (số ít) + “now” → What is Ben doing at the club now?",
         "audioQ": "audio/questions/B3_Q05.mp3",
         "audioAns": "audio/sentences/B3_Q05_ans.mp3"
@@ -927,7 +927,7 @@ window.TOBE_EXERCISES = [
     "title": "BÀI 4: VIẾT LẠI CÂU & ĐẶT CÂU HỎI WH-",
     "shortTitle": "Bài 4: Viết lại câu & Câu hỏi Wh-",
     "rule": "now ↔ at the moment ↔ at present | is not ↔ isn’t | What + am/is/are + S + doing...?",
-    "image": "images/B4_Q01.jpg",
+    "image": "images/taking_photos.jpg",
     "questions": [
       {
         "id": "B4_Q01",
@@ -940,7 +940,7 @@ window.TOBE_EXERCISES = [
           "at the moment"
         ],
         "speakQ": "Mia is taking photos now.",
-        "image": "images/B4_Q01.jpg",
+        "image": "images/taking_photos.jpg",
         "exp": "Thay “now” bằng “at the moment”: Mia is taking photos at the moment.",
         "audioQ": "audio/questions/B4_Q01.mp3",
         "audioAns": "audio/sentences/B4_Q01_ans.mp3"
@@ -956,7 +956,7 @@ window.TOBE_EXERCISES = [
           "isn't talking now"
         ],
         "speakQ": "Lan is not talking now.",
-        "image": "images/B4_Q02.jpg",
+        "image": "images/classroom.jpg",
         "exp": "Rút gọn “is not” thành “isn’t”: Lan isn’t talking now.",
         "audioQ": "audio/questions/B4_Q02.mp3",
         "audioAns": "audio/sentences/B4_Q02_ans.mp3"
@@ -972,7 +972,7 @@ window.TOBE_EXERCISES = [
           "at the moment"
         ],
         "speakQ": "What is Tom doing now?",
-        "image": "images/B4_Q03.jpg",
+        "image": "images/classroom.jpg",
         "exp": "Thay “now” bằng “at the moment”: What is Tom doing at the moment?",
         "audioQ": "audio/questions/B4_Q03.mp3",
         "audioAns": "audio/sentences/B4_Q03_ans.mp3"
@@ -988,7 +988,7 @@ window.TOBE_EXERCISES = [
           "at present"
         ],
         "speakQ": "The girls are taking photos now.",
-        "image": "images/B4_Q04.jpg",
+        "image": "images/taking_photos.jpg",
         "exp": "Thay “now” bằng “at present”: The girls are taking photos at present.",
         "audioQ": "audio/questions/B4_Q04.mp3",
         "audioAns": "audio/sentences/B4_Q04_ans.mp3"
@@ -1004,7 +1004,7 @@ window.TOBE_EXERCISES = [
           "at the moment"
         ],
         "speakQ": "Ben is talking to his classmate now.",
-        "image": "images/B4_Q05.jpg",
+        "image": "images/classroom.jpg",
         "exp": "Thay “now” bằng “at the moment”: Ben is talking to his classmate at the moment.",
         "audioQ": "audio/questions/B4_Q05.mp3",
         "audioAns": "audio/sentences/B4_Q05_ans.mp3"
@@ -1020,7 +1020,7 @@ window.TOBE_EXERCISES = [
           "is drawing a birthday card"
         ],
         "speakQ": "Mia is drawing a birthday card now.",
-        "image": "images/B4_Q06.jpg",
+        "image": "images/taking_photos.jpg",
         "exp": "Đưa “At the moment,” lên đầu câu: At the moment, Mia is drawing a birthday card.",
         "audioQ": "audio/questions/B4_Q06.mp3",
         "audioAns": "audio/sentences/B4_Q06_ans.mp3"
@@ -1036,7 +1036,7 @@ window.TOBE_EXERCISES = [
           "playing sports now"
         ],
         "speakQ": "The boys are not playing sports now.",
-        "image": "images/B4_Q07.jpg",
+        "image": "images/football.jpg",
         "exp": "Rút gọn “are not” thành “aren’t”: The boys aren’t playing sports now.",
         "audioQ": "audio/questions/B4_Q07.mp3",
         "audioAns": "audio/sentences/B4_Q07_ans.mp3"
@@ -1052,7 +1052,7 @@ window.TOBE_EXERCISES = [
           "is playing the piano"
         ],
         "speakQ": "Leo is playing the piano now.",
-        "image": "images/B4_Q08.jpg",
+        "image": "images/piano.jpg",
         "exp": "Đưa “At present,” lên đầu câu: At present, Leo is playing the piano.",
         "audioQ": "audio/questions/B4_Q08.mp3",
         "audioAns": "audio/sentences/B4_Q08_ans.mp3"
@@ -1068,7 +1068,7 @@ window.TOBE_EXERCISES = [
           "at the moment"
         ],
         "speakQ": "Mai is taking photos now.",
-        "image": "images/B4_Q09.jpg",
+        "image": "images/taking_photos.jpg",
         "exp": "Thay “now” bằng “at the moment”: Mai is taking photos at the moment.",
         "audioQ": "audio/questions/B4_Q09.mp3",
         "audioAns": "audio/sentences/B4_Q09_ans.mp3"
@@ -1084,7 +1084,7 @@ window.TOBE_EXERCISES = [
           "is tom doing now"
         ],
         "speakQ": "Tom is playing football now.",
-        "image": "images/B4_Q10.jpg",
+        "image": "images/football.jpg",
         "exp": "Đặt câu hỏi Wh- cho hành động đang diễn ra: What + is + Tom + doing + now?",
         "audioQ": "audio/questions/B4_Q10.mp3",
         "audioAns": "audio/sentences/B4_Q10_ans.mp3"
@@ -1096,7 +1096,7 @@ window.TOBE_EXERCISES = [
     "title": "BÀI 5: SẮP XẾP TỪ THÀNH CÂU HOÀN CHỈNH",
     "shortTitle": "Bài 5: Sắp xếp từ thành câu",
     "rule": "Khẳng định: S + am/is/are + V-ing | Phủ định: S + am/is/are + not + V-ing | Nghi vấn: Am/Is/Are + S + V-ing? | Wh-: What + am/is/are + S + V-ing?",
-    "image": "images/B5_Q01.jpg",
+    "image": "images/taking_photos.jpg",
     "questions": [
       {
         "id": "B5_Q01",
@@ -1112,7 +1112,7 @@ window.TOBE_EXERCISES = [
         "punct": ".",
         "answerSentence": "Mia is taking photos now.",
         "speakQ": "Mia is taking photos now.",
-        "image": "images/B5_Q01.jpg",
+        "image": "images/taking_photos.jpg",
         "exp": "Cấu trúc khẳng định: Mia + is + taking photos + now.",
         "audioQ": "audio/questions/B5_Q01.mp3",
         "audioAns": "audio/sentences/B5_Q01_ans.mp3",
@@ -1138,7 +1138,7 @@ window.TOBE_EXERCISES = [
         "punct": "?",
         "answerSentence": "What are your classmates doing?",
         "speakQ": "What are your classmates doing?",
-        "image": "images/B5_Q02.jpg",
+        "image": "images/classroom.jpg",
         "exp": "Cấu trúc câu hỏi Wh-: What + are + your classmates + doing?",
         "audioQ": "audio/questions/B5_Q02.mp3",
         "audioAns": "audio/sentences/B5_Q02_ans.mp3",
@@ -1165,7 +1165,7 @@ window.TOBE_EXERCISES = [
         "punct": ".",
         "answerSentence": "Ben is not wearing glasses today.",
         "speakQ": "Ben is not wearing glasses today.",
-        "image": "images/B5_Q03.jpg",
+        "image": "images/glasses_class.jpg",
         "exp": "Cấu trúc phủ định: Ben + is + not + wearing glasses + today.",
         "audioQ": "audio/questions/B5_Q03.mp3",
         "audioAns": "audio/sentences/B5_Q03_ans.mp3",
@@ -1193,7 +1193,7 @@ window.TOBE_EXERCISES = [
         "punct": ".",
         "answerSentence": "We are meeting new people now.",
         "speakQ": "We are meeting new people now.",
-        "image": "images/B5_Q04.jpg",
+        "image": "images/classroom.jpg",
         "exp": "Cấu trúc khẳng định: We + are + meeting new people + now.",
         "audioQ": "audio/questions/B5_Q04.mp3",
         "audioAns": "audio/sentences/B5_Q04_ans.mp3",
@@ -1221,7 +1221,7 @@ window.TOBE_EXERCISES = [
         "punct": ".",
         "answerSentence": "Nora is practising the piano now.",
         "speakQ": "Nora is practising the piano now.",
-        "image": "images/B5_Q05.jpg",
+        "image": "images/piano.jpg",
         "exp": "Cấu trúc khẳng định: Nora + is + practising the piano + now.",
         "audioQ": "audio/questions/B5_Q05.mp3",
         "audioAns": "audio/sentences/B5_Q05_ans.mp3",
@@ -1248,7 +1248,7 @@ window.TOBE_EXERCISES = [
         "punct": ".",
         "answerSentence": "Hoa is taking photos now.",
         "speakQ": "Hoa is taking photos now.",
-        "image": "images/B5_Q06.jpg",
+        "image": "images/taking_photos.jpg",
         "exp": "Cấu trúc khẳng định: Hoa + is + taking photos + now.",
         "audioQ": "audio/questions/B5_Q06.mp3",
         "audioAns": "audio/sentences/B5_Q06_ans.mp3",
@@ -1274,7 +1274,7 @@ window.TOBE_EXERCISES = [
         "punct": "?",
         "answerSentence": "Are they playing sports now?",
         "speakQ": "Are they playing sports now?",
-        "image": "images/B5_Q07.jpg",
+        "image": "images/football.jpg",
         "exp": "Cấu trúc nghi vấn: Are + they + playing sports + now?",
         "audioQ": "audio/questions/B5_Q07.mp3",
         "audioAns": "audio/sentences/B5_Q07_ans.mp3",
