@@ -1,0 +1,393 @@
+MP3 INVENTORY – Present Simple (Động từ thường - cau-truc-ht-don.docx) | Kokoro Bella en-US
+================================================================================
+questions/G1_Q01.mp3                |   43779 B | They do their homework after school.
+options/G1_Q01_A.mp3                |   14021 B | do
+options/G1_Q01_B.mp3                |   16901 B | does
+options/G1_Q01_C.mp3                |   16431 B | doing
+options/G1_Q01_D.mp3                |   13539 B | did
+vocabulary/v_2bb3d86d95.mp3         |   13066 B | They
+vocabulary/v_0e66be14b8.mp3         |   13066 B | their
+vocabulary/v_1658f7f069.mp3         |   17866 B | homework
+vocabulary/v_632a2406bb.mp3         |   17391 B | after
+vocabulary/v_7516c3b355.mp3         |   16901 B | school
+questions/G1_Q02.mp3                |   64419 B | My friends usually play games at break time.
+options/G1_Q02_A.mp3                |   16901 B | play
+options/G1_Q02_B.mp3                |   16901 B | plays
+options/G1_Q02_C.mp3                |   18819 B | playing
+options/G1_Q02_D.mp3                |   17859 B | to play
+vocabulary/v_6864f389d9.mp3         |   14971 B | My
+vocabulary/v_28f20a02bf.mp3         |   18826 B | friends
+vocabulary/v_4a1dbf51be.mp3         |   19296 B | usually
+vocabulary/v_9cfa7aefcc.mp3         |   16906 B | games
+vocabulary/v_7d0db380a5.mp3         |   12571 B | at
+vocabulary/v_1cbfb724ce.mp3         |   18346 B | break
+vocabulary/v_07cc694b9b.mp3         |   19311 B | time
+questions/G1_Q03.mp3                |   70179 B | We usually go shopping after school on Fridays.
+options/G1_Q03_A.mp3                |   24579 B | go usually
+options/G1_Q03_B.mp3                |   24579 B | usually go
+options/G1_Q03_C.mp3                |   26979 B | usually goes
+options/G1_Q03_D.mp3                |   22659 B | are usually go
+vocabulary/v_ff1ccf57e9.mp3         |   13531 B | We
+vocabulary/v_b2fe440cb7.mp3         |   18346 B | shopping
+vocabulary/v_ed2b5c0139.mp3         |   14501 B | on
+vocabulary/v_6c8e321e2a.mp3         |   20746 B | Fridays
+questions/G1_Q04.mp3                |   80739 B | The equipment in our science room needs regular checks.
+options/G1_Q04_A.mp3                |   14979 B | need
+options/G1_Q04_B.mp3                |   18339 B | needs
+options/G1_Q04_C.mp3                |   16899 B | needing
+options/G1_Q04_D.mp3                |   17379 B | to need
+vocabulary/v_8fc42c6ddf.mp3         |   11612 B | The
+vocabulary/v_d334616758.mp3         |   19786 B | equipment
+vocabulary/v_13b5bfe96f.mp3         |   13541 B | in
+vocabulary/v_162e31afc5.mp3         |   16412 B | our
+vocabulary/v_fb5c7f9bb4.mp3         |   18831 B | science
+vocabulary/v_fef2576d54.mp3         |   14991 B | room
+vocabulary/v_af37d08ae2.mp3         |   20266 B | regular
+vocabulary/v_20f46557da.mp3         |   17386 B | checks
+questions/G1_Q05.mp3                |   74019 B | Nam and his brother walk to school together every morning.
+options/G1_Q05_A.mp3                |   16894 B | walks
+options/G1_Q05_B.mp3                |   18819 B | walking
+options/G1_Q05_C.mp3                |   16899 B | walk
+options/G1_Q05_D.mp3                |   18339 B | to walk
+vocabulary/v_22c78aadb8.mp3         |   15951 B | Nam
+vocabulary/v_be5d5d3754.mp3         |   13066 B | and
+vocabulary/v_65b50b04a6.mp3         |   15466 B | his
+vocabulary/v_e511e2a4a4.mp3         |   16911 B | brother
+vocabulary/v_01b6e20344.mp3         |   13531 B | to
+vocabulary/v_db3f3946ba.mp3         |   19306 B | together
+vocabulary/v_83ab982dd0.mp3         |   17374 B | every
+vocabulary/v_c7c3169c21.mp3         |   16896 B | morning
+questions/G1_Q06.mp3                |  108099 B | My English teacher, with two students, cleans the classroom after school.
+options/G1_Q06_A.mp3                |   17859 B | clean
+options/G1_Q06_B.mp3                |   17859 B | cleans
+options/G1_Q06_C.mp3                |   18819 B | cleaning
+options/G1_Q06_D.mp3                |   19779 B | to clean
+vocabulary/v_ba0a6ddd94.mp3         |   17856 B | English
+vocabulary/v_8d78838543.mp3         |   19306 B | teacher
+vocabulary/v_23a58bf927.mp3         |   13546 B | with
+vocabulary/v_b8a9f715db.mp3         |   14492 B | two
+vocabulary/v_75d37c6cbf.mp3         |   19306 B | students
+vocabulary/v_c756662595.mp3         |   22191 B | classroom
+questions/G1_Q07.mp3                |   77859 B | One of my classmates plays basketball every afternoon.
+vocabulary/v_f97c5d2994.mp3         |   14506 B | One
+vocabulary/v_8bf8854beb.mp3         |   13066 B | of
+vocabulary/v_a203b37a79.mp3         |   21711 B | classmates
+vocabulary/v_d0199f51d2.mp3         |   23626 B | basketball
+vocabulary/v_75631f3990.mp3         |   21706 B | afternoon
+questions/G1_Q08.mp3                |   63459 B | Each student brings a notebook to English class.
+options/G1_Q08_A.mp3                |   17379 B | bring
+options/G1_Q08_B.mp3                |   17859 B | brings
+options/G1_Q08_C.mp3                |   19299 B | bringing
+options/G1_Q08_D.mp3                |   18341 B | to bring
+vocabulary/v_933dd8674c.mp3         |   13066 B | Each
+vocabulary/v_cd73502828.mp3         |   18346 B | student
+vocabulary/v_fb5d1b4a23.mp3         |   19306 B | notebook
+vocabulary/v_a2f2ed4f8e.mp3         |   16414 B | class
+questions/G1_Q09.mp3                |   64419 B | My parents have dinner at home every evening.
+options/G1_Q09_A.mp3                |   15941 B | has
+options/G1_Q09_B.mp3                |   16899 B | having
+options/G1_Q09_C.mp3                |   14973 B | have
+options/G1_Q09_D.mp3                |   18339 B | to have
+vocabulary/v_c68ad910ed.mp3         |   20266 B | parents
+vocabulary/v_ad5acdface.mp3         |   17871 B | dinner
+vocabulary/v_106a6c241b.mp3         |   16911 B | home
+vocabulary/v_ee1150845f.mp3         |   18816 B | evening
+questions/G1_Q10.mp3                |  103779 B | The information on this notice helps students understand the school rules.
+options/G1_Q10_A.mp3                |   16911 B | help
+options/G1_Q10_B.mp3                |   17859 B | helping
+options/G1_Q10_C.mp3                |   16419 B | helps
+options/G1_Q10_D.mp3                |   16899 B | to help
+vocabulary/v_bb3ccd5881.mp3         |   22666 B | information
+vocabulary/v_9e925e9341.mp3         |   13551 B | this
+vocabulary/v_efd2af60c8.mp3         |   17866 B | notice
+vocabulary/v_67b0d7c169.mp3         |   22186 B | understand
+vocabulary/v_a4f86f7bfc.mp3         |   18346 B | rules
+questions/G1_Q11.mp3                |   73059 B | Mai and Lan do their homework before dinner every day.
+options/G1_Q11_D.mp3                |   16899 B | to do
+vocabulary/v_2b28587f6d.mp3         |   14991 B | Mai
+vocabulary/v_73f50c9f17.mp3         |   15471 B | Lan
+vocabulary/v_2f44417567.mp3         |   17871 B | before
+vocabulary/v_628b7db042.mp3         |   14506 B | day
+questions/G1_Q12.mp3                |   78819 B | The boy with his two friends plays football after school.
+vocabulary/v_1a699ad5e0.mp3         |   13546 B | boy
+vocabulary/v_37b4e2d829.mp3         |   18337 B | football
+questions/G1_Q13.mp3                |   74499 B | Every student in my class follows the school rules.
+options/G1_Q13_A.mp3                |   18339 B | follow
+options/G1_Q13_B.mp3                |   18819 B | follows
+options/G1_Q13_C.mp3                |   18819 B | following
+options/G1_Q13_D.mp3                |   20259 B | to follow
+questions/G1_Q14.mp3                |   58659 B | My sister plays the piano every evening.
+options/G1_Q14_A.mp3                |   21699 B | is playing
+vocabulary/v_daffd55e1b.mp3         |   19306 B | sister
+vocabulary/v_d113f1c3f9.mp3         |   18826 B | piano
+questions/G1_Q15.mp3                |   62499 B | Jack visits his grandparents every weekend.
+options/G1_Q15_A.mp3                |   21699 B | is visiting
+options/G1_Q15_B.mp3                |   17861 B | visits
+options/G1_Q15_C.mp3                |   16901 B | visit
+options/G1_Q15_D.mp3                |   18341 B | visiting
+vocabulary/v_4ff9fc6e4e.mp3         |   15946 B | Jack
+vocabulary/v_b20461cc7d.mp3         |   24586 B | grandparents
+vocabulary/v_4ca4f434da.mp3         |   18826 B | weekend
+questions/G1_Q16.mp3                |   62979 B | Lan usually studies English after school.
+options/G1_Q16_A.mp3                |   55779 B | Lan usually study English after school.
+options/G1_Q16_B.mp3                |   59139 B | Lan studies usually English after school.
+options/G1_Q16_C.mp3                |   62979 B | Lan usually studies English after school.
+options/G1_Q16_D.mp3                |   63459 B | Lan usually studying English after school.
+vocabulary/v_2cd1c6ecec.mp3         |   18826 B | study
+questions/G1_Q17.mp3                |   32259 B | Lan studies English.
+options/G1_Q17_A.mp3                |   30339 B | Lan study English.
+options/G1_Q17_B.mp3                |   32259 B | Lan studies English.
+options/G1_Q17_C.mp3                |   32739 B | Lan studying English.
+options/G1_Q17_D.mp3                |   32259 B | Lan is study English.
+questions/G1_Q18.mp3                |   60099 B | My classmate usually helps me with maths.
+options/G1_Q18_A.mp3                |   56259 B | My classmate helps usually me at maths.
+options/G1_Q18_B.mp3                |   63459 B | My classmate usually helping me with maths.
+options/G1_Q18_C.mp3                |   59619 B | My classmate usually help me for maths.
+options/G1_Q18_D.mp3                |   60099 B | My classmate usually helps me with maths.
+vocabulary/v_d044d5b7d5.mp3         |   20751 B | classmate
+vocabulary/v_657f8b8da6.mp3         |   16911 B | help
+vocabulary/v_ab86a1e1ef.mp3         |   14986 B | me
+vocabulary/v_d939e7a6b1.mp3         |   16911 B | maths
+questions/G1_Q19.mp3                |   62021 B | My brother often does his homework in the evening.
+options/G1_Q19_A.mp3                |   62021 B | My brother often does his homework in the evening.
+options/G1_Q19_B.mp3                |   62981 B | My brother often do his homework in the evening.
+options/G1_Q19_C.mp3                |   63941 B | My brother does often his homework in the evening.
+options/G1_Q19_D.mp3                |   64421 B | My brother often does his homework on the evening.
+vocabulary/v_fd168b4a17.mp3         |   16901 B | often
+vocabulary/v_d4579b2688.mp3         |   14021 B | do
+questions/G1_Q20.mp3                |   49539 B | I usually do homework after school.
+sentences/G1_Q20_ans.mp3            |   49543 B | I usually do homework after school.
+vocabulary/v_865c0c0b4a.mp3         |   14010 B | I
+questions/G1_Q21.mp3                |   63459 B | My friend usually plays sports after school.
+sentences/G1_Q21_ans.mp3            |   63463 B | My friend usually plays sports after school.
+vocabulary/v_3af00c6cad.mp3         |   16911 B | friend
+vocabulary/v_ed4018190d.mp3         |   16901 B | plays
+vocabulary/v_088495f309.mp3         |   19786 B | sports
+questions/G2_Q01.mp3                |   37544 B | She doesn't like school lunch.
+options/G2_Q01_A.mp3                |   16431 B | don't
+options/G2_Q01_B.mp3                |   16424 B | isn't
+options/G2_Q01_C.mp3                |   18824 B | aren't
+options/G2_Q01_D.mp3                |   16904 B | doesn't
+vocabulary/v_9eb0d040ef.mp3         |   14492 B | She
+vocabulary/v_be1ab1632e.mp3         |   16431 B | like
+vocabulary/v_bba63abce2.mp3         |   16431 B | lunch
+questions/G2_Q02.mp3                |   36104 B | Nam doesn't like Maths.
+options/G2_Q02_A.mp3                |   33224 B | Nam isn't like Maths.
+options/G2_Q02_B.mp3                |   36104 B | Nam doesn't like Maths.
+options/G2_Q02_C.mp3                |   33224 B | Nam don't like Maths.
+options/G2_Q02_D.mp3                |   35144 B | Nam doesn't likes Maths.
+vocabulary/v_d529e94150.mp3         |   15941 B | not
+questions/G2_Q03.mp3                |   35619 B | Mai never takes the bus.
+options/G2_Q03_A.mp3                |   36099 B | Mai always goes by bus.
+options/G2_Q03_B.mp3                |   42819 B | Mai sometimes goes by bus.
+options/G2_Q03_C.mp3                |   35139 B | Mai does not go by bus.
+options/G2_Q03_D.mp3                |   34659 B | Mai likes going by bus.
+sentences/G2_Q03_ans.mp3            |   35143 B | Mai does not go by bus.
+vocabulary/v_c7561db7a4.mp3         |   15951 B | never
+vocabulary/v_f75cac0211.mp3         |   17386 B | takes
+vocabulary/v_d20f83ee69.mp3         |   14506 B | bus
+questions/G2_Q04.mp3                |  106659 B | Life jackets are provided on the boat, so visitors don't have to bring their own.
+options/G2_Q04_A.mp3                |   14501 B | must
+options/G2_Q04_B.mp3                |   20739 B | have to
+options/G2_Q04_C.mp3                |   24099 B | don't have to
+options/G2_Q04_D.mp3                |   18819 B | mustn't
+vocabulary/v_e155e1bb4a.mp3         |   15946 B | Life
+vocabulary/v_405dabf528.mp3         |   19306 B | jackets
+vocabulary/v_4015e9ce43.mp3         |   14501 B | are
+vocabulary/v_1f5f608096.mp3         |   19306 B | provided
+vocabulary/v_dd8fc45d87.mp3         |   14991 B | boat
+vocabulary/v_b807023f87.mp3         |   14501 B | so
+vocabulary/v_f24d2cc05c.mp3         |   20746 B | visitors
+vocabulary/v_3413e60c4b.mp3         |   17386 B | bring
+vocabulary/v_b515e18aa3.mp3         |   15946 B | own
+questions/G2_Q05.mp3                |   49539 B | He does not study English on Sunday.
+sentences/G2_Q05_ans.mp3            |   49543 B | He does not study English on Sunday.
+vocabulary/v_6f96cfdfe5.mp3         |   13066 B | he
+vocabulary/v_5440e70c43.mp3         |   16901 B | does
+vocabulary/v_787c74a2e6.mp3         |   16895 B | Sunday
+questions/G2_Q06.mp3                |   60579 B | Tom never plays games before homework.
+sentences/G2_Q06_ans.mp3            |   60103 B | Tom does not play games before homework.
+vocabulary/v_34b7da764b.mp3         |   16906 B | Tom
+questions/G2_Q07.mp3                |   51459 B | Tom does not play games on weekdays.
+sentences/G2_Q07_ans.mp3            |   51943 B | Tom never plays games on weekdays.
+vocabulary/v_a3b34c0871.mp3         |   16901 B | play
+vocabulary/v_92b9604ffb.mp3         |   21226 B | weekdays
+questions/G2_Q08.mp3                |   79779 B | There aren't any fireworks in our house this New Year's Eve.
+sentences/G2_Q08_ans.mp3            |   83623 B | We don't have any fireworks in our house this New Year's Eve.
+vocabulary/v_d850f04cdb.mp3         |   14511 B | There
+vocabulary/v_5759b7c571.mp3         |   18824 B | aren't
+vocabulary/v_100b8cad7c.mp3         |   15461 B | any
+vocabulary/v_ee75a2f41a.mp3         |   21711 B | fireworks
+vocabulary/v_2ca63cddd5.mp3         |   15471 B | house
+vocabulary/v_22af645d18.mp3         |   14031 B | New
+vocabulary/v_a25fe3c12b.mp3         |   16431 B | Year's
+vocabulary/v_fa6a91ef9b.mp3         |   13071 B | Eve
+questions/G2_Q09.mp3                |   70179 B | There aren't any red envelopes on the table at the moment.
+sentences/G2_Q09_ans.mp3            |   75943 B | We don't have any red envelopes on the table at the moment.
+vocabulary/v_bda9643ac6.mp3         |   13071 B | red
+vocabulary/v_b3320b825e.mp3         |   20751 B | envelopes
+vocabulary/v_aab9e1de16.mp3         |   18831 B | table
+vocabulary/v_673d4f049f.mp3         |   17386 B | moment
+questions/G3_Q01.mp3                |   44264 B | Do you play football after school?
+options/G3_Q01_C.mp3                |   14501 B | Are
+options/G3_Q01_D.mp3                |   13061 B | Is
+vocabulary/v_639bae9ac6.mp3         |   13551 B | you
+questions/G3_Q02.mp3                |   38984 B | Does Minh have science today?
+vocabulary/v_c92f1d1f26.mp3         |   14031 B | Minh
+vocabulary/v_b42dad5453.mp3         |   14973 B | have
+vocabulary/v_c5e7dfaf77.mp3         |   16911 B | today
+questions/G3_Q03.mp3                |   38504 B | How often do you have English?
+vocabulary/v_db88a0257c.mp3         |   14031 B | How
+questions/G3_Q04.mp3                |   58664 B | Does Mai usually help her mother after dinner?
+vocabulary/v_a43b4caa46.mp3         |   13071 B | her
+vocabulary/v_6ee6a213cb.mp3         |   13071 B | mother
+questions/G3_Q05.mp3                |   39944 B | How often do you read books?
+options/G3_Q05_A.mp3                |   39944 B | How often do you read books?
+options/G3_Q05_B.mp3                |   39464 B | How often are you read books?
+options/G3_Q05_C.mp3                |   40904 B | How often you do read books?
+options/G3_Q05_D.mp3                |   39944 B | How often does you read books?
+vocabulary/v_ecae13117d.mp3         |   15951 B | read
+vocabulary/v_7d8949bcbf.mp3         |   14501 B | books
+questions/G3_Q06.mp3                |   32739 B | Does Nam study art?
+options/G3_Q06_A.mp3                |   32739 B | Does Nam study art?
+options/G3_Q06_B.mp3                |   34179 B | Do Nam study art?
+options/G3_Q06_C.mp3                |   32259 B | Nam does study art?
+options/G3_Q06_D.mp3                |   35139 B | Does Nam studies art?
+vocabulary/v_2c5f64ab07.mp3         |   14991 B | art
+questions/G3_Q07.mp3                |   41859 B | What does your best friend look like?
+options/G3_Q07_A.mp3                |   40419 B | What your best friend looks like?
+options/G3_Q07_B.mp3                |   41859 B | What does your best friend look like?
+options/G3_Q07_C.mp3                |   43299 B | What is your best friend look like?
+options/G3_Q07_D.mp3                |   39939 B | What do your best friend look like?
+vocabulary/v_4a2028ecea.mp3         |   13071 B | What
+vocabulary/v_62cc0b4ebb.mp3         |   13071 B | your
+vocabulary/v_db82206b1d.mp3         |   15471 B | best
+vocabulary/v_8c4291f695.mp3         |   15466 B | look
+questions/G3_Q08.mp3                |   43784 B | Do you have any red envelopes?
+options/G3_Q08_A.mp3                |   43784 B | Do you have any red envelopes?
+options/G3_Q08_B.mp3                |   47624 B | Do you have some red envelopes any?
+options/G3_Q08_C.mp3                |   41864 B | Are you have any red envelopes?
+options/G3_Q08_D.mp3                |   43784 B | Do you any have red envelopes?
+questions/G3_Q09.mp3                |   42819 B | How often do you play football?
+sentences/G3_Q09_ans.mp3            |   42823 B | How often do you play football?
+questions/G3_Q10.mp3                |   47619 B | Does Lan study English every day?
+sentences/G3_Q10_ans.mp3            |   47623 B | Does Lan study English every day?
+questions/G3_Q11.mp3                |   33219 B | What time do you get up?
+sentences/G3_Q11_ans.mp3            |   33223 B | What time do you get up?
+vocabulary/v_b5eda0a745.mp3         |   14492 B | get
+vocabulary/v_46c48bec0d.mp3         |   14971 B | up
+questions/G3_Q12.mp3                |   46659 B | How often does Mai play football?
+sentences/G3_Q12_ans.mp3            |   46663 B | How often does Mai play football?
+vocabulary/v_6878e44e87.mp3         |   20746 B | how often
+questions/G3_Q13.mp3                |   37059 B | How much water do we have?
+sentences/G3_Q13_ans.mp3            |   37063 B | How much water do we have?
+vocabulary/v_ef56b0b0dd.mp3         |   15946 B | much
+vocabulary/v_9460370bb0.mp3         |   17374 B | water
+questions/G3_Q14.mp3                |   43784 B | Do you have any red envelopes?
+sentences/G3_Q14_ans.mp3            |   43784 B | Do you have any red envelopes?
+questions/G4_Q01.mp3                |   32739 B | Do you like school lunch?
+options/G4_Q01_A.mp3                |   23619 B | Yes, I do.
+options/G4_Q01_B.mp3                |   20259 B | At twelve.
+options/G4_Q01_C.mp3                |   26499 B | In the canteen.
+options/G4_Q01_D.mp3                |   24579 B | With my friends.
+sentences/G4_Q01_ans.mp3            |   23623 B | Yes, I do.
+vocabulary/v_9810784ce1.mp3         |   16911 B | Hoa
+questions/G4_Q02.mp3                |   44264 B | Do you play football after school?
+sentences/G4_Q02_ans.mp3            |   23623 B | Yes, I do.
+questions/G4_Q03.mp3                |   38984 B | Does Minh have science today?
+sentences/G4_Q03_ans.mp3            |   26983 B | No, he doesn't.
+questions/G4_Q04.mp3                |   47619 B | Does Lan study English every day?
+sentences/G4_Q04_ans.mp3            |   26983 B | Yes, she does.
+questions/G4_Q05.mp3                |   58664 B | Does Mai usually help her mother after dinner?
+sentences/G4_Q05_ans.mp3            |   26983 B | Yes, she does.
+questions/G4_Q06.mp3                |   43784 B | Do you have any red envelopes?
+sentences/G4_Q06_ans.mp3            |   21703 B | No, I don't.
+questions/G5_Q01.mp3                |   89379 B | Are there any special foods on the table for the family gathering?
+sentences/G5_Q01_ans.mp3            |   89863 B | Do you have any special foods on the table for the family gathering?
+vocabulary/v_0bd6506986.mp3         |   18351 B | special
+vocabulary/v_5d5b244130.mp3         |   17386 B | foods
+vocabulary/v_d55669822f.mp3         |   14991 B | for
+vocabulary/v_0d3fda0bdb.mp3         |   16911 B | family
+vocabulary/v_229789c5a8.mp3         |   17866 B | gathering
+questions/G5_Q02.mp3                |   74984 B | We don't have any peach flowers to decorate the house today.
+sentences/G5_Q02_ans.mp3            |   73548 B | There aren't any peach flowers to decorate the house today.
+vocabulary/v_5970929a42.mp3         |   16431 B | don't
+vocabulary/v_889560d935.mp3         |   16431 B | peach
+vocabulary/v_7d37c580f9.mp3         |   19791 B | flowers
+vocabulary/v_0ca3346b55.mp3         |   20751 B | decorate
+questions/G5_Q03.mp3                |   68739 B | Do you have any red envelopes for the children this Tet?
+sentences/G5_Q03_ans.mp3            |   66343 B | Are there any red envelopes for the children this Tet?
+vocabulary/v_268184c12d.mp3         |   20746 B | children
+vocabulary/v_129cc883df.mp3         |   14031 B | Tet
+questions/G5_Q04.mp3                |   43779 B | They do their homework after school.
+sentences/G5_Q04_ans.mp3            |   96583 B | They don't do their homework after school. Do they do their homework after school?
+questions/G5_Q05.mp3                |   64419 B | My parents have dinner at home every evening.
+sentences/G5_Q05_ans.mp3            |  141223 B | My parents don't have dinner at home every evening. Do your parents have dinner at home every evening?
+questions/G5_Q06.mp3                |   58659 B | My sister plays the piano every evening.
+sentences/G5_Q06_ans.mp3            |  136423 B | My sister doesn't play the piano every evening. Does your sister play the piano every evening?
+questions/G5_Q07.mp3                |   62499 B | Jack visits his grandparents every weekend.
+sentences/G5_Q07_ans.mp3            |  146023 B | Jack doesn't visit his grandparents every weekend. Does Jack visit his grandparents every weekend?
+vocabulary/v_233d48e63d.mp3         |   17861 B | visits
+questions/G5_Q08.mp3                |   62979 B | Lan usually studies English after school.
+sentences/G5_Q08_ans.mp3            |  142183 B | Lan doesn't usually study English after school. Does Lan usually study English after school?
+vocabulary/v_a086c3e969.mp3         |   18346 B | studies
+questions/G5_Q09.mp3                |   63459 B | Each student brings a notebook to English class.
+sentences/G5_Q09_ans.mp3            |  148423 B | Each student doesn't bring a notebook to English class. Does each student bring a notebook to English class?
+vocabulary/v_240d5d4c56.mp3         |   17866 B | brings
+questions/G6_Q01.mp3                |   49059 B | Mai go to school by bus every day.
+options/G6_Q01_A.mp3                |   14021 B | go
+options/G6_Q01_B.mp3                |   16901 B | school
+options/G6_Q01_C.mp3                |   18821 B | by bus
+options/G6_Q01_D.mp3                |   20741 B | every day
+sentences/G6_Q01_fixed.mp3          |   53385 B | Mai goes to school by bus every day.
+vocabulary/v_34d1f91fb2.mp3         |   14021 B | go
+vocabulary/v_df3f079de6.mp3         |   14506 B | by
+questions/G6_Q02.mp3                |   60579 B | Nam does not often plays chess after school.
+options/G6_Q02_B.mp3                |   16901 B | often
+options/G6_Q02_D.mp3                |   23621 B | after school
+sentences/G6_Q02_fixed.mp3          |   60585 B | Nam does not often play chess after school.
+vocabulary/v_b016f48d89.mp3         |   15946 B | chess
+questions/G6_Q03.mp3                |   36579 B | We have English on Monday.
+options/G6_Q03_A.mp3                |   35619 B | We have English at Monday.
+options/G6_Q03_B.mp3                |   38499 B | We has English on Monday.
+options/G6_Q03_C.mp3                |   36099 B | We have on Monday English.
+options/G6_Q03_D.mp3                |   36579 B | We have English on Monday.
+vocabulary/v_944ba223a5.mp3         |   17866 B | Monday
+questions/G6_Q04.mp3                |   36104 B | Nam doesn't like Maths.
+questions/G6_Q05.mp3                |   32739 B | Does Nam study art?
+questions/G6_Q06.mp3                |   39944 B | How often do you read books?
+questions/G7_Q01.mp3                |   37544 B | She doesn't like school lunch.
+questions/G7_Q02.mp3                |   44264 B | Do you play football after school?
+questions/G7_Q03.mp3                |   38984 B | Does Minh have science today?
+questions/G7_Q04.mp3                |   38504 B | How often do you have English?
+questions/G7_Q05.mp3                |   44264 B | There isn't a TV in my bedroom.
+vocabulary/v_c9a1fdac6e.mp3         |   18811 B | TV
+vocabulary/v_cff8b1fe93.mp3         |   18831 B | bedroom
+questions/G7_Q06.mp3                |   43784 B | There aren't any pictures on the wall.
+options/G7_Q06_D.mp3                |   19784 B | hasn't
+vocabulary/v_9ed98e5c3e.mp3         |   19311 B | pictures
+vocabulary/v_2d86bdac01.mp3         |   14991 B | wall
+questions/G7_Q07.mp3                |   38024 B | Is there a cooker in the kitchen?
+vocabulary/v_1872ecb7cb.mp3         |   17871 B | cooker
+vocabulary/v_09228dac15.mp3         |   19311 B | kitchen
+questions/G7_Q08.mp3                |   43784 B | Are there two bathrooms in your house?
+vocabulary/v_f2ad7c4068.mp3         |   20751 B | bathrooms
+questions/G7_Q09.mp3                |   49544 B | What is your brother doing in the kitchen?
+vocabulary/v_562a5db52b.mp3         |   16431 B | doing
+questions/G7_Q10.mp3                |   74499 B | My bedroom has a bed, a wardrobe and a bookshelf.
+options/G7_Q10_C.mp3                |   16904 B | there is
+options/G7_Q10_D.mp3                |   16904 B | there are
+vocabulary/v_001cbc059a.mp3         |   14031 B | bed
+vocabulary/v_e1c8ac3399.mp3         |   22666 B | wardrobe
+vocabulary/v_b75624ce7f.mp3         |   17871 B | bookshelf
+questions/G7_Q11.mp3                |   67781 B | My cousin has a round face and a small nose.
+options/G7_Q11_A.mp3                |   67301 B | My cousin have a round face and a small nose.
+options/G7_Q11_B.mp3                |   62021 B | My cousin has round face and small nose.
+options/G7_Q11_C.mp3                |   68261 B | My cousin is a round face and a small nose.
+options/G7_Q11_D.mp3                |   67781 B | My cousin has a round face and a small nose.
+vocabulary/v_73d0622855.mp3         |   18346 B | cousin
+vocabulary/v_9bbd993d9d.mp3         |   16426 B | round
+vocabulary/v_d5ca322453.mp3         |   16906 B | face
+vocabulary/v_eb5c1399a8.mp3         |   16906 B | small
+vocabulary/v_41d1de28e9.mp3         |   17386 B | nose
+questions/G7_Q12.mp3                |   41859 B | What does your best friend look like?

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>POSSESSIVE CASE (SỞ HỮU CÁCH) | 50 Interactive Exercises</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .grammar-mini {
+      margin-top: 8px;
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.84rem;
+      background: #ffffff;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid #bfdbfe;
+    }
+    .grammar-mini th {
+      background: #1d4ed8;
+      color: #ffffff;
+      text-align: left;
+      padding: 5px 10px;
+      font-weight: 700;
+    }
+    .grammar-mini td {
+      padding: 4px 10px;
+      border-top: 1px solid #e2e8f0;
+      color: #1e293b;
+    }
+    .grammar-mini tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+    .grammar-mini code {
+      background: #eff6ff;
+      color: #1d4ed8;
+      padding: 1px 5px;
+      border-radius: 5px;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <div class="stage-16-9">
+    <!-- HEADER -->
+    <header class="app-header">
+      <div class="header-row">
+        <div class="brand-wrap">
+          <span class="brand-pill">POSSESSIVE CASE – SỞ HỮU CÁCH</span>
+          <span class="ex-title-head" id="exTitleHead">Chọn bài tập bên dưới (5 Bài · 50 Câu)</span>
+        </div>
+        <div class="header-pills">
+          <span class="q-pill" id="qCounter">QUESTION 00/50</span>
+          <span class="score-pill">
+            <span class="s-ok">✅ <span id="scoreCorrect">0</span></span>
+            <span>|</span>
+            <span class="s-bad">❌ <span id="scoreWrong">0</span></span>
+          </span>
+        </div>
+      </div>
+      <div class="progress-track" aria-hidden="true">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="app-main">
+      <!-- HOME SCREEN -->
+      <section class="screen home-screen active" id="screenHome">
+        <div class="home-hero">
+          <h2>POSSESSIVE CASE – SỞ HỮU CÁCH (’S / ’)</h2>
+          <p><strong>Cách dùng:</strong> Diễn tả sự sở hữu hoặc mối quan hệ giữa người/vật · Trọn bộ <strong>5 bài tập – 50 câu hỏi chuẩn</strong> · Phát âm giọng <strong>Kokoro Bella (en-US)</strong> · Chạy 100% Offline.</p>
+          <table class="grammar-mini">
+            <thead>
+              <tr>
+                <th>Trường hợp</th>
+                <th>Quy tắc và ví dụ</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Danh từ số ít</strong></td>
+                <td><code>N + ’s</code>: <strong>Lan’s room</strong> (phòng của Lan)</td>
+              </tr>
+              <tr>
+                <td><strong>Danh từ số nhiều có -s</strong></td>
+                <td><code>N + ’</code>: <strong>my parents’ room</strong> (phòng của bố mẹ)</td>
+              </tr>
+              <tr>
+                <td><strong>Danh từ số nhiều không có -s</strong></td>
+                <td><code>N + ’s</code>: <strong>children’s toys</strong> (đồ chơi của trẻ em)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="ex-grid" id="homeExGrid"></div>
+      </section>
+
+      <!-- QUIZ SCREEN (1 QUESTION PER SCREEN) -->
+      <section class="screen quiz-screen" id="screenQuiz">
+        <div class="quiz-top">
+          <div class="illus-frame">
+            <img id="qImage" src="images/B1_Q01.jpg" alt="Illustration" />
+          </div>
+          <div class="q-panel">
+            <div class="rule-chip" id="ruleChip"></div>
+            <div class="q-box" id="qBox" role="button" tabindex="0" title="Bấm vào khung câu để nghe câu hỏi">
+              <div class="q-sentence" id="qSentence"></div>
+            </div>
+            <div class="feedback-box" id="feedbackBox" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+        <div id="answerArea"></div>
+      </section>
+
+      <!-- RESULT SCREEN -->
+      <section class="screen result-screen" id="screenResult">
+        <div style="font-size:3.5rem;">🏆</div>
+        <h2 style="font-size:1.85rem; color:#1e3a8a;" id="resTitle">HOÀN THÀNH BÀI TẬP</h2>
+        <div class="res-grid">
+          <div class="res-card"><strong id="resTotal">0</strong><span>Tổng số câu</span></div>
+          <div class="res-card"><strong style="color:var(--success);" id="resCorrect">0</strong><span>Số câu đúng</span></div>
+          <div class="res-card"><strong style="color:var(--danger);" id="resWrong">0</strong><span>Số câu sai</span></div>
+          <div class="res-card"><strong style="color:var(--primary);" id="resPercent">0%</strong><span>Độ chính xác</span></div>
+        </div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap; justify-content:center; margin-top:8px;">
+          <button type="button" class="f-btn primary" id="btnReviewWrong" style="display:none;">🔎 REVIEW CÂU SAI</button>
+          <button type="button" class="f-btn success" id="btnResultReplay">🔀 REPLAY (XÁO TRỘN)</button>
+          <button type="button" class="f-btn" id="btnResultHome">🏠 HOME</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="app-footer">
+      <div class="f-group">
+        <a class="f-btn" id="btnPortalHome" href="../index.html" style="text-decoration:none;display:inline-flex;align-items:center;">📚 MỤC LỤC</a>
+        <button type="button" class="f-btn" id="btnHome">🏠 HOME</button>
+        <button type="button" class="f-btn" id="btnReplay" disabled>🔀 REPLAY</button>
+        <button type="button" class="f-btn sound-on" id="btnSound">SOUND ON</button>
+      </div>
+      <div class="f-group">
+        <button type="button" class="f-btn" id="btnBack" disabled>← BACK</button>
+        <button type="button" class="f-btn primary" id="btnNext" disabled>NEXT →</button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- CLICK-TO-LOOKUP WORD POPUP (NO SPEAKER ICON) -->
+  <div class="word-popup" id="wordPopup" role="dialog" aria-label="Tra từ vựng">
+    <div class="wp-head">
+      <span class="wp-word" id="wpWord"></span>
+    </div>
+    <div class="wp-meta">
+      <span class="wp-ipa" id="wpIpa"></span>
+      <span class="wp-pos" id="wpPos"></span>
+    </div>
+    <div class="wp-vi" id="wpVi"></div>
+  </div>
+
+  <script src="js/questions.js"></script>
+  <script src="js/vocabulary.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/scoring.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

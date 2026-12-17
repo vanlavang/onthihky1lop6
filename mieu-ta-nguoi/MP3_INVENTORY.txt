@@ -1,0 +1,375 @@
+MP3 INVENTORY – Miêu tả người (mieu-ta-nguoi.docx) | Kokoro Bella en-US
+================================================================================
+options/D1_Q01_A.mp3                |   28419 B | broad shoulders
+options/D1_Q01_B.mp3                |   22179 B | curly hair
+options/D1_Q01_C.mp3                |   26979 B | round glasses
+options/D1_Q01_D.mp3                |   20739 B | big eyes
+options/D1_Q02_A.mp3                |   14499 B | shy
+options/D1_Q02_B.mp3                |   17859 B | funny
+options/D1_Q02_C.mp3                |   25059 B | hard-working
+options/D1_Q02_D.mp3                |   15939 B | slim
+options/D1_Q03_A.mp3                |   18351 B | friendly
+options/D1_Q03_B.mp3                |   19299 B | active
+options/D1_Q03_D.mp3                |   16899 B | curly
+options/D1_Q04_A.mp3                |   24579 B | personality
+options/D1_Q04_B.mp3                |   20259 B | appearance
+options/D1_Q04_C.mp3                |   20751 B | classmate
+options/D1_Q04_D.mp3                |   17379 B | body
+options/D1_Q05_A.mp3                |   20739 B | creative
+options/D1_Q05_D.mp3                |   16911 B | quiet
+options/D1_Q06_A.mp3                |   19311 B | careful
+options/D1_Q06_B.mp3                |   20739 B | confident
+options/D1_Q06_C.mp3                |   17859 B | blonde
+options/D1_Q07_B.mp3                |   20259 B | shoulder
+options/D1_Q07_C.mp3                |   19779 B | hairstyle
+options/D1_Q08_A.mp3                |   20751 B | glasses
+options/D1_Q08_C.mp3                |   20739 B | short hair
+options/D1_Q08_D.mp3                |   23139 B | small nose
+options/D1_Q09_C.mp3                |   18819 B | kind
+options/D1_Q10_B.mp3                |   19779 B | long hair
+options/D1_Q11_A.mp3                |   12571 B | at
+options/D1_Q11_B.mp3                |   13531 B | to
+options/D1_Q11_C.mp3                |   14991 B | for
+options/D1_Q11_D.mp3                |   15946 B | from
+options/D1_Q12_C.mp3                |   18819 B | hobbies
+options/D1_Q12_D.mp3                |   19299 B | feelings
+options/D1_Q13_C.mp3                |   18819 B | caring
+options/D2_Q01_A.mp3                |   38019 B | She is friendly and careful.
+options/D2_Q01_B.mp3                |   30339 B | She is drawing now.
+options/D2_Q01_C.mp3                |   25059 B | In Room 5.
+options/D2_Q01_D.mp3                |   28419 B | At three o'clock.
+options/D2_Q02_A.mp3                |   28419 B | She has long hair.
+options/D2_Q02_B.mp3                |   36099 B | She is friendly and funny.
+options/D2_Q02_C.mp3                |   34179 B | She is talking to Hoa.
+options/D2_Q02_D.mp3                |   30819 B | She walks to school.
+options/D2_Q03_A.mp3                |   40419 B | What your best friend looks like?
+options/D2_Q03_B.mp3                |   41859 B | What does your best friend look like?
+options/D2_Q03_C.mp3                |   43299 B | What is your best friend look like?
+options/D2_Q03_D.mp3                |   39939 B | What do your best friend look like?
+options/D2_Q04_A.mp3                |   55304 B | Our new classmate are friendly and helpful.
+options/D2_Q04_B.mp3                |   54824 B | Our new classmate is friendly and helpful.
+options/D2_Q04_C.mp3                |   50984 B | Our new classmate friendly and helpful.
+options/D2_Q04_D.mp3                |   52904 B | Our new classmate is friend and helpful.
+options/D2_Q05_A.mp3                |   67301 B | My cousin have a round face and a small nose.
+options/D2_Q05_B.mp3                |   62021 B | My cousin has round face and small nose.
+options/D2_Q05_C.mp3                |   68261 B | My cousin is a round face and a small nose.
+options/D2_Q05_D.mp3                |   67781 B | My cousin has a round face and a small nose.
+options/D2_Q06_A.mp3                |   41379 B | Lan's hair is long and curly.
+options/D2_Q06_B.mp3                |   42819 B | Lan's hair is short and curly.
+options/D2_Q06_C.mp3                |   43779 B | Lan's hair is long and straight.
+options/D2_Q06_D.mp3                |   43779 B | Lan's hair is short and straight.
+options/D2_Q07_A.mp3                |   15941 B | has
+options/D2_Q07_B.mp3                |   15461 B | long
+options/D2_Q07_C.mp3                |   15461 B | black
+options/D2_Q07_D.mp3                |   15941 B | hairs
+options/D3_Q01_A.mp3                |   21219 B | considerate
+options/D3_Q02_C.mp3                |   20739 B | sociable
+options/D3_Q03_C.mp3                |   16899 B | loving
+options/D3_Q03_D.mp3                |   19779 B | diligent
+options/D3_Q04_A.mp3                |   20739 B | inventive
+options/D3_Q05_B.mp3                |   17379 B | smart
+options/D3_Q06_D.mp3                |   19779 B | selfish
+options/D3_Q07_B.mp3                |   17379 B | clever
+options/D3_Q07_C.mp3                |   18819 B | serious
+options/D3_Q09_B.mp3                |   17861 B | lazy
+questions/D1_Q01.mp3                |   78339 B | Mai's curly hair falls in soft curls around her face.
+questions/D1_Q02.mp3                |   99939 B | Ben is hard-working; he finishes every task carefully on time.
+questions/D1_Q03.mp3                |   66339 B | Her warm smile makes her look friendly to others.
+questions/D1_Q04.mp3                |   59139 B | Tom has a slim body and broad shoulders.
+questions/D1_Q05.mp3                |   74499 B | A creative student often thinks of new ideas.
+questions/D1_Q06.mp3                |   86499 B | Nina feels confident when speaking before the whole class.
+questions/D1_Q07.mp3                |   91299 B | Her personality is cheerful, caring, and active at school.
+questions/D1_Q08.mp3                |   64899 B | The boy cannot read clearly without his glasses.
+questions/D1_Q09.mp3                |   81699 B | Lucy often helps younger students because she is kind.
+questions/D1_Q10.mp3                |   54819 B | Lan's long hair falls past her shoulders.
+questions/D1_Q11.mp3                |   70179 B | Linh is always friendly to everyone in her group.
+questions/D1_Q12.mp3                |   99939 B | Hair, eye colour, and height are details about a person's appearance.
+questions/D1_Q13.mp3                |  137379 B | Anna always shares her things and helps classmates when they have problems. She is very caring.
+questions/D2_Q01.mp3                |   41859 B | What is your new classmate like?
+questions/D2_Q02.mp3                |   41859 B | What is the new student like?
+questions/D2_Q03.mp3                |   41859 B | What does your best friend look like?
+questions/D2_Q04.mp3                |   54824 B | Our new classmate is friendly and helpful.
+questions/D2_Q05.mp3                |   67781 B | My cousin has a round face and a small nose.
+questions/D2_Q06.mp3                |   40419 B | Lan has long curly hair.
+questions/D2_Q07.mp3                |   49059 B | My sister has long black hairs.
+questions/D3_Q01.mp3                |   65859 B | Our new classmate is caring and shares her notes.
+questions/D3_Q02.mp3                |   79779 B | Leo is friendly and talks easily with new students.
+questions/D3_Q03.mp3                |   86019 B | Mai is hard-working and finishes every task on time.
+questions/D3_Q04.mp3                |   90339 B | Ben is creative and designs unusual birthday cards.
+questions/D3_Q05.mp3                |   55779 B | Tom is clever and learns things quickly.
+questions/D3_Q06.mp3                |   89859 B | Mia is kind and often shares her snacks with her classmates.
+questions/D3_Q07.mp3                |   91779 B | Jack is funny and often makes everyone laugh at the summer camp.
+questions/D3_Q08.mp3                |   70179 B | Linh is a little shy when she meets new people.
+questions/D3_Q09.mp3                |   81699 B | Nam is very hard-working and finishes all his tasks.
+questions/D4_Q01.mp3                |   40899 B | Mai has long, curly hair.
+questions/D4_Q02.mp3                |   41859 B | My best friend is very kind.
+questions/D4_Q03.mp3                |   40899 B | Ben has short blonde hair.
+questions/D4_Q04.mp3                |   50019 B | My best friend is a girl with long hair.
+questions/D4_Q05.mp3                |   38019 B | Anna is a girl with glasses.
+questions/D4_Q06.mp3                |   36099 B | She has long curly hair.
+questions/D4_Q07.mp3                |   43788 B | My classmate is very careful.
+questions/D4_Q08.mp3                |   49068 B | Ben is not wearing glasses today.
+questions/D5_Q01.mp3                |  148899 B | Anna cares about how her classmates feel and always checks if they need support. She is very caring.
+questions/D5_Q02.mp3                |  101859 B | Ben feels nervous when he talks to people he does not know. He is shy.
+questions/D5_Q03.mp3                |  136419 B | Lucy enjoys talking to new students and quickly gets along with them. She is very friendly.
+questions/D5_Q04.mp3                |   96099 B | Tom often makes his classmates laugh with his jokes. He is funny.
+questions/D5_Q05.mp3                |  120579 B | Mia joins many sports and school activities every week. She is very active.
+questions/D5_Q06.mp3                |  119139 B | David studies seriously and always completes his schoolwork. He is hard-working.
+questions/D5_Q07.mp3                |  102339 B | Nam is comfortable speaking in front of the whole class. He is confident.
+questions/D5_Q08.mp3                |   96099 B | Leo is tall and thin, with very little body fat. He is slim.
+questions/D5_Q09.mp3                |  105219 B | Being kind, shy or confident describes a person's personality.
+sentences/D2_Q01_ans.mp3            |   38023 B | She is friendly and careful.
+sentences/D2_Q02_ans.mp3            |   36103 B | She is friendly and funny.
+sentences/D2_Q06_ans.mp3            |   41383 B | Lan's hair is long and curly.
+sentences/D2_Q07_fixed.mp3          |   46185 B | My sister has long black hair.
+sentences/D3_Q01_ans.mp3            |   21223 B | considerate
+sentences/D3_Q02_ans.mp3            |   20743 B | sociable
+sentences/D3_Q03_ans.mp3            |   19783 B | diligent
+sentences/D3_Q04_ans.mp3            |   20743 B | inventive
+sentences/D3_Q05_ans.mp3            |   17383 B | smart
+sentences/D3_Q06_ans.mp3            |   19783 B | selfish
+sentences/D3_Q07_ans.mp3            |   18823 B | serious
+sentences/D3_Q08_ans.mp3            |   20743 B | confident
+sentences/D3_Q09_ans.mp3            |   17861 B | lazy
+sentences/D4_Q01_ans.mp3            |   41383 B | Mai's hair is long and curly.
+sentences/D4_Q02_ans.mp3            |   62983 B | My best friend has a kind personality.
+sentences/D4_Q03_ans.mp3            |   45703 B | Ben's hair is short and blonde.
+sentences/D4_Q04_ans.mp3            |   38503 B | My best friend has long hair.
+sentences/D4_Q05_ans.mp3            |   31303 B | Anna wears glasses.
+sentences/D4_Q06_ans.mp3            |   36103 B | She has long curly hair.
+sentences/D4_Q07_ans.mp3            |   43788 B | My classmate is very careful.
+sentences/D4_Q08_ans.mp3            |   49068 B | Ben is not wearing glasses today.
+sentences/D5_Q01_ans.mp3            |   18823 B | caring
+sentences/D5_Q02_ans.mp3            |   14503 B | shy
+sentences/D5_Q03_ans.mp3            |   18351 B | friendly
+sentences/D5_Q04_ans.mp3            |   17863 B | funny
+sentences/D5_Q05_ans.mp3            |   19303 B | active
+sentences/D5_Q06_ans.mp3            |   25063 B | hard-working
+sentences/D5_Q07_ans.mp3            |   20743 B | confident
+sentences/D5_Q08_ans.mp3            |   15943 B | slim
+sentences/D5_Q09_ans.mp3            |   24583 B | personality
+vocabulary/v_01b6e20344.mp3         |   13531 B | to
+vocabulary/v_030fddce74.mp3         |   17866 B | blonde
+vocabulary/v_07cc694b9b.mp3         |   19311 B | time
+vocabulary/v_088495f309.mp3         |   19786 B | sports
+vocabulary/v_0a7cbd25cb.mp3         |   16894 B | walks
+vocabulary/v_0c7b95ee2d.mp3         |   16906 B | younger
+vocabulary/v_0cc175b9c0.mp3         |   13061 B | a
+vocabulary/v_0d149b90e7.mp3         |   11146 B | it
+vocabulary/v_0d8dc086e1.mp3         |   13546 B | fat
+vocabulary/v_0f52640382.mp3         |   15461 B | long
+vocabulary/v_0f759dd1ea.mp3         |   17386 B | Leo
+vocabulary/v_0ffe34b4e0.mp3         |   17853 B | lazy
+vocabulary/v_12a032ce91.mp3         |   18351 B | people
+vocabulary/v_13b5bfe96f.mp3         |   13541 B | in
+vocabulary/v_152f655a1f.mp3         |   18816 B | hobbies
+vocabulary/v_162e31afc5.mp3         |   16412 B | our
+vocabulary/v_172522ec10.mp3         |   17386 B | David
+vocabulary/v_172a8327fc.mp3         |   16906 B | week
+vocabulary/v_18643bd499.mp3         |   16906 B | curls
+vocabulary/v_18b049cc8d.mp3         |   13051 B | an
+vocabulary/v_1a699ad5e0.mp3         |   13546 B | boy
+vocabulary/v_1ffd9e753c.mp3         |   15461 B | black
+vocabulary/v_20f46557da.mp3         |   17386 B | checks
+vocabulary/v_215207dff5.mp3         |   20751 B | glasses
+vocabulary/v_22af645d18.mp3         |   14031 B | new
+vocabulary/v_22c78aadb8.mp3         |   15951 B | Nam
+vocabulary/v_23a58bf927.mp3         |   13546 B | with
+vocabulary/v_27792947ed.mp3         |   20746 B | details
+vocabulary/v_28ca53d2b7.mp3         |   12586 B | girl
+vocabulary/v_296cc9a02b.mp3         |   17386 B | colour
+vocabulary/v_29a5417a3e.mp3         |   17871 B | around
+vocabulary/v_29d0b8d9da.mp3         |   16906 B | makes
+vocabulary/v_2b28587f6d.mp3         |   14991 B | Mai
+vocabulary/v_2bb3d86d95.mp3         |   13066 B | they
+vocabulary/v_2c5ca38849.mp3         |   15466 B | Hair
+vocabulary/v_2cb1ad4f3e.mp3         |   18346 B | tasks
+vocabulary/v_2ecf5c61f3.mp3         |   19776 B | selfish
+vocabulary/v_2edc1729a9.mp3         |   18346 B | broad
+vocabulary/v_2f44417567.mp3         |   17871 B | before
+vocabulary/v_307a0b9028.mp3         |   15941 B | hairs
+vocabulary/v_327341eff7.mp3         |   16906 B | cares
+vocabulary/v_3309a7a794.mp3         |   15941 B | has
+vocabulary/v_34b7da764b.mp3         |   16906 B | Tom
+vocabulary/v_356c9ee60e.mp3         |   14506 B | whole
+vocabulary/v_35d6d33467.mp3         |   16911 B | three
+vocabulary/v_364d28ceb3.mp3         |   14506 B | shy
+vocabulary/v_36ea88c425.mp3         |   14986 B | thin
+vocabulary/v_389c96dcef.mp3         |   24580 B | personality
+vocabulary/v_393070777b.mp3         |   16906 B | meets
+vocabulary/v_39c8942e10.mp3         |   10186 B | if
+vocabulary/v_3a7ec495ee.mp3         |   17377 B | straight
+vocabulary/v_3af00c6cad.mp3         |   16911 B | friend
+vocabulary/v_3ddaeb82fb.mp3         |   17866 B | smile
+vocabulary/v_3e15fba2cf.mp3         |   25066 B | hard-working
+vocabulary/v_3edcd7742b.mp3         |   18346 B | learns
+vocabulary/v_3f4cede61a.mp3         |   15946 B | Being
+vocabulary/v_4015e9ce43.mp3         |   14501 B | are
+vocabulary/v_40cd8a09d7.mp3         |   20266 B | schoolwork
+vocabulary/v_41d1de28e9.mp3         |   17386 B | nose
+vocabulary/v_434990c8a2.mp3         |   19306 B | support
+vocabulary/v_4358b5009c.mp3         |   16426 B | notes
+vocabulary/v_43860ebfc1.mp3         |   17376 B | o'clock
+vocabulary/v_4623a63aa0.mp3         |   19311 B | careful
+vocabulary/v_46b3931b99.mp3         |   16426 B | about
+vocabulary/v_478f3a4c51.mp3         |   17866 B | task
+vocabulary/v_492bd93456.mp3         |   14986 B | gets
+vocabulary/v_492e664014.mp3         |   19786 B | cards
+vocabulary/v_49a6d936e3.mp3         |   16414 B | Ben's
+vocabulary/v_4a2028ecea.mp3         |   13071 B | What
+vocabulary/v_4ab902905c.mp3         |   15466 B | looks
+vocabulary/v_4ac0803bda.mp3         |   16911 B | wearing
+vocabulary/v_4de6581944.mp3         |   16414 B | isn't
+vocabulary/v_4f09daa9d9.mp3         |   17866 B | short
+vocabulary/v_4ff9fc6e4e.mp3         |   15946 B | Jack
+vocabulary/v_5102ecd3d4.mp3         |   13546 B | Mia
+vocabulary/v_5440e70c43.mp3         |   16901 B | does
+vocabulary/v_556966c783.mp3         |   16911 B | quiet
+vocabulary/v_558c9244a6.mp3         |   18826 B | quickly
+vocabulary/v_5759b7c571.mp3         |   18824 B | aren't
+vocabulary/v_58110c37b2.mp3         |   17866 B | jokes
+vocabulary/v_58b21a134b.mp3         |   17386 B | clever
+vocabulary/v_5970929a42.mp3         |   16431 B | don't
+vocabulary/v_59a7709f7e.mp3         |   16896 B | doesn't
+vocabulary/v_5e2bab0ecb.mp3         |   16906 B | others
+vocabulary/v_609f889836.mp3         |   22186 B | activities
+vocabulary/v_62cc0b4ebb.mp3         |   13071 B | your
+vocabulary/v_639bae9ac6.mp3         |   13551 B | you
+vocabulary/v_65b50b04a6.mp3         |   15466 B | his
+vocabulary/v_66b834d95f.mp3         |   18346 B | clearly
+vocabulary/v_66c2500371.mp3         |   16906 B | along
+vocabulary/v_6864f389d9.mp3         |   14971 B | My
+vocabulary/v_68e2d83709.mp3         |   18346 B | past
+vocabulary/v_6b1628b016.mp3         |   17386 B | summer
+vocabulary/v_6bd0973b83.mp3         |   20266 B | unusual
+vocabulary/v_6bfd92047e.mp3         |   16895 B | loving
+vocabulary/v_6ce1a133fa.mp3         |   13066 B | tall
+vocabulary/v_6e28a52381.mp3         |   18346 B | carefully
+vocabulary/v_6f96cfdfe5.mp3         |   13066 B | he
+vocabulary/v_72810d6f5f.mp3         |   19786 B | talking
+vocabulary/v_73d0622855.mp3         |   18346 B | cousin
+vocabulary/v_73f50c9f17.mp3         |   15471 B | Lan
+vocabulary/v_74c6abe13f.mp3         |   16419 B | helps
+vocabulary/v_7516c3b355.mp3         |   16901 B | school
+vocabulary/v_75d37c6cbf.mp3         |   19306 B | students
+vocabulary/v_7a069c2385.mp3         |   20257 B | shoulder
+vocabulary/v_7d0db380a5.mp3         |   12571 B | at
+vocabulary/v_7d2ff4698e.mp3         |   16894 B | wears
+vocabulary/v_7ea108a59a.mp3         |   22666 B | describes
+vocabulary/v_7fe4771c00.mp3         |   14991 B | Ben
+vocabulary/v_80f4fdd781.mp3         |   17386 B | falls
+vocabulary/v_8119fbbffa.mp3         |   18826 B | snacks
+vocabulary/v_828e096fef.mp3         |   20746 B | creative
+vocabulary/v_83ab982dd0.mp3         |   17374 B | every
+vocabulary/v_841a2d689a.mp3         |   17386 B | body
+vocabulary/v_85de3e4d9a.mp3         |   20738 B | inventive
+vocabulary/v_865c0c0b4a.mp3         |   14010 B | I
+vocabulary/v_8704daa9d5.mp3         |   17866 B | funny
+vocabulary/v_88698b6a45.mp3         |   14986 B | feel
+vocabulary/v_892da3d819.mp3         |   14991 B | Linh
+vocabulary/v_8bf8854beb.mp3         |   13066 B | of
+vocabulary/v_8c319f28d8.mp3         |   17374 B | smart
+vocabulary/v_8c4291f695.mp3         |   15466 B | look
+vocabulary/v_8cd283d8b7.mp3         |   16906 B | many
+vocabulary/v_8d8a1b7387.mp3         |   22186 B | problems
+vocabulary/v_8fc42c6ddf.mp3         |   11612 B | the
+vocabulary/v_90b669f262.mp3         |   19311 B | opposite
+vocabulary/v_910386f31a.mp3         |   19783 B | finishes
+vocabulary/v_910955a907.mp3         |   14021 B | be
+vocabulary/v_95a26d4928.mp3         |   16911 B | Lan's
+vocabulary/v_95eb60add4.mp3         |   19776 B | closest
+vocabulary/v_963ddb6ac7.mp3         |   16906 B | Mai's
+vocabulary/v_97bc592b27.mp3         |   14026 B | now
+vocabulary/v_9810784ce1.mp3         |   16911 B | hoa
+vocabulary/v_9aeef72f66.mp3         |   20259 B | appearance
+vocabulary/v_9bbd993d9d.mp3         |   16426 B | round
+vocabulary/v_9eb0d040ef.mp3         |   14492 B | she
+vocabulary/v_9f2c34b95f.mp3         |   20266 B | cheerful
+vocabulary/v_a086c3e969.mp3         |   18346 B | studies
+vocabulary/v_a12b4ea43c.mp3         |   18346 B | joins
+vocabulary/v_a156a643bc.mp3         |   16426 B | cannot
+vocabulary/v_a181a60376.mp3         |   12586 B | all
+vocabulary/v_a1b892b69f.mp3         |   19306 B | person's
+vocabulary/v_a203b37a79.mp3         |   21711 B | classmates
+vocabulary/v_a2a551a645.mp3         |   13061 B | is
+vocabulary/v_a2f2ed4f8e.mp3         |   16414 B | class
+vocabulary/v_a310e76584.mp3         |   15933 B | eyes
+vocabulary/v_a43b4caa46.mp3         |   13071 B | her
+vocabulary/v_a70f9e38ff.mp3         |   16426 B | Anna
+vocabulary/v_a8f3116656.mp3         |   16906 B | thinks
+vocabulary/v_a957a3153e.mp3         |   18346 B | warm
+vocabulary/v_aa9009f646.mp3         |   19297 B | feelings
+vocabulary/v_aae6635e04.mp3         |   15951 B | little
+vocabulary/v_acc1e45709.mp3         |   20266 B | seriously
+vocabulary/v_ad82e95a9c.mp3         |   16906 B | camp
+vocabulary/v_af974c9e88.mp3         |   20737 B | sociable
+vocabulary/v_af9dc3cd6c.mp3         |   14026 B | know
+vocabulary/v_b42dad5453.mp3         |   14973 B | have
+vocabulary/v_b435e227d5.mp3         |   16906 B | height
+vocabulary/v_b702dbe559.mp3         |   20746 B | ideas
+vocabulary/v_bbe23d9062.mp3         |   20266 B | designs
+vocabulary/v_bd06738c4c.mp3         |   19777 B | diligent
+vocabulary/v_bd355b9029.mp3         |   20746 B | completes
+vocabulary/v_be1ab1632e.mp3         |   16431 B | like
+vocabulary/v_be5d5d3754.mp3         |   13066 B | and
+vocabulary/v_be68582f77.mp3         |   18351 B | friendly
+vocabulary/v_c04cd38aeb.mp3         |   13531 B | am
+vocabulary/v_c158b33d64.mp3         |   19791 B | helpful
+vocabulary/v_c327b49efd.mp3         |   18336 B | working
+vocabulary/v_c5e7dfaf77.mp3         |   16911 B | today
+vocabulary/v_c6646e2ff2.mp3         |   15946 B | slim
+vocabulary/v_c6c24400cd.mp3         |   17386 B | feels
+vocabulary/v_c76a5e84e4.mp3         |   19306 B | active
+vocabulary/v_c95d898a16.mp3         |   14986 B | laugh
+vocabulary/v_cc70865f1e.mp3         |   17381 B | because
+vocabulary/v_cc93ba2978.mp3         |   21220 B | considerate
+vocabulary/v_cd73502828.mp3         |   18346 B | student
+vocabulary/v_cf673f7ee8.mp3         |   19786 B | birthday
+vocabulary/v_d044d5b7d5.mp3         |   20751 B | classmate
+vocabulary/v_d1715efc5a.mp3         |   19786 B | speaking
+vocabulary/v_d4579b2688.mp3         |   14021 B | do
+vocabulary/v_d529e94150.mp3         |   15941 B | not
+vocabulary/v_d55669822f.mp3         |   14991 B | for
+vocabulary/v_d5ca322453.mp3         |   16906 B | face
+vocabulary/v_d64a84456a.mp3         |   18813 B | hard
+vocabulary/v_d72fc30394.mp3         |   19779 B | shoulders
+vocabulary/v_d8000efdcd.mp3         |   16906 B | curly
+vocabulary/v_d861877da5.mp3         |   14031 B | big
+vocabulary/v_d8eb876294.mp3         |   16896 B | drawing
+vocabulary/v_d939aaf7d2.mp3         |   18826 B | kind
+vocabulary/v_d98a07f849.mp3         |   15946 B | from
+vocabulary/v_da97859f45.mp3         |   18826 B | nervous
+vocabulary/v_daffd55e1b.mp3         |   19306 B | sister
+vocabulary/v_db0f6f37eb.mp3         |   15946 B | group
+vocabulary/v_db82206b1d.mp3         |   15471 B | best
+vocabulary/v_db88a0257c.mp3         |   14031 B | how
+vocabulary/v_dc58a79718.mp3         |   16426 B | soft
+vocabulary/v_df491a4de5.mp3         |   14981 B | when
+vocabulary/v_e2fae53ea1.mp3         |   20746 B | confident
+vocabulary/v_e58a50b35e.mp3         |   20743 B | enjoys
+vocabulary/v_e5bafd3db4.mp3         |   23620 B | hardworking
+vocabulary/v_e64c313202.mp3         |   16906 B | things
+vocabulary/v_e6ec529ba1.mp3         |   16906 B | front
+vocabulary/v_e81c4e4f2b.mp3         |   14021 B | or
+vocabulary/v_e877c56e4f.mp3         |   14979 B | need
+vocabulary/v_e886b5e8a9.mp3         |   14986 B | them
+vocabulary/v_eb34cb3eca.mp3         |   16906 B | shares
+vocabulary/v_eb5c1399a8.mp3         |   16906 B | small
+vocabulary/v_ec9ef514b9.mp3         |   19778 B | hairstyle
+vocabulary/v_ecae13117d.mp3         |   15951 B | read
+vocabulary/v_ecfb2ca942.mp3         |   19306 B | Lucy
+vocabulary/v_ed2b5c0139.mp3         |   14501 B | on
+vocabulary/v_ed53f733c0.mp3         |   16906 B | easily
+vocabulary/v_ed881bac63.mp3         |   20746 B | everyone
+vocabulary/v_f016441d00.mp3         |   16911 B | very
+vocabulary/v_f19bd0844e.mp3         |   14026 B | eye
+vocabulary/v_f2ceea1536.mp3         |   17866 B | Nina
+vocabulary/v_f5d29566f1.mp3         |   18826 B | caring
+vocabulary/v_f9f90eeaf4.mp3         |   18819 B | always
+vocabulary/v_fc0cb42fe6.mp3         |   16426 B | without
+vocabulary/v_fd168b4a17.mp3         |   16901 B | often
+vocabulary/v_fe56992af1.mp3         |   16906 B | talks
+vocabulary/v_fe9e1b90ba.mp3         |   18816 B | serious
+vocabulary/v_fef2576d54.mp3         |   14991 B | room
+vocabulary/v_ff1ccf57e9.mp3         |   13531 B | we
+vocabulary/v_ff52b9c1ee.mp3         |   20746 B | comfortable

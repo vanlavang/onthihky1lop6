@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Countable &amp; Uncountable Nouns – Danh từ đếm được &amp; không đếm được (Lớp 6)</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="stage-16-9">
+    <!-- HEADER -->
+    <header class="app-header">
+      <div class="header-row">
+        <div class="brand-wrap">
+          <span class="brand-pill">COUNTABLE &amp; UNCOUNTABLE</span>
+          <span class="ex-title-head" id="exTitleHead">Chọn bài tập bên dưới (5 Bài · 48 Câu)</span>
+        </div>
+        <div class="header-pills">
+          <button type="button" class="mnemonic-btn" id="btnMnemonic">★ LÝ THUYẾT ĐẾM ĐƯỢC &amp; KHÔNG ĐẾM ĐƯỢC</button>
+          <span class="q-pill" id="qCounter">QUESTION 00/48</span>
+          <span class="score-pill">
+            <span class="s-ok">✅ <span id="scoreCorrect">0</span></span>
+            <span>|</span>
+            <span class="s-bad">❌ <span id="scoreWrong">0</span></span>
+          </span>
+        </div>
+      </div>
+      <div class="progress-track" aria-hidden="true">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="app-main">
+      <!-- HOME SCREEN -->
+      <section class="screen home-screen active" id="screenHome">
+        <div class="home-hero">
+          <h2>DANH TỪ ĐẾM ĐƯỢC &amp; KHÔNG ĐẾM ĐƯỢC – COUNTABLE &amp; UNCOUNTABLE NOUNS (5 BÀI · 48 CÂU)</h2>
+          <p>Trọn bộ bài tập từ <code>countable-uncountable.docx</code> · Minh họa 3D từng câu · Giọng <strong>Kokoro Bella (en-US)</strong> · 100% Offline.</p>
+        </div>
+        <div class="ex-grid" id="homeExGrid"></div>
+      </section>
+
+      <!-- QUIZ SCREEN (1 QUESTION PER SCREEN) -->
+      <section class="screen quiz-screen" id="screenQuiz">
+        <div class="quiz-top">
+          <div class="illus-frame">
+            <img id="qImage" src="images/taking_photos.jpg" alt="Illustration" />
+          </div>
+          <div class="q-panel">
+            <div class="rule-chip" id="ruleChip"></div>
+            <div class="q-box" id="qBox" role="button" tabindex="0" title="Bấm vào khung câu để nghe câu hỏi">
+              <div class="q-sentence" id="qSentence"></div>
+            </div>
+            <div class="feedback-box" id="feedbackBox" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+        <div id="answerArea"></div>
+      </section>
+
+      <!-- RESULT SCREEN -->
+      <section class="screen result-screen" id="screenResult">
+        <div style="font-size:3.5rem;">🏆</div>
+        <h2 style="font-size:1.85rem; color:#1e3a8a;" id="resTitle">HOÀN THÀNH BÀI TẬP</h2>
+        <div class="res-grid">
+          <div class="res-card"><strong id="resTotal">0</strong><span>Tổng số câu</span></div>
+          <div class="res-card"><strong style="color:var(--success);" id="resCorrect">0</strong><span>Số câu đúng</span></div>
+          <div class="res-card"><strong style="color:var(--danger);" id="resWrong">0</strong><span>Số câu sai</span></div>
+          <div class="res-card"><strong style="color:var(--primary);" id="resPercent">0%</strong><span>Độ chính xác</span></div>
+        </div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap; justify-content:center; margin-top:8px;">
+          <button type="button" class="f-btn primary" id="btnReviewWrong" style="display:none;">🔎 REVIEW CÂU SAI</button>
+          <button type="button" class="f-btn success" id="btnResultReplay">🔀 REPLAY (XÁO TRỘN)</button>
+          <button type="button" class="f-btn" id="btnResultHome">🏠 HOME</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="app-footer">
+      <div class="f-group">
+        <a class="f-btn" id="btnPortalHome" href="../index.html" style="text-decoration:none;display:inline-flex;align-items:center;">📚 MỤC LỤC</a>
+        <button type="button" class="f-btn" id="btnHome">🏠 HOME</button>
+        <button type="button" class="f-btn" id="btnReplay" disabled>🔀 REPLAY</button>
+        <button type="button" class="f-btn sound-on" id="btnSound">SOUND ON</button>
+      </div>
+      <div class="f-group">
+        <button type="button" class="f-btn" id="btnBack" disabled>← BACK</button>
+        <button type="button" class="f-btn primary" id="btnNext" disabled>NEXT →</button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- THEORY MODAL (COUNTABLE & UNCOUNTABLE NOUNS) -->
+  <div class="mnemonic-modal" id="mnemonicModal" role="dialog" aria-modal="true" aria-label="Lý thuyết danh từ đếm được và không đếm được">
+    <div class="mnemonic-card">
+      <div class="mnemonic-head">
+        <h3>★ DANH TỪ ĐẾM ĐƯỢC &amp; KHÔNG ĐẾM ĐƯỢC (COUNTABLE &amp; UNCOUNTABLE NOUNS)</h3>
+        <button type="button" class="f-btn" id="btnCloseMnemonic">✕ Đóng</button>
+      </div>
+              <table style="width:100%; border-collapse:collapse; font-size:15px; margin-bottom:12px;">
+          <thead>
+            <tr style="background:#e0f2fe; color:#0369a1;">
+              <th style="padding:8px 10px; border:1px solid #bae6fd; text-align:left; width:50%;">Danh từ đếm được (Countable)</th>
+              <th style="padding:8px 10px; border:1px solid #bae6fd; text-align:left; width:50%;">Danh từ không đếm được (Uncountable)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td style="padding:8px 10px; border:1px solid #e2e8f0;">Có dạng số ít và số nhiều:<br><b>a book, two books, fifty caves</b></td>
+              <td style="padding:8px 10px; border:1px solid #e2e8f0;">Không thường có dạng số nhiều:<br><b>water, rice, milk, information, scenery, time</b></td>
+            </tr>
+            <tr style="background:#f8fafc;">
+              <td style="padding:8px 10px; border:1px solid #e2e8f0;">Dùng <b>a / an</b> với số ít:<br><i>a bottle, an island, a sofa</i></td>
+              <td style="padding:8px 10px; border:1px solid #e2e8f0;"><b>Không</b> dùng <b>a / an</b> trực tiếp:<br><i>Sai: a water, a scenery → Đúng: water, scenery</i></td>
+            </tr>
+            <tr>
+              <td style="padding:8px 10px; border:1px solid #e2e8f0;"><b>How many + N số nhiều?</b><br><i>How many bottles do you need?</i></td>
+              <td style="padding:8px 10px; border:1px solid #e2e8f0;"><b>How much + N không đếm được?</b><br><i>How much water do you need?</i></td>
+            </tr>
+            <tr style="background:#f8fafc;">
+              <td style="padding:8px 10px; border:1px solid #e2e8f0;">Lượng từ: <b>many, a few, few, several, some, any</b><br>Động từ: <b>There are + N số nhiều</b></td>
+              <td style="padding:8px 10px; border:1px solid #e2e8f0;">Lượng từ: <b>much, a little, little, some, any</b><br>Đơn vị đo: <i>a bottle of water, a glass of milk, a piece of advice</i></td>
+            </tr>
+          </tbody>
+        </table>
+      <div class="aof-rules">
+        <p class="aof-warn"><strong>Lưu ý:</strong> <code>some</code> dùng cho câu khẳng định &amp; lời mời/đề nghị lịch sự; <code>any</code> dùng cho câu phủ định &amp; câu hỏi · <code>a few / a little</code> (một ít, đủ dùng) khác <code>few / little</code> (rất ít, không đủ).</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CLICK-TO-LOOKUP WORD POPUP (NO SPEAKER ICON) -->
+  <div class="word-popup" id="wordPopup" role="dialog" aria-label="Tra từ vựng">
+    <div class="wp-head">
+      <span class="wp-word" id="wpWord"></span>
+    </div>
+    <div class="wp-meta">
+      <span class="wp-ipa" id="wpIpa"></span>
+      <span class="wp-pos" id="wpPos"></span>
+    </div>
+    <div class="wp-vi" id="wpVi"></div>
+  </div>
+
+  <script src="js/questions.js"></script>
+  <script src="js/vocabulary.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/scoring.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

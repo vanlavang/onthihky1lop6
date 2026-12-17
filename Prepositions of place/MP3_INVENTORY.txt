@@ -1,0 +1,184 @@
+MP3 INVENTORY – Prepositions of Place (Prepositions of place.docx) | Kokoro Bella en-US
+================================================================================
+questions/P1_Q01.mp3                |   78339 B | The lamp is next to the sofa; they are side by side.
+options/P1_Q01_A.mp3                |   18341 B | between
+options/P1_Q01_B.mp3                |   18341 B | under
+options/P1_Q01_C.mp3                |   18341 B | behind
+options/P1_Q01_D.mp3                |   22191 B | next to
+vocabulary/v_8fc42c6ddf.mp3         |   11612 B | The
+vocabulary/v_263addb761.mp3         |   16911 B | lamp
+vocabulary/v_a2a551a645.mp3         |   13061 B | is
+vocabulary/v_7a2cc8b443.mp3         |   18831 B | sofa
+vocabulary/v_2bb3d86d95.mp3         |   13066 B | they
+vocabulary/v_4015e9ce43.mp3         |   14501 B | are
+vocabulary/v_9c62ad1fc5.mp3         |   16426 B | side
+vocabulary/v_df3f079de6.mp3         |   14506 B | by
+questions/P1_Q02.mp3                |   55299 B | The pillow is under the desk, on the floor.
+options/P1_Q02_B.mp3                |   14501 B | on
+options/P1_Q02_C.mp3                |   16906 B | above
+vocabulary/v_028dbbfa27.mp3         |   17386 B | pillow
+vocabulary/v_b506e098cf.mp3         |   15951 B | desk
+vocabulary/v_ed2b5c0139.mp3         |   14501 B | on
+vocabulary/v_7515875808.mp3         |   16906 B | floor
+questions/P1_Q03.mp3                |   80739 B | The picture is behind the cupboard, so we cannot see it well.
+options/P1_Q03_A.mp3                |   19299 B | in front of
+vocabulary/v_5456fc54c7.mp3         |   20266 B | picture
+vocabulary/v_cba460eae6.mp3         |   18351 B | cupboard
+vocabulary/v_b807023f87.mp3         |   14501 B | so
+vocabulary/v_ff1ccf57e9.mp3         |   13531 B | we
+vocabulary/v_a156a643bc.mp3         |   16426 B | cannot
+vocabulary/v_1e8e42b87a.mp3         |   14506 B | see
+vocabulary/v_0d149b90e7.mp3         |   11146 B | it
+vocabulary/v_f9323f5b51.mp3         |   14506 B | well
+questions/P1_Q04.mp3                |   65379 B | The sofa is between the bookshelf and the lamp.
+options/P1_Q04_D.mp3                |   13541 B | in
+vocabulary/v_b75624ce7f.mp3         |   17871 B | bookshelf
+vocabulary/v_be5d5d3754.mp3         |   13066 B | and
+questions/P1_Q05.mp3                |   31779 B | The clock is on the wall.
+vocabulary/v_05531b19bb.mp3         |   16906 B | clock
+vocabulary/v_2d86bdac01.mp3         |   14991 B | wall
+questions/P1_Q06.mp3                |   62499 B | The desk is between the bed and the wardrobe.
+vocabulary/v_001cbc059a.mp3         |   14031 B | bed
+vocabulary/v_e1c8ac3399.mp3         |   22666 B | wardrobe
+questions/P1_Q07.mp3                |   75459 B | The lamp is next to the sofa. It is right beside it.
+vocabulary/v_7c4f294078.mp3         |   15946 B | right
+vocabulary/v_0e4097b084.mp3         |   18346 B | beside
+questions/P1_Q08.mp3                |   87939 B | The school bag is under the chair. You have to bend down to get it.
+vocabulary/v_7516c3b355.mp3         |   16901 B | school
+vocabulary/v_4a82715423.mp3         |   14986 B | bag
+vocabulary/v_a09272b534.mp3         |   16426 B | chair
+vocabulary/v_639bae9ac6.mp3         |   13551 B | You
+vocabulary/v_b42dad5453.mp3         |   14973 B | have
+vocabulary/v_01b6e20344.mp3         |   13531 B | to
+vocabulary/v_edc684181e.mp3         |   13546 B | bend
+vocabulary/v_74e8333ad1.mp3         |   14986 B | down
+vocabulary/v_b5eda0a745.mp3         |   14492 B | get
+questions/P1_Q09.mp3                |   99939 B | The garden is behind the house, so you cannot see it from the street in front.
+vocabulary/v_e2704f30f5.mp3         |   17866 B | garden
+vocabulary/v_2ca63cddd5.mp3         |   15471 B | house
+vocabulary/v_d98a07f849.mp3         |   15946 B | from
+vocabulary/v_1f4a9685e3.mp3         |   17381 B | street
+vocabulary/v_13b5bfe96f.mp3         |   13541 B | in
+vocabulary/v_e6ec529ba1.mp3         |   16906 B | front
+questions/P1_Q10.mp3                |   87939 B | The sofa is in front of the TV, so we can watch it easily.
+vocabulary/v_c9a1fdac6e.mp3         |   18811 B | TV
+vocabulary/v_2c61ebff5a.mp3         |   14506 B | can
+vocabulary/v_d2974c96dc.mp3         |   16906 B | watch
+vocabulary/v_ed53f733c0.mp3         |   16906 B | easily
+questions/P1_Q11.mp3                |   59139 B | The café is between the bank and the bookshop.
+options/P1_Q11_A.mp3                |   14019 B | among
+options/P1_Q11_C.mp3                |   16419 B | through
+options/P1_Q11_D.mp3                |   15946 B | from
+vocabulary/v_a041fd74f6.mp3         |   14506 B | caf
+vocabulary/v_bd5af1f610.mp3         |   14986 B | bank
+vocabulary/v_2a4a0bf95d.mp3         |   17866 B | bookshop
+questions/P1_Q12.mp3                |   90339 B | The pharmacy shares a wall with the bank, so it is next to the bank.
+options/P1_Q12_C.mp3                |   21699 B | across from
+options/P1_Q12_D.mp3                |   20739 B | far from
+vocabulary/v_bf4e28785a.mp3         |   20266 B | pharmacy
+vocabulary/v_eb34cb3eca.mp3         |   16906 B | shares
+vocabulary/v_23a58bf927.mp3         |   13546 B | with
+questions/P1_Q13.mp3                |   79299 B | The bank faces the school, so it is across from the school.
+options/P1_Q13_C.mp3                |   18819 B | inside
+vocabulary/v_dc7871988d.mp3         |   20746 B | faces
+questions/P2_Q01.mp3                |   26508 B | Where is the lamp?
+options/P2_Q01_A.mp3                |   32739 B | It is next to the sofa.
+options/P2_Q01_B.mp3                |   26019 B | It is a lamp.
+options/P2_Q01_C.mp3                |   20739 B | There are two.
+options/P2_Q01_D.mp3                |   28899 B | Yes, it is.
+sentences/P2_Q01_ans.mp3            |   32743 B | It is next to the sofa.
+vocabulary/v_2b28587f6d.mp3         |   14991 B | Mai
+vocabulary/v_567904efe9.mp3         |   14031 B | Where
+vocabulary/v_73f50c9f17.mp3         |   15471 B | Lan
+questions/P2_Q02.mp3                |   26508 B | Where is the lamp?
+sentences/P2_Q02_ans.mp3            |   26508 B | Where is the lamp?
+questions/P2_Q03.mp3                |   28899 B | Where is your bedroom?
+sentences/P2_Q03_ans.mp3            |   28903 B | Where is your bedroom?
+vocabulary/v_62cc0b4ebb.mp3         |   13071 B | your
+vocabulary/v_cff8b1fe93.mp3         |   18831 B | bedroom
+questions/P3_Q01.mp3                |   47139 B | Lan's lamp is next to the bookshelf.
+options/P3_Q01_A.mp3                |   45699 B | The lamp is behind the bookshelf.
+options/P3_Q01_B.mp3                |   40899 B | The lamp is beside the bookshelf.
+options/P3_Q01_C.mp3                |   39939 B | The lamp is under the bookshelf.
+options/P3_Q01_D.mp3                |   47619 B | The lamp is in front of the bookshelf.
+sentences/P3_Q01_ans.mp3            |   40903 B | The lamp is beside the bookshelf.
+vocabulary/v_95a26d4928.mp3         |   16911 B | Lan's
+vocabulary/v_d0cab90d8d.mp3         |   16911 B | next
+questions/P3_Q02.mp3                |   50499 B | The picture is behind the sofa.
+options/P3_Q02_A.mp3                |   48579 B | The sofa is in front of the picture.
+options/P3_Q02_B.mp3                |   38979 B | The sofa is under the picture.
+options/P3_Q02_C.mp3                |   43779 B | The picture is next to the sofa.
+options/P3_Q02_D.mp3                |   49059 B | The picture is in front of the sofa.
+sentences/P3_Q02_ans.mp3            |   48583 B | The sofa is in front of the picture.
+vocabulary/v_9da3be8f92.mp3         |   18341 B | behind
+questions/P3_Q03.mp3                |   54819 B | There are some red envelopes on the table.
+options/P3_Q03_A.mp3                |   50499 B | Some red envelopes are on the table.
+options/P3_Q03_B.mp3                |   55779 B | Some red envelopes are under the table.
+options/P3_Q03_C.mp3                |   56739 B | Some yellow envelopes are on the table.
+options/P3_Q03_D.mp3                |   55779 B | There are no red envelopes on the table.
+sentences/P3_Q03_ans.mp3            |   50503 B | Some red envelopes are on the table.
+vocabulary/v_d850f04cdb.mp3         |   14511 B | There
+vocabulary/v_03d59e663c.mp3         |   14981 B | some
+vocabulary/v_bda9643ac6.mp3         |   13071 B | red
+vocabulary/v_b3320b825e.mp3         |   20751 B | envelopes
+vocabulary/v_aab9e1de16.mp3         |   18831 B | table
+questions/P3_Q04.mp3                |   49059 B | The wardrobe is opposite the bed.
+options/P3_Q04_A.mp3                |   46659 B | The wardrobe is beside the bed.
+options/P3_Q04_B.mp3                |   49059 B | The wardrobe is opposite the bed.
+options/P3_Q04_C.mp3                |   48579 B | The wardrobe is behind the bed.
+options/P3_Q04_D.mp3                |   43299 B | The bed is next to the wardrobe.
+vocabulary/v_910955a907.mp3         |   14021 B | be
+vocabulary/v_90b669f262.mp3         |   19311 B | opposite
+questions/P3_Q05.mp3                |   51459 B | The lamp is between the bed and the desk.
+options/P3_Q05_A.mp3                |   55299 B | The lamp is behind the bed and the desk.
+options/P3_Q05_B.mp3                |   51459 B | The lamp is between the bed and the desk.
+options/P3_Q05_C.mp3                |   51459 B | The bed is between the lamp and the desk.
+options/P3_Q05_D.mp3                |   54339 B | The lamp is next to the bed and the desk.
+vocabulary/v_2942c466ae.mp3         |   18341 B | between
+questions/P3_Q06.mp3                |   73539 B | The railway station is opposite the supermarket.
+options/P3_Q06_A.mp3                |   73539 B | The railway station is opposite the supermarket.
+options/P3_Q06_B.mp3                |   78339 B | The railway station is opposite with the supermarket.
+options/P3_Q06_C.mp3                |   67779 B | The railway station opposite the supermarket.
+options/P3_Q06_D.mp3                |   76899 B | The railway station is opposite to the supermarket.
+vocabulary/v_0edf49df27.mp3         |   20751 B | railway
+vocabulary/v_e8ed3f2846.mp3         |   20751 B | station
+vocabulary/v_46d7115f40.mp3         |   24591 B | supermarket
+questions/P3_Q07.mp3                |   73064 B | The art gallery is next to the famous cathedral.
+options/P3_Q07_A.mp3                |   73064 B | The art gallery is next to the famous cathedral.
+options/P3_Q07_B.mp3                |   71624 B | The art gallery is next the famous cathedral.
+options/P3_Q07_C.mp3                |   78344 B | The art gallery is next at the famous cathedral.
+options/P3_Q07_D.mp3                |   73544 B | The art gallery next to is the famous cathedral.
+vocabulary/v_2c5f64ab07.mp3         |   14991 B | art
+vocabulary/v_2767cc3ede.mp3         |   17871 B | gallery
+vocabulary/v_8d0b660470.mp3         |   18351 B | famous
+vocabulary/v_6a60142718.mp3         |   20271 B | cathedral
+questions/P3_Q08.mp3                |   64421 B | The library is opposite the supermarket.
+options/P3_Q08_A.mp3                |   64421 B | The library is opposite the supermarket.
+options/P3_Q08_B.mp3                |   64901 B | The library are opposite the supermarket.
+options/P3_Q08_C.mp3                |   72101 B | The library is opposite to the supermarket at.
+options/P3_Q08_D.mp3                |   64901 B | The library be opposite the supermarket.
+vocabulary/v_d521f765a4.mp3         |   20751 B | library
+questions/P4_Q01.mp3                |   43779 B | The sofa is next to the bookshelf.
+sentences/P4_Q01_ans.mp3            |   47628 B | The bookshelf is next to the sofa.
+questions/P4_Q02.mp3                |   37059 B | The clock is above the desk.
+sentences/P4_Q02_ans.mp3            |   38023 B | The desk is under the clock.
+vocabulary/v_55a9d6aa25.mp3         |   16906 B | above
+questions/P4_Q03.mp3                |   46659 B | The picture is above the sofa.
+sentences/P4_Q03_ans.mp3            |   38983 B | The sofa is under the picture.
+questions/P4_Q04.mp3                |   41384 B | The cat is behind the sofa.
+sentences/P4_Q04_ans.mp3            |   42828 B | The sofa is in front of the cat.
+vocabulary/v_d077f244de.mp3         |   13551 B | cat
+questions/P5_Q01.mp3                |   47628 B | The bookshelf is next to the sofa.
+sentences/P5_Q01_ans.mp3            |   47628 B | The bookshelf is next to the sofa.
+vocabulary/v_c9e244f799.mp3         |   22191 B | next to
+questions/P5_Q02.mp3                |   36579 B | The pillow is under the desk.
+sentences/P5_Q02_ans.mp3            |   36583 B | The pillow is under the desk.
+vocabulary/v_388fa25090.mp3         |   18341 B | under
+questions/P5_Q03.mp3                |   46188 B | There is a sofa in the living room.
+sentences/P5_Q03_ans.mp3            |   46188 B | There is a sofa in the living room.
+vocabulary/v_0cc175b9c0.mp3         |   13061 B | a
+vocabulary/v_595201ede4.mp3         |   24591 B | living room
+questions/P5_Q04.mp3                |   41868 B | There are two pictures on the wall.
+sentences/P5_Q04_ans.mp3            |   41868 B | There are two pictures on the wall.
+vocabulary/v_b8a9f715db.mp3         |   14492 B | two
+vocabulary/v_9ed98e5c3e.mp3         |   19311 B | pictures

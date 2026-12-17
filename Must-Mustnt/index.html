@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Must / Mustn't – Động từ khuyết thiếu chỉ sự bắt buộc &amp; cấm đoán (Lớp 6)</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="stage-16-9">
+    <!-- HEADER -->
+    <header class="app-header">
+      <div class="header-row">
+        <div class="brand-wrap">
+          <span class="brand-pill">MUST / MUSTN'T</span>
+          <span class="ex-title-head" id="exTitleHead">4 Bài tập · 28 Câu hỏi (Must / Mustn't)</span>
+        </div>
+        <div class="header-pills">
+          <button type="button" class="mnemonic-btn" id="btnMnemonic">★ LÝ THUYẾT MUST / MUSTN'T</button>
+          <span class="q-pill" id="qCounter">DONE 00/28</span>
+          <span class="score-pill">
+            <span class="s-ok">✅ <span id="scoreCorrect">0</span></span>
+            <span>|</span>
+            <span class="s-bad">❌ <span id="scoreWrong">0</span></span>
+          </span>
+        </div>
+      </div>
+      <div class="progress-track" aria-hidden="true">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="app-main">
+      <!-- HOME SCREEN -->
+      <section class="screen home-screen active" id="screenHome">
+        <div class="home-hero">
+          <h2>MUST / MUSTN'T – SỰ BẮT BUỘC &amp; CẤM ĐOÁN (4 BÀI · 28 CÂU)</h2>
+          <p>Trọn bộ bài tập từ <code>Must-Mustnt.docx</code> · Minh họa 3D từng câu · Giọng <strong>Kokoro Bella (en-US)</strong> · 100% Offline.</p>
+        </div>
+        <div class="ex-grid" id="homeExGrid"></div>
+      </section>
+
+      <!-- QUIZ SCREEN (1 QUESTION PER SCREEN) -->
+      <section class="screen quiz-screen" id="screenQuiz">
+        <div class="quiz-top">
+          <div class="illus-frame">
+            <img id="qImage" src="images/waterfall_cave.jpg" alt="Illustration" />
+          </div>
+          <div class="q-panel">
+            <div class="rule-chip" id="ruleChip"></div>
+            <div class="q-box" id="qBox" role="button" tabindex="0" title="Bấm vào khung câu để nghe câu hỏi">
+              <div class="q-sentence" id="qSentence"></div>
+            </div>
+            <div class="feedback-box" id="feedbackBox" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+        <div id="answerArea"></div>
+      </section>
+
+      <!-- RESULT SCREEN -->
+      <section class="screen result-screen" id="screenResult">
+        <div style="font-size:3.5rem;">🏆</div>
+        <h2 style="font-size:1.85rem; color:#1e3a8a;" id="resTitle">HOÀN THÀNH BÀI TẬP</h2>
+        <div class="res-grid">
+          <div class="res-card"><strong id="resTotal">0</strong><span>Tổng số câu</span></div>
+          <div class="res-card"><strong style="color:var(--success);" id="resCorrect">0</strong><span>Số câu đúng</span></div>
+          <div class="res-card"><strong style="color:var(--danger);" id="resWrong">0</strong><span>Số câu sai</span></div>
+          <div class="res-card"><strong style="color:var(--primary);" id="resPercent">0%</strong><span>Độ chính xác</span></div>
+        </div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap; justify-content:center; margin-top:8px;">
+          <button type="button" class="f-btn primary" id="btnReviewWrong" style="display:none;">🔎 REVIEW CÂU SAI</button>
+          <button type="button" class="f-btn success" id="btnResultReplay">🔀 REPLAY (XÁO TRỘN)</button>
+          <button type="button" class="f-btn" id="btnResultHome">🏠 HOME</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="app-footer">
+      <div class="f-group">
+        <a class="f-btn" id="btnPortalHome" href="../index.html" style="text-decoration:none;display:inline-flex;align-items:center;">📚 MỤC LỤC</a>
+        <button type="button" class="f-btn" id="btnHome">🏠 HOME</button>
+        <button type="button" class="f-btn" id="btnReplay" disabled>🔀 REPLAY</button>
+        <button type="button" class="f-btn sound-on" id="btnSound">SOUND ON</button>
+      </div>
+      <div class="f-group">
+        <button type="button" class="f-btn" id="btnBack" disabled>← BACK</button>
+        <button type="button" class="f-btn primary" id="btnNext" disabled>NEXT →</button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- THEORY MODAL (MUST / MUSTN'T) -->
+  <div class="mnemonic-modal" id="mnemonicModal" role="dialog" aria-modal="true" aria-label="Lý thuyết Must và Mustn't">
+    <div class="mnemonic-card">
+      <div class="mnemonic-head">
+        <h3>★ LÝ THUYẾT MUST / MUSTN'T (BẮT BUỘC &amp; CẤM ĐOÁN)</h3>
+        <button type="button" class="f-btn" id="btnCloseMnemonic">✕ Đóng</button>
+      </div>
+      <table style="width:100%; border-collapse:collapse; font-size:15px; margin-bottom:12px;">
+        <thead>
+          <tr style="background:#e0f2fe; color:#0369a1;">
+            <th style="padding:8px 10px; border:1px solid #bae6fd; text-align:left; width:22%;">Dạng</th>
+            <th style="padding:8px 10px; border:1px solid #bae6fd; text-align:left; width:36%;">Công thức</th>
+            <th style="padding:8px 10px; border:1px solid #bae6fd; text-align:left; width:42%;">Ví dụ minh họa</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td style="padding:8px 10px; border:1px solid #e2e8f0;"><b>Khẳng định</b></td>
+            <td style="padding:8px 10px; border:1px solid #e2e8f0;"><b>S + must + V</b> (nguyên mẫu)</td>
+            <td style="padding:8px 10px; border:1px solid #e2e8f0;"><i>You must wear a life jacket.</i><br>(Bạn phải mặc áo phao.)</td>
+          </tr>
+          <tr style="background:#f8fafc;">
+            <td style="padding:8px 10px; border:1px solid #e2e8f0;"><b>Phủ định</b></td>
+            <td style="padding:8px 10px; border:1px solid #e2e8f0;"><b>S + must not (mustn't) + V</b></td>
+            <td style="padding:8px 10px; border:1px solid #e2e8f0;"><i>You mustn't litter here.</i><br>(Bạn không được xả rác ở đây.)</td>
+          </tr>
+          <tr>
+            <td style="padding:8px 10px; border:1px solid #e2e8f0;"><b>Nghi vấn</b></td>
+            <td style="padding:8px 10px; border:1px solid #e2e8f0;"><b>Must + S + V?</b></td>
+            <td style="padding:8px 10px; border:1px solid #e2e8f0;"><i>Must visitors stay on the marked path?</i><br>(Du khách có phải ở trên lối đi không?)</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="aof-rules">
+        <p class="aof-warn"><strong>Lưu ý:</strong> Sau <code>must / mustn't</code> luôn dùng <b>V nguyên mẫu không to</b> · <code>mustn't</code> = bị cấm (không được phép) KHÁC <code>don't have to</code> = không cần thiết phải làm.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- CLICK-TO-LOOKUP WORD POPUP (NO SPEAKER ICON) -->
+  <div class="word-popup" id="wordPopup" role="dialog" aria-label="Tra từ vựng">
+    <div class="wp-head">
+      <span class="wp-word" id="wpWord"></span>
+    </div>
+    <div class="wp-meta">
+      <span class="wp-ipa" id="wpIpa"></span>
+      <span class="wp-pos" id="wpPos"></span>
+    </div>
+    <div class="wp-vi" id="wpVi"></div>
+  </div>
+
+  <script src="js/questions.js"></script>
+  <script src="js/vocabulary.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/scoring.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

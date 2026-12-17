@@ -1,0 +1,2881 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pronunciation &amp; Stress Practice – Units 1–6 (84 Questions)</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap');
+:root{--navy:#172554;--blue:#2563eb;--pale:#eff6ff;--pink:#ec4899;--green:#16a34a;--red:#dc2626;--ink:#172033}
+*{box-sizing:border-box}
+body{margin:0;background:linear-gradient(135deg,#e0f2fe,#f5f3ff 55%,#fdf2f8);font-family:Nunito,Arial,sans-serif;color:var(--ink);min-height:100vh;display:flex;align-items:center;justify-content:center;padding:20px}
+.app{width:min(980px,100%);background:#fff;border-radius:28px;box-shadow:0 22px 70px #1e3a8a24;overflow:hidden}
+header{padding:22px 30px;background:linear-gradient(110deg,#172554,#1d4ed8);color:white}
+.top{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+h1{font-size:clamp(22px,4vw,32px);margin:0;font-weight:900}
+.subtitle{opacity:.88;margin-top:5px;font-size:14px}
+.pill{background:#ffffff20;border:1px solid #ffffff55;border-radius:99px;padding:8px 13px;font-weight:800;font-size:13px}
+.filter-bar{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.f-tab{border:1px solid #ffffff55;background:#ffffff18;color:#fff;border-radius:99px;padding:6px 14px;font:800 13px Nunito;cursor:pointer;transition:.15s}
+.f-tab:hover{background:#ffffff30}
+.f-tab.active{background:#facc15;color:#172554;border-color:#facc15}
+.progress-wrap{height:9px;background:#ffffff35;border-radius:99px;margin-top:16px;overflow:hidden}
+#progress{height:100%;width:1%;background:#facc15;border-radius:99px;transition:width .3s}
+main{padding:clamp(20px,4vw,38px)}
+.instruction{color:#334155;font-weight:800;font-size:clamp(15px,2.2vw,18px);line-height:1.5;margin:0 0 18px}
+.question-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px;flex-wrap:wrap}
+.qmeta{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.qnumber{font-size:15px;font-weight:900;color:var(--blue);background:#dbeafe;padding:8px 14px;border-radius:12px}
+.qsource{font-size:13px;font-weight:800;color:#475569;background:#f1f5f9;padding:8px 12px;border-radius:12px}
+.prompt{font-size:clamp(18px,2.8vw,23px);font-weight:900;color:var(--navy);margin:0}
+.listen-all{border:0;border-radius:12px;padding:10px 14px;background:#ede9fe;color:#5b21b6;font:800 14px Nunito;cursor:pointer}
+.options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.option{border:2px solid #dbeafe;background:#f8fbff;border-radius:18px;padding:17px 18px;display:flex;align-items:center;gap:13px;min-height:88px;transition:.18s;cursor:pointer}
+.option:hover{border-color:#93c5fd;transform:translateY(-2px)}
+.option.selected{border-color:var(--blue);background:#eff6ff}
+.option.correct{border-color:var(--green);background:#f0fdf4}
+.option.wrong{border-color:var(--red);background:#fef2f2}
+.pick{width:39px;height:39px;flex:0 0 39px;border-radius:12px;background:#dbeafe;color:#1d4ed8;display:grid;place-items:center;font-size:19px;font-weight:900;border:0;cursor:pointer}
+.word{font-family:Georgia,serif;font-size:clamp(22px,3vw,29px);color:#111827;flex:1}
+.word u{text-decoration-thickness:2px;text-underline-offset:5px;text-decoration-color:#111827}
+.audio{border:0;background:#e0e7ff;color:#3730a3;border-radius:11px;width:42px;height:42px;font-size:20px;cursor:pointer;flex:0 0 42px}
+.audio:hover,.listen-all:hover{filter:brightness(.96)}
+.feedback{min-height:54px;margin-top:18px;border-radius:14px;padding:13px 16px;font-weight:800;line-height:1.5;display:none}
+.feedback.show{display:block}
+.feedback.good{background:#dcfce7;color:#166534}
+.feedback.bad{background:#fee2e2;color:#991b1b}
+.controls{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:22px;flex-wrap:wrap}
+button{font-family:Nunito}
+.primary,.secondary{border:0;border-radius:13px;padding:13px 21px;font-size:15px;font-weight:900;cursor:pointer}
+.primary{background:var(--blue);color:white;box-shadow:0 5px 14px #2563eb35}
+.primary:disabled{opacity:.4;cursor:not-allowed;box-shadow:none}
+.secondary{background:#e2e8f0;color:#334155}
+.smallnote{font-size:12px;color:#64748b;margin-top:16px}
+.result{text-align:center;padding:24px 10px}
+.result .emoji{font-size:64px}
+.result h2{font-size:30px;color:var(--navy);margin:8px}
+.result p{font-size:18px;color:#475569}
+.review{margin-top:22px;text-align:left;display:grid;gap:9px;max-height:360px;overflow:auto}
+.review div{background:#f8fafc;padding:12px 15px;border-radius:12px;border:1px solid #e2e8f0}
+@media(max-width:600px){body{padding:9px}.app{border-radius:19px}.options{grid-template-columns:1fr}.option{min-height:76px;padding:12px}.controls>*{flex:1}.controls button{padding:12px 10px}}
+</style>
+</head>
+<body>
+<div class="app">
+<header>
+ <div class="top">
+  <div><h1>🎵 Pronunciation &amp; Primary Stress Practice</h1><div class="subtitle">Grade 6 · Units 1–6 (DU LIEU) · 42 Pronunciation + 42 Stress</div></div>
+  <div class="pill" id="scorePill">⭐ Score: 0 / 84</div>
+ </div>
+ <div class="filter-bar">
+  <button type="button" class="f-tab active" data-mode="all" onclick="setMode('all')">Tất cả (84 câu)</button>
+  <button type="button" class="f-tab" data-mode="pron" onclick="setMode('pron')">Phát âm (42 câu)</button>
+  <button type="button" class="f-tab" data-mode="stress" onclick="setMode('stress')">Trọng âm (42 câu)</button>
+ </div>
+ <div class="progress-wrap"><div id="progress"></div></div>
+</header>
+<main>
+ <section id="quiz">
+  <p class="instruction" id="instruction">Choose A, B, C, or D to indicate the word whose underlined part differs from the other three in pronunciation.</p>
+  <div class="question-head">
+   <div class="qmeta">
+    <div class="qnumber" id="qnumber">QUESTION 1 / 84</div>
+    <div class="qsource" id="qsource">UNIT 1</div>
+   </div>
+   <p class="prompt">Listen, compare and choose!</p>
+   <button class="listen-all" onclick="speakQuestion()">🔊 Listen to all</button>
+  </div>
+  <div class="options" id="options"></div>
+  <div class="feedback" id="feedback" aria-live="polite"></div>
+  <div class="controls">
+   <button class="secondary" onclick="repeatQuestion()">↻ Repeat</button>
+   <button class="primary" id="nextBtn" onclick="nextQuestion()" disabled>Next question ➜</button>
+  </div>
+  <div class="smallnote">🔊 Tap the speaker beside any word to hear its pronunciation. Audio uses your device's English voice.</div>
+ </section>
+ <section id="result" class="result" hidden></section>
+</main>
+</div>
+<script>
+const allQuestions = [
+  {
+    "kind": "pron",
+    "source": "UNIT 1 - MY NEW SCHOOL (BTRL)",
+    "items": [
+      [
+        "A",
+        "lessons",
+        "lesson<u>s</u>"
+      ],
+      [
+        "B",
+        "games",
+        "game<u>s</u>"
+      ],
+      [
+        "C",
+        "uniforms",
+        "uniform<u>s</u>"
+      ],
+      [
+        "D",
+        "subjects",
+        "subject<u>s</u>"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. lessons /ˈlesnz/ : đuôi -s phát âm /z/. B. games /ɡeɪmz/ : đuôi -s phát âm /z/. C. uniforms /ˈjuːnɪfɔːmz/ : đuôi -s phát âm /z/. D. subjects /ˈsʌbdʒekts/ : đuôi -s phát âm /s/. Ta có: A, B, C có đuôi -s phát âm /z/, còn D phát âm /s/."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 1 - MY NEW SCHOOL (BTRL)",
+    "items": [
+      [
+        "A",
+        "homework",
+        "h<u>o</u>mework"
+      ],
+      [
+        "B",
+        "notebook",
+        "n<u>o</u>tebook"
+      ],
+      [
+        "C",
+        "compass",
+        "c<u>o</u>mpass"
+      ],
+      [
+        "D",
+        "go",
+        "g<u>o</u>"
+      ]
+    ],
+    "answer": "C",
+    "explain": "A. homework /ˈhəʊmwɜːk/ : phần o phát âm /əʊ/. B. notebook /ˈnəʊtbʊk/ : phần o phát âm /əʊ/. C. compass /ˈkʌmpəs/ : phần o phát âm /ʌ/. D. go /ɡəʊ/ : phần o phát âm /əʊ/. Ta có: A, B, D có chữ o được hỏi phát âm /əʊ/, còn C phát âm /ʌ/."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 1 - MY NEW SCHOOL (BTRL)",
+    "items": [
+      [
+        "A",
+        "helped",
+        "help<u>ed</u>"
+      ],
+      [
+        "B",
+        "played",
+        "play<u>ed</u>"
+      ],
+      [
+        "C",
+        "shared",
+        "shar<u>ed</u>"
+      ],
+      [
+        "D",
+        "studied",
+        "studi<u>ed</u>"
+      ]
+    ],
+    "answer": "A",
+    "explain": "A. helped /helpt/ : đuôi -ed phát âm /t/. B. played /pleɪd/ : đuôi -ed phát âm /d/. C. shared /ʃeəd/ : đuôi -ed phát âm /d/. D. studied /ˈstʌdid/ : đuôi -ed phát âm /d/. Ta có: B, C, D có đuôi -ed phát âm /d/, còn A phát âm /t/."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 1 - MY NEW SCHOOL (BTRL)",
+    "items": [
+      [
+        "A",
+        "subject",
+        "s<u>u</u>bject"
+      ],
+      [
+        "B",
+        "uniform",
+        "<u>u</u>niform"
+      ],
+      [
+        "C",
+        "rubber",
+        "r<u>u</u>bber"
+      ],
+      [
+        "D",
+        "lunch",
+        "l<u>u</u>nch"
+      ]
+    ],
+    "answer": "B",
+    "explain": "A. subject /ˈsʌbdʒekt/ : phần u phát âm /ʌ/. B. uniform /ˈjuːnɪfɔːm/ : phần u phát âm /juː/. C. rubber /ˈrʌbə(r)/ : phần u phát âm /ʌ/. D. lunch /lʌntʃ/ : phần u phát âm /ʌ/. Ta có: A, C, D có phần gạch chân phát âm /ʌ/, còn B phát âm /juː/."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 1 - MY NEW SCHOOL (BTRL)",
+    "items": [
+      [
+        "A",
+        "school",
+        "sch<u>oo</u>l"
+      ],
+      [
+        "B",
+        "book",
+        "b<u>oo</u>k"
+      ],
+      [
+        "C",
+        "room",
+        "r<u>oo</u>m"
+      ],
+      [
+        "D",
+        "food",
+        "f<u>oo</u>d"
+      ]
+    ],
+    "answer": "B",
+    "explain": "A. school /skuːl/ : phần oo phát âm /uː/. B. book /bʊk/ : phần oo phát âm /ʊ/. C. room /ruːm/ : phần oo phát âm /uː/. D. food /fuːd/ : phần oo phát âm /uː/. Ta có: A, C, D có oo phát âm /uː/, còn B phát âm /ʊ/."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 1 - MY NEW SCHOOL (BTRL)",
+    "items": [
+      [
+        "A",
+        "subject",
+        "subject"
+      ],
+      [
+        "B",
+        "lesson",
+        "lesson"
+      ],
+      [
+        "C",
+        "homework",
+        "homework"
+      ],
+      [
+        "D",
+        "begin",
+        "begin"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. subject /ˈsʌbdʒekt/ : trọng âm chính ở âm 1. B. lesson /ˈlesn/ : trọng âm chính ở âm 1. C. homework /ˈhəʊmwɜːk/ : trọng âm chính ở âm 1. D. begin /bɪˈɡɪn/ : trọng âm chính ở âm 2. Ta có: A, B, C nhấn âm tiết thứ nhất; D nhấn âm tiết thứ hai."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 1 - MY NEW SCHOOL (BTRL)",
+    "items": [
+      [
+        "A",
+        "playground",
+        "playground"
+      ],
+      [
+        "B",
+        "classmate",
+        "classmate"
+      ],
+      [
+        "C",
+        "notebook",
+        "notebook"
+      ],
+      [
+        "D",
+        "arrive",
+        "arrive"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. playground /ˈpleɪɡraʊnd/ : trọng âm chính ở âm 1. B. classmate /ˈklɑːsmeɪt/ : trọng âm chính ở âm 1. C. notebook /ˈnəʊtbʊk/ : trọng âm chính ở âm 1. D. arrive /əˈraɪv/ : trọng âm chính ở âm 2. Ta có: A, B, C nhấn âm tiết thứ nhất; D nhấn âm tiết thứ hai."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 1 - MY NEW SCHOOL (BTRL)",
+    "items": [
+      [
+        "A",
+        "computer",
+        "computer"
+      ],
+      [
+        "B",
+        "remember",
+        "remember"
+      ],
+      [
+        "C",
+        "together",
+        "together"
+      ],
+      [
+        "D",
+        "interview",
+        "interview"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. computer /kəmˈpjuːtə(r)/ : trọng âm chính ở âm 2. B. remember /rɪˈmembə(r)/ : trọng âm chính ở âm 2. C. together /təˈɡeðə(r)/ : trọng âm chính ở âm 2. D. interview /ˈɪntəvjuː/ : trọng âm chính ở âm 1. Ta có: A, B, C nhấn âm tiết thứ hai; D nhấn âm tiết thứ nhất."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 1 - MY NEW SCHOOL (BTRL)",
+    "items": [
+      [
+        "A",
+        "activity",
+        "activity"
+      ],
+      [
+        "B",
+        "calculator",
+        "calculator"
+      ],
+      [
+        "C",
+        "favourite",
+        "favourite"
+      ],
+      [
+        "D",
+        "uniform",
+        "uniform"
+      ]
+    ],
+    "answer": "A",
+    "explain": "A. activity /ækˈtɪvəti/ : trọng âm chính ở âm 2. B. calculator /ˈkælkjuleɪtə(r)/ : trọng âm chính ở âm 1. C. favourite /ˈfeɪvərɪt/ : trọng âm chính ở âm 1. D. uniform /ˈjuːnɪfɔːm/ : trọng âm chính ở âm 1. Ta có: A nhấn âm tiết thứ hai, còn B, C, D nhấn âm tiết thứ nhất."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 1 - MY NEW SCHOOL (BTRL)",
+    "items": [
+      [
+        "A",
+        "international",
+        "international"
+      ],
+      [
+        "B",
+        "information",
+        "information"
+      ],
+      [
+        "C",
+        "education",
+        "education"
+      ],
+      [
+        "D",
+        "computer",
+        "computer"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. international /ˌɪntəˈnæʃənəl/ : trọng âm chính ở âm 3. B. information /ˌɪnfəˈmeɪʃən/ : trọng âm chính ở âm 3. C. education /ˌedʒuˈkeɪʃən/ : trọng âm chính ở âm 3. D. computer /kəmˈpjuːtə(r)/ : trọng âm chính ở âm 2. Ta có: A, B, C nhấn âm tiết thứ ba; D nhấn âm tiết thứ hai."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 1 - MY NEW SCHOOL (TEST)",
+    "items": [
+      [
+        "A",
+        "helped",
+        "help<u>ed</u>"
+      ],
+      [
+        "B",
+        "played",
+        "play<u>ed</u>"
+      ],
+      [
+        "C",
+        "shared",
+        "shar<u>ed</u>"
+      ],
+      [
+        "D",
+        "remembered",
+        "remember<u>ed</u>"
+      ]
+    ],
+    "answer": "A",
+    "explain": "A. helped /helpt/: phần -ed phát âm là /t/. B. played /pleɪd/: phần -ed phát âm là /d/. C. shared /ʃeəd/: phần -ed phát âm là /d/. D. remembered /rɪˈmembəd/: phần -ed phát âm là /d/. => helped khác ba từ còn lại vì -ed phát âm là /t/, trong khi played, shared và remembered có -ed phát âm là /d/."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 1 - MY NEW SCHOOL (TEST)",
+    "items": [
+      [
+        "A",
+        "school",
+        "sch<u>oo</u>l"
+      ],
+      [
+        "B",
+        "room",
+        "r<u>oo</u>m"
+      ],
+      [
+        "C",
+        "pool",
+        "p<u>oo</u>l"
+      ],
+      [
+        "D",
+        "book",
+        "b<u>oo</u>k"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. school /skuːl/: phần oo phát âm là /uː/. B. room /ruːm/: phần oo phát âm là /uː/. C. pool /puːl/: phần oo phát âm là /uː/. D. book /bʊk/: phần oo phát âm là /ʊ/. => book khác ba từ còn lại vì oo phát âm là /ʊ/, còn school, room và pool có oo phát âm là /uː/."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 1 - MY NEW SCHOOL (TEST)",
+    "items": [
+      [
+        "A",
+        "subject",
+        "subject"
+      ],
+      [
+        "B",
+        "lesson",
+        "lesson"
+      ],
+      [
+        "C",
+        "homework",
+        "homework"
+      ],
+      [
+        "D",
+        "remember",
+        "remember"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. subject /ˈsʌbdʒekt/: trọng âm rơi vào âm tiết thứ nhất. B. lesson /ˈlesn/: trọng âm rơi vào âm tiết thứ nhất. C. homework /ˈhəʊmwɜːk/: trọng âm rơi vào âm tiết thứ nhất. D. remember /rɪˈmembə(r)/: trọng âm rơi vào âm tiết thứ hai. => remember có trọng âm chính ở âm tiết thứ hai, khác ba từ còn lại."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 1 - MY NEW SCHOOL (TEST)",
+    "items": [
+      [
+        "A",
+        "favourite",
+        "favourite"
+      ],
+      [
+        "B",
+        "activity",
+        "activity"
+      ],
+      [
+        "C",
+        "computer",
+        "computer"
+      ],
+      [
+        "D",
+        "today",
+        "today"
+      ]
+    ],
+    "answer": "A",
+    "explain": "A. favourite /ˈfeɪvərɪt/: trọng âm rơi vào âm tiết thứ nhất. B. activity /ækˈtɪvəti/: trọng âm rơi vào âm tiết thứ hai. C. computer /kəmˈpjuːtə(r)/: trọng âm rơi vào âm tiết thứ hai. D. today /təˈdeɪ/: trọng âm rơi vào âm tiết thứ hai. => favourite có trọng âm chính ở âm tiết thứ nhất, khác ba từ còn lại."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 2 - MY HOUSE (BTRL)",
+    "items": [
+      [
+        "A",
+        "pictures",
+        "picture<u>s</u>"
+      ],
+      [
+        "B",
+        "floors",
+        "floor<u>s</u>"
+      ],
+      [
+        "C",
+        "sofas",
+        "sofa<u>s</u>"
+      ],
+      [
+        "D",
+        "lamps",
+        "lamp<u>s</u>"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. pictures /ˈpɪktʃəz/: phần s phát âm là /z/ B. floors /flɔːz/: phần s phát âm là /z/ C. sofas /ˈsəʊfəz/: phần s phát âm là /z/ D. lamps /læmps/: phần s phát âm là /s/ => lamps khác ba từ còn lại vì phần s phát âm là /s/, trong khi ba từ còn lại phát âm là /z/."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 2 - MY HOUSE (BTRL)",
+    "items": [
+      [
+        "A",
+        "flat",
+        "fl<u>a</u>t"
+      ],
+      [
+        "B",
+        "strange",
+        "str<u>a</u>nge"
+      ],
+      [
+        "C",
+        "lamp",
+        "l<u>a</u>mp"
+      ],
+      [
+        "D",
+        "family",
+        "f<u>a</u>mily"
+      ]
+    ],
+    "answer": "B",
+    "explain": "A. flat /flæt/: phần a phát âm là /æ/ B. strange /streɪndʒ/: phần a phát âm là /eɪ/ C. lamp /læmp/: phần a phát âm là /æ/ D. family /ˈfæməli/: phần a phát âm là /æ/ => strange khác ba từ còn lại vì phần a phát âm là /eɪ/, trong khi ba từ còn lại phát âm là /æ/."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 2 - MY HOUSE (BTRL)",
+    "items": [
+      [
+        "A",
+        "room",
+        "r<u>oo</u>m"
+      ],
+      [
+        "B",
+        "bedroom",
+        "bedr<u>oo</u>m"
+      ],
+      [
+        "C",
+        "cooker",
+        "c<u>oo</u>ker"
+      ],
+      [
+        "D",
+        "bathroom",
+        "bathr<u>oo</u>m"
+      ]
+    ],
+    "answer": "C",
+    "explain": "A. room /ruːm/: phần oo phát âm là /uː/ B. bedroom /ˈbedruːm/: phần oo phát âm là /uː/ C. cooker /ˈkʊkə/: phần oo phát âm là /ʊ/ D. bathroom /ˈbɑːθruːm/: phần oo phát âm là /uː/ => cooker khác ba từ còn lại vì phần oo phát âm là /ʊ/, trong khi ba từ còn lại phát âm là /uː/."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 2 - MY HOUSE (BTRL)",
+    "items": [
+      [
+        "A",
+        "moved",
+        "mov<u>ed</u>"
+      ],
+      [
+        "B",
+        "lived",
+        "liv<u>ed</u>"
+      ],
+      [
+        "C",
+        "cleaned",
+        "clean<u>ed</u>"
+      ],
+      [
+        "D",
+        "washed",
+        "wash<u>ed</u>"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. moved /muːvd/: phần ed phát âm là /d/ B. lived /lɪvd/: phần ed phát âm là /d/ C. cleaned /kliːnd/: phần ed phát âm là /d/ D. washed /wɒʃt/: phần ed phát âm là /t/ => washed khác ba từ còn lại vì phần ed phát âm là /t/, trong khi ba từ còn lại phát âm là /d/."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 2 - MY HOUSE (BTRL)",
+    "items": [
+      [
+        "A",
+        "brother",
+        "br<u>o</u>ther"
+      ],
+      [
+        "B",
+        "home",
+        "h<u>o</u>me"
+      ],
+      [
+        "C",
+        "sofa",
+        "s<u>o</u>fa"
+      ],
+      [
+        "D",
+        "wardrobe",
+        "wardr<u>o</u>be"
+      ]
+    ],
+    "answer": "A",
+    "explain": "A. brother /ˈbrʌðə/: phần o phát âm là /ʌ/ B. home /həʊm/: phần o phát âm là /əʊ/ C. sofa /ˈsəʊfə/: phần o phát âm là /əʊ/ D. wardrobe /ˈwɔːdrəʊb/: phần o phát âm là /əʊ/ => brother khác ba từ còn lại vì phần o phát âm là /ʌ/, trong khi ba từ còn lại phát âm là /əʊ/."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 2 - MY HOUSE (BTRL)",
+    "items": [
+      [
+        "A",
+        "bedroom",
+        "bedroom"
+      ],
+      [
+        "B",
+        "department",
+        "department"
+      ],
+      [
+        "C",
+        "bookshelf",
+        "bookshelf"
+      ],
+      [
+        "D",
+        "wardrobe",
+        "wardrobe"
+      ]
+    ],
+    "answer": "B",
+    "explain": "A. bedroom: trọng âm rơi vào âm tiết thứ nhất (BED-room). B. department: trọng âm rơi vào âm tiết thứ hai (de-PART-ment). C. bookshelf: trọng âm rơi vào âm tiết thứ nhất (BOOK-shelf). D. wardrobe: trọng âm rơi vào âm tiết thứ nhất (WARD-robe). Ta có: Ba từ bedroom, bookshelf và wardrobe có trọng âm chính ở âm tiết thứ nhất, còn department có trọng âm chính ở âm tiết thứ hai. Vì vậy department có vị trí trọng âm khác với ba từ còn lại."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 2 - MY HOUSE (BTRL)",
+    "items": [
+      [
+        "A",
+        "sofa",
+        "sofa"
+      ],
+      [
+        "B",
+        "cooker",
+        "cooker"
+      ],
+      [
+        "C",
+        "between",
+        "between"
+      ],
+      [
+        "D",
+        "picture",
+        "picture"
+      ]
+    ],
+    "answer": "C",
+    "explain": "A. sofa: trọng âm rơi vào âm tiết thứ nhất (SO-fa). B. cooker: trọng âm rơi vào âm tiết thứ nhất (COOK-er). C. between: trọng âm rơi vào âm tiết thứ hai (be-TWEEN). D. picture: trọng âm rơi vào âm tiết thứ nhất (PIC-ture). Ta có: Sofa, cooker và picture đều có trọng âm chính ở âm tiết thứ nhất. Between có trọng âm chính ở âm tiết thứ hai, nên từ này khác với ba từ còn lại."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 2 - MY HOUSE (BTRL)",
+    "items": [
+      [
+        "A",
+        "cupboard",
+        "cupboard"
+      ],
+      [
+        "B",
+        "wardrobe",
+        "wardrobe"
+      ],
+      [
+        "C",
+        "furniture",
+        "furniture"
+      ],
+      [
+        "D",
+        "behind",
+        "behind"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. cupboard: trọng âm rơi vào âm tiết thứ nhất (CUP-board). B. wardrobe: trọng âm rơi vào âm tiết thứ nhất (WARD-robe). C. furniture: trọng âm rơi vào âm tiết thứ nhất (FUR-ni-ture). D. behind: trọng âm rơi vào âm tiết thứ hai (be-HIND). Ta có: Cupboard, wardrobe và furniture đều có trọng âm chính ở âm tiết thứ nhất. Behind có trọng âm chính ở âm tiết thứ hai, nên vị trí trọng âm của behind khác với ba từ còn lại."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 2 - MY HOUSE (BTRL)",
+    "items": [
+      [
+        "A",
+        "family",
+        "family"
+      ],
+      [
+        "B",
+        "downstairs",
+        "downstairs"
+      ],
+      [
+        "C",
+        "upstairs",
+        "upstairs"
+      ],
+      [
+        "D",
+        "between",
+        "between"
+      ]
+    ],
+    "answer": "A",
+    "explain": "A. family: trọng âm chính rơi vào âm tiết thứ nhất (FAM-i-ly). B. downstairs: trọng âm chính rơi vào âm tiết thứ hai (down-STAIRS). C. upstairs: trọng âm chính rơi vào âm tiết thứ hai (up-STAIRS). D. between: trọng âm chính rơi vào âm tiết thứ hai (be-TWEEN). Ta có: Family có trọng âm chính ở âm tiết thứ nhất. Downstairs, upstairs và between đều có trọng âm chính ở âm tiết thứ hai. Vì vậy family có vị trí trọng âm khác với ba từ còn lại."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 2 - MY HOUSE (BTRL)",
+    "items": [
+      [
+        "A",
+        "perfect",
+        "perfect"
+      ],
+      [
+        "B",
+        "about",
+        "about"
+      ],
+      [
+        "C",
+        "family",
+        "family"
+      ],
+      [
+        "D",
+        "picture",
+        "picture"
+      ]
+    ],
+    "answer": "B",
+    "explain": "A. perfect: khi là tính từ, trọng âm rơi vào âm tiết thứ nhất (PER-fect). B. about: trọng âm rơi vào âm tiết thứ hai (a-BOUT). C. family: trọng âm rơi vào âm tiết thứ nhất (FAM-i-ly). D. picture: trọng âm rơi vào âm tiết thứ nhất (PIC-ture). Ta có: Trong nhóm từ này, perfect được hiểu là tính từ “hoàn hảo”, nên có trọng âm ở âm tiết thứ nhất. Family và picture cũng có trọng âm ở âm tiết thứ nhất. About có trọng âm ở âm tiết thứ hai, nên about khác với ba từ còn lại."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 2 - MY HOUSE (TEST)",
+    "items": [
+      [
+        "A",
+        "painted",
+        "paint<u>ed</u>"
+      ],
+      [
+        "B",
+        "opened",
+        "open<u>ed</u>"
+      ],
+      [
+        "C",
+        "changed",
+        "chang<u>ed</u>"
+      ],
+      [
+        "D",
+        "stayed",
+        "stay<u>ed</u>"
+      ]
+    ],
+    "answer": "A",
+    "explain": "A. painted /ˈpeɪntɪd/: phần ed phát âm là /ɪd/ B. opened /ˈəʊpənd/: phần ed phát âm là /d/ C. changed /tʃeɪndʒd/: phần ed phát âm là /d/ D. stayed /steɪd/: phần ed phát âm là /d/ => painted khác ba từ còn lại vì phần ed phát âm là /ɪd/, trong khi ba từ còn lại phát âm là /d/."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 2 - MY HOUSE (TEST)",
+    "items": [
+      [
+        "A",
+        "desk",
+        "d<u>e</u>sk"
+      ],
+      [
+        "B",
+        "next",
+        "n<u>e</u>xt"
+      ],
+      [
+        "C",
+        "perfect",
+        "p<u>e</u>rfect"
+      ],
+      [
+        "D",
+        "bedroom",
+        "b<u>e</u>droom"
+      ]
+    ],
+    "answer": "C",
+    "explain": "A. desk /desk/: phần e phát âm là /e/ B. next /nekst/: phần e phát âm là /e/ C. perfect /ˈpɜːfɪkt/: phần e phát âm là /ɜː/ D. bedroom /ˈbedruːm/: phần e phát âm là /e/ => perfect khác ba từ còn lại vì phần e phát âm là /ɜː/, trong khi ba từ còn lại phát âm là /e/."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 2 - MY HOUSE (TEST)",
+    "items": [
+      [
+        "A",
+        "kitchen",
+        "kitchen"
+      ],
+      [
+        "B",
+        "bathroom",
+        "bathroom"
+      ],
+      [
+        "C",
+        "bedroom",
+        "bedroom"
+      ],
+      [
+        "D",
+        "behind",
+        "behind"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. kitchen /ˈkɪtʃ.ən/: trọng âm rơi vào âm tiết thứ nhất. B. bathroom /ˈbɑːθ.ruːm/: trọng âm rơi vào âm tiết thứ nhất. C. bedroom /ˈbed.ruːm/: trọng âm rơi vào âm tiết thứ nhất. D. behind /bɪˈhaɪnd/: trọng âm rơi vào âm tiết thứ hai. Ta có: behind có trọng âm chính ở âm tiết thứ hai, khác ba từ còn lại."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 2 - MY HOUSE (TEST)",
+    "items": [
+      [
+        "A",
+        "sofa",
+        "sofa"
+      ],
+      [
+        "B",
+        "wardrobe",
+        "wardrobe"
+      ],
+      [
+        "C",
+        "picture",
+        "picture"
+      ],
+      [
+        "D",
+        "between",
+        "between"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. sofa /ˈsəʊ.fə/: trọng âm rơi vào âm tiết thứ nhất. B. wardrobe /ˈwɔː.drəʊb/: trọng âm rơi vào âm tiết thứ nhất. C. picture /ˈpɪk.tʃər/: trọng âm rơi vào âm tiết thứ nhất. D. between /bɪˈtwiːn/: trọng âm rơi vào âm tiết thứ hai. Ta có: between có trọng âm chính ở âm tiết thứ hai, khác ba từ còn lại."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 3 - MY FRIENDS (BTRL)",
+    "items": [
+      [
+        "A",
+        "cheeks",
+        "cheek<u>s</u>"
+      ],
+      [
+        "B",
+        "friends",
+        "friend<u>s</u>"
+      ],
+      [
+        "C",
+        "shoulders",
+        "shoulder<u>s</u>"
+      ],
+      [
+        "D",
+        "photos",
+        "photo<u>s</u>"
+      ]
+    ],
+    "answer": "A",
+    "explain": "A. cheeks /tʃiːks/: phần -s phát âm /s/ B. friends /frendz/: phần -s phát âm /z/ C. shoulders /ˈʃəʊldəz/: phần -s phát âm /z/ D. photos /ˈfəʊtəʊz/: phần -s phát âm /z/ Ta có: Trong “cheeks”, âm cuối /k/ là phụ âm vô thanh nên -s được phát âm là /s/. Trong “friends”, “shoulders” và “photos”, -s được phát âm là /z/. Vì vậy “cheeks” có phần gạch chân phát âm khác."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 3 - MY FRIENDS (BTRL)",
+    "items": [
+      [
+        "A",
+        "helped",
+        "help<u>ed</u>"
+      ],
+      [
+        "B",
+        "played",
+        "play<u>ed</u>"
+      ],
+      [
+        "C",
+        "smiled",
+        "smil<u>ed</u>"
+      ],
+      [
+        "D",
+        "loved",
+        "lov<u>ed</u>"
+      ]
+    ],
+    "answer": "A",
+    "explain": "A. helped /helpt/: -ed phát âm /t/ B. played /pleɪd/: -ed phát âm /d/ C. smiled /smaɪld/: -ed phát âm /d/ D. loved /lʌvd/: -ed phát âm /d/ Ta có: Động từ “help” kết thúc bằng âm vô thanh /p/, nên -ed được phát âm là /t/. Ba từ “played”, “smiled” và “loved” có -ed phát âm là /d/. Vì vậy “helped” có phần gạch chân phát âm khác."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 3 - MY FRIENDS (BTRL)",
+    "items": [
+      [
+        "A",
+        "slim",
+        "sl<u>i</u>m"
+      ],
+      [
+        "B",
+        "picnic",
+        "p<u>i</u>cnic"
+      ],
+      [
+        "C",
+        "swim",
+        "sw<u>i</u>m"
+      ],
+      [
+        "D",
+        "kind",
+        "k<u>i</u>nd"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. slim /slɪm/: i phát âm /ɪ/ B. picnic /ˈpɪknɪk/: i phát âm /ɪ/ C. swim /swɪm/: i phát âm /ɪ/ D. kind /kaɪnd/: i phát âm /aɪ/ Ta có: Chữ “i” trong “slim”, “picnic” và “swim” được phát âm là /ɪ/, còn trong “kind” được phát âm là /aɪ/. Vì vậy “kind” khác ba từ còn lại."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 3 - MY FRIENDS (BTRL)",
+    "items": [
+      [
+        "A",
+        "book",
+        "b<u>oo</u>k"
+      ],
+      [
+        "B",
+        "look",
+        "l<u>oo</u>k"
+      ],
+      [
+        "C",
+        "good",
+        "g<u>oo</u>d"
+      ],
+      [
+        "D",
+        "school",
+        "sch<u>oo</u>l"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. book /bʊk/: oo phát âm /ʊ/ B. look /lʊk/: oo phát âm /ʊ/ C. good /ɡʊd/: oo phát âm /ʊ/ D. school /skuːl/: oo phát âm /uː/ Ta có: Cụm chữ “oo” trong “book”, “look” và “good” được phát âm là /ʊ/, còn trong “school” được phát âm là /uː/. Vì vậy “school” có phần gạch chân phát âm khác."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 3 - MY FRIENDS (BTRL)",
+    "items": [
+      [
+        "A",
+        "cheek",
+        "<u>ch</u>eek"
+      ],
+      [
+        "B",
+        "child",
+        "<u>ch</u>ild"
+      ],
+      [
+        "C",
+        "chair",
+        "<u>ch</u>air"
+      ],
+      [
+        "D",
+        "character",
+        "<u>ch</u>aracter"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. cheek /tʃiːk/: ch phát âm /tʃ/ B. child /tʃaɪld/: ch phát âm /tʃ/ C. chair /tʃeə(r)/: ch phát âm /tʃ/ D. character /ˈkærəktə(r)/: ch phát âm /k/ Ta có: Cụm “ch” trong “cheek”, “child” và “chair” được phát âm là /tʃ/, còn trong “character” được phát âm là /k/. Vì vậy “character” khác ba từ còn lại."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 3 - MY FRIENDS (BTRL)",
+    "items": [
+      [
+        "A",
+        "today",
+        "today"
+      ],
+      [
+        "B",
+        "friendly",
+        "friendly"
+      ],
+      [
+        "C",
+        "careful",
+        "careful"
+      ],
+      [
+        "D",
+        "clever",
+        "clever"
+      ]
+    ],
+    "answer": "A",
+    "explain": "A. today /təˈdeɪ/: trọng âm chính ở âm tiết 2 B. friendly /ˈfrendli/: trọng âm chính ở âm tiết 1 C. careful /ˈkeəfl/: trọng âm chính ở âm tiết 1 D. clever /ˈklevə(r)/: trọng âm chính ở âm tiết 1 Ta có: “Today” có trọng âm chính rơi vào âm tiết thứ hai, trong khi “friendly”, “careful” và “clever” đều có trọng âm chính ở âm tiết thứ nhất."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 3 - MY FRIENDS (BTRL)",
+    "items": [
+      [
+        "A",
+        "active",
+        "active"
+      ],
+      [
+        "B",
+        "complete",
+        "complete"
+      ],
+      [
+        "C",
+        "funny",
+        "funny"
+      ],
+      [
+        "D",
+        "shoulder",
+        "shoulder"
+      ]
+    ],
+    "answer": "B",
+    "explain": "A. active /ˈæktɪv/: trọng âm chính ở âm tiết 1 B. complete /kəmˈpliːt/: trọng âm chính ở âm tiết 2 C. funny /ˈfʌni/: trọng âm chính ở âm tiết 1 D. shoulder /ˈʃəʊldə(r)/: trọng âm chính ở âm tiết 1 Ta có: “Complete” có trọng âm chính ở âm tiết thứ hai, còn “active”, “funny” và “shoulder” đều có trọng âm chính ở âm tiết thứ nhất."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 3 - MY FRIENDS (BTRL)",
+    "items": [
+      [
+        "A",
+        "appearance",
+        "appearance"
+      ],
+      [
+        "B",
+        "creative",
+        "creative"
+      ],
+      [
+        "C",
+        "personality",
+        "personality"
+      ],
+      [
+        "D",
+        "attention",
+        "attention"
+      ]
+    ],
+    "answer": "C",
+    "explain": "A. appearance /əˈpɪərəns/: trọng âm chính ở âm tiết 2 B. creative /kriˈeɪtɪv/: trọng âm chính ở âm tiết 2 C. personality /ˌpɜːsəˈnæləti/: trọng âm chính ở âm tiết 3 D. attention /əˈtenʃn/: trọng âm chính ở âm tiết 2 Ta có: “Personality” có trọng âm chính ở âm tiết thứ ba, còn “appearance”, “creative” và “attention” đều có trọng âm chính ở âm tiết thứ hai."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 3 - MY FRIENDS (BTRL)",
+    "items": [
+      [
+        "A",
+        "confident",
+        "confident"
+      ],
+      [
+        "B",
+        "carefully",
+        "carefully"
+      ],
+      [
+        "C",
+        "lovingly",
+        "lovingly"
+      ],
+      [
+        "D",
+        "creative",
+        "creative"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. confident /ˈkɒnfɪdənt/: trọng âm chính ở âm tiết 1 B. carefully /ˈkeəfəli/: trọng âm chính ở âm tiết 1 C. lovingly /ˈlʌvɪŋli/: trọng âm chính ở âm tiết 1 D. creative /kriˈeɪtɪv/: trọng âm chính ở âm tiết 2 Ta có: “Creative” có trọng âm chính ở âm tiết thứ hai, trong khi “confident”, “carefully” và “lovingly” đều có trọng âm chính ở âm tiết thứ nhất."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 3 - MY FRIENDS (BTRL)",
+    "items": [
+      [
+        "A",
+        "appearance",
+        "appearance"
+      ],
+      [
+        "B",
+        "personality",
+        "personality"
+      ],
+      [
+        "C",
+        "information",
+        "information"
+      ],
+      [
+        "D",
+        "education",
+        "education"
+      ]
+    ],
+    "answer": "A",
+    "explain": "A. appearance /əˈpɪərəns/: trọng âm chính ở âm tiết 2 B. personality /ˌpɜːsəˈnæləti/: trọng âm chính ở âm tiết 3 C. information /ˌɪnfəˈmeɪʃn/: trọng âm chính ở âm tiết 3 D. education /ˌedʒuˈkeɪʃn/: trọng âm chính ở âm tiết 3 Ta có: “Appearance” có trọng âm chính ở âm tiết thứ hai. “Personality”, “information” và “education” đều có trọng âm chính ở âm tiết thứ ba, nên “appearance” là từ có vị trí trọng âm khác."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 3 - MY FRIENDS (TEST)",
+    "items": [
+      [
+        "A",
+        "cleaned",
+        "clean<u>ed</u>"
+      ],
+      [
+        "B",
+        "opened",
+        "open<u>ed</u>"
+      ],
+      [
+        "C",
+        "answered",
+        "answer<u>ed</u>"
+      ],
+      [
+        "D",
+        "jumped",
+        "jump<u>ed</u>"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. cleaned /kliːnd/: phần -ed phát âm là /d/. B. opened /ˈəʊ.pənd/: phần -ed phát âm là /d/. C. answered /ˈɑːn.səd/: phần -ed phát âm là /d/. D. jumped /dʒʌmpt/: phần -ed phát âm là /t/. Ta có: “jumped” khác ba từ còn lại vì đuôi -ed phát âm là /t/, trong khi ba từ còn lại có đuôi -ed phát âm là /d/."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 3 - MY FRIENDS (TEST)",
+    "items": [
+      [
+        "A",
+        "face",
+        "f<u>a</u>ce"
+      ],
+      [
+        "B",
+        "game",
+        "g<u>a</u>me"
+      ],
+      [
+        "C",
+        "name",
+        "n<u>a</u>me"
+      ],
+      [
+        "D",
+        "bag",
+        "b<u>a</u>g"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. face /feɪs/: chữ a phát âm là /eɪ/. B. game /ɡeɪm/: chữ a phát âm là /eɪ/. C. name /neɪm/: chữ a phát âm là /eɪ/. D. bag /bæɡ/: chữ a phát âm là /æ/. Ta có: “bag” có chữ a phát âm là /æ/, khác âm /eɪ/ ở ba từ còn lại."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 3 - MY FRIENDS (TEST)",
+    "items": [
+      [
+        "A",
+        "confident",
+        "confident"
+      ],
+      [
+        "B",
+        "funny",
+        "funny"
+      ],
+      [
+        "C",
+        "creative",
+        "creative"
+      ],
+      [
+        "D",
+        "active",
+        "active"
+      ]
+    ],
+    "answer": "C",
+    "explain": "A. confident /ˈkɒn.fɪ.dənt/: trọng âm âm tiết thứ nhất. B. funny /ˈfʌn.i/: trọng âm âm tiết thứ nhất. C. creative /kriˈeɪ.tɪv/: trọng âm âm tiết thứ hai. D. active /ˈæk.tɪv/: trọng âm âm tiết thứ nhất."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 3 - MY FRIENDS (TEST)",
+    "items": [
+      [
+        "A",
+        "careful",
+        "careful"
+      ],
+      [
+        "B",
+        "friendly",
+        "friendly"
+      ],
+      [
+        "C",
+        "appearance",
+        "appearance"
+      ],
+      [
+        "D",
+        "caring",
+        "caring"
+      ]
+    ],
+    "answer": "C",
+    "explain": "A. careful /ˈkeə.fəl/: trọng âm âm tiết thứ nhất. B. friendly /ˈfrend.li/: trọng âm âm tiết thứ nhất. C. appearance /əˈpɪə.rəns/: trọng âm âm tiết thứ hai. D. caring /ˈkeə.rɪŋ/: trọng âm âm tiết thứ nhất."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 4 - MY NEIGHBOURHOOD (BTRL)",
+    "items": [
+      [
+        "A",
+        "played",
+        "play<u>ed</u>"
+      ],
+      [
+        "B",
+        "cleaned",
+        "clean<u>ed</u>"
+      ],
+      [
+        "C",
+        "helped",
+        "help<u>ed</u>"
+      ],
+      [
+        "D",
+        "called",
+        "call<u>ed</u>"
+      ]
+    ],
+    "answer": "C",
+    "explain": "A. played /pleɪd/: phần ed phát âm là /d/. B. cleaned /kliːnd/: phần ed phát âm là /d/. C. helped /helpt/: phần ed phát âm là /t/. D. called /kɔːld/: phần ed phát âm là /d/. => helped khác ba từ còn lại vì phần ed phát âm là /t/, trong khi ba từ còn lại phát âm là /d/."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 4 - MY NEIGHBOURHOOD (BTRL)",
+    "items": [
+      [
+        "A",
+        "books",
+        "book<u>s</u>"
+      ],
+      [
+        "B",
+        "maps",
+        "map<u>s</u>"
+      ],
+      [
+        "C",
+        "rooms",
+        "room<u>s</u>"
+      ],
+      [
+        "D",
+        "shops",
+        "shop<u>s</u>"
+      ]
+    ],
+    "answer": "C",
+    "explain": "A. books /bʊks/: phần s phát âm là /s/. B. maps /mæps/: phần s phát âm là /s/. C. rooms /ruːmz/: phần s phát âm là /z/. D. shops /ʃɒps/: phần s phát âm là /s/. => rooms khác ba từ còn lại vì phần s phát âm là /z/, trong khi ba từ còn lại phát âm là /s/."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 4 - MY NEIGHBOURHOOD (BTRL)",
+    "items": [
+      [
+        "A",
+        "cheap",
+        "ch<u>ea</u>p"
+      ],
+      [
+        "B",
+        "peaceful",
+        "p<u>ea</u>ceful"
+      ],
+      [
+        "C",
+        "clean",
+        "cl<u>ea</u>n"
+      ],
+      [
+        "D",
+        "heavy",
+        "h<u>ea</u>vy"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. cheap /tʃiːp/: phần ea phát âm là /iː/. B. peaceful /ˈpiːsfəl/: phần ea phát âm là /iː/. C. clean /kliːn/: phần ea phát âm là /iː/. D. heavy /ˈhevi/: phần ea phát âm là /e/. => heavy khác ba từ còn lại vì phần ea phát âm là /e/, trong khi ba từ còn lại phát âm là /iː/."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 4 - MY NEIGHBOURHOOD (BTRL)",
+    "items": [
+      [
+        "A",
+        "chair",
+        "<u>ch</u>air"
+      ],
+      [
+        "B",
+        "children",
+        "<u>ch</u>ildren"
+      ],
+      [
+        "C",
+        "chemistry",
+        "<u>ch</u>emistry"
+      ],
+      [
+        "D",
+        "cheap",
+        "<u>ch</u>eap"
+      ]
+    ],
+    "answer": "C",
+    "explain": "A. chair /tʃeə/: phần ch phát âm là /tʃ/. B. children /ˈtʃɪldrən/: phần ch phát âm là /tʃ/. C. chemistry /ˈkemɪstri/: phần ch phát âm là /k/. D. cheap /tʃiːp/: phần ch phát âm là /tʃ/. => chemistry khác ba từ còn lại vì phần ch phát âm là /k/, trong khi ba từ còn lại phát âm là /tʃ/."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 4 - MY NEIGHBOURHOOD (BTRL)",
+    "items": [
+      [
+        "A",
+        "think",
+        "<u>th</u>ink"
+      ],
+      [
+        "B",
+        "three",
+        "<u>th</u>ree"
+      ],
+      [
+        "C",
+        "this",
+        "<u>th</u>is"
+      ],
+      [
+        "D",
+        "thin",
+        "<u>th</u>in"
+      ]
+    ],
+    "answer": "C",
+    "explain": "A. think /θɪŋk/: phần th phát âm là /θ/. B. three /θriː/: phần th phát âm là /θ/. C. this /ðɪs/: phần th phát âm là /ð/. D. thin /θɪn/: phần th phát âm là /θ/. => this khác ba từ còn lại vì phần th phát âm là /ð/, trong khi ba từ còn lại phát âm là /θ/."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 4 - MY NEIGHBOURHOOD (BTRL)",
+    "items": [
+      [
+        "A",
+        "turning",
+        "turning"
+      ],
+      [
+        "B",
+        "between",
+        "between"
+      ],
+      [
+        "C",
+        "workshop",
+        "workshop"
+      ],
+      [
+        "D",
+        "famous",
+        "famous"
+      ]
+    ],
+    "answer": "B",
+    "explain": "A. turning /ˈtɜːnɪŋ/: trọng âm rơi vào âm tiết thứ nhất. B. between /bɪˈtwiːn/: trọng âm rơi vào âm tiết thứ hai. C. workshop /ˈwɜːkʃɒp/: trọng âm rơi vào âm tiết thứ nhất. D. famous /ˈfeɪməs/: trọng âm rơi vào âm tiết thứ nhất. Ta có: turning, workshop và famous đều nhấn âm tiết thứ nhất, còn between nhấn âm tiết thứ hai."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 4 - MY NEIGHBOURHOOD (BTRL)",
+    "items": [
+      [
+        "A",
+        "modern",
+        "modern"
+      ],
+      [
+        "B",
+        "friendly",
+        "friendly"
+      ],
+      [
+        "C",
+        "exciting",
+        "exciting"
+      ],
+      [
+        "D",
+        "peaceful",
+        "peaceful"
+      ]
+    ],
+    "answer": "C",
+    "explain": "A. modern /ˈmɒdən/: trọng âm rơi vào âm tiết thứ nhất. B. friendly /ˈfrendli/: trọng âm rơi vào âm tiết thứ nhất. C. exciting /ɪkˈsaɪtɪŋ/: trọng âm rơi vào âm tiết thứ hai. D. peaceful /ˈpiːsfəl/: trọng âm rơi vào âm tiết thứ nhất. Ta có: modern, friendly và peaceful đều nhấn âm tiết thứ nhất, còn exciting nhấn âm tiết thứ hai."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 4 - MY NEIGHBOURHOOD (BTRL)",
+    "items": [
+      [
+        "A",
+        "exciting",
+        "exciting"
+      ],
+      [
+        "B",
+        "expensive",
+        "expensive"
+      ],
+      [
+        "C",
+        "convenient",
+        "convenient"
+      ],
+      [
+        "D",
+        "beautiful",
+        "beautiful"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. exciting /ɪkˈsaɪtɪŋ/: trọng âm rơi vào âm tiết thứ hai. B. expensive /ɪkˈspensɪv/: trọng âm rơi vào âm tiết thứ hai. C. convenient /kənˈviːniənt/: trọng âm rơi vào âm tiết thứ hai. D. beautiful /ˈbjuːtɪfəl/: trọng âm rơi vào âm tiết thứ nhất. Ta có: exciting, expensive và convenient đều nhấn âm tiết thứ hai, còn beautiful nhấn âm tiết thứ nhất."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 4 - MY NEIGHBOURHOOD (BTRL)",
+    "items": [
+      [
+        "A",
+        "cathedral",
+        "cathedral"
+      ],
+      [
+        "B",
+        "gallery",
+        "gallery"
+      ],
+      [
+        "C",
+        "railway",
+        "railway"
+      ],
+      [
+        "D",
+        "neighbourhood",
+        "neighbourhood"
+      ]
+    ],
+    "answer": "A",
+    "explain": "A. cathedral /kəˈθiːdrəl/: trọng âm rơi vào âm tiết thứ hai. B. gallery /ˈɡæləri/: trọng âm rơi vào âm tiết thứ nhất. C. railway /ˈreɪlweɪ/: trọng âm rơi vào âm tiết thứ nhất. D. neighbourhood /ˈneɪbəhʊd/: trọng âm rơi vào âm tiết thứ nhất. Ta có: gallery, railway và neighbourhood đều nhấn âm tiết thứ nhất, còn cathedral nhấn âm tiết thứ hai."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 4 - MY NEIGHBOURHOOD (BTRL)",
+    "items": [
+      [
+        "A",
+        "outdoor",
+        "outdoor"
+      ],
+      [
+        "B",
+        "dislike",
+        "dislike"
+      ],
+      [
+        "C",
+        "narrow",
+        "narrow"
+      ],
+      [
+        "D",
+        "famous",
+        "famous"
+      ]
+    ],
+    "answer": "B",
+    "explain": "A. outdoor /ˈaʊtdɔː(r)/: trọng âm rơi vào âm tiết thứ nhất. B. dislike /dɪsˈlaɪk/: trọng âm rơi vào âm tiết thứ hai. C. narrow /ˈnærəʊ/: trọng âm rơi vào âm tiết thứ nhất. D. famous /ˈfeɪməs/: trọng âm rơi vào âm tiết thứ nhất. Ta có: outdoor, narrow và famous đều nhấn âm tiết thứ nhất, còn dislike nhấn âm tiết thứ hai."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 4 - MY NEIGHBOURHOOD (TEST)",
+    "items": [
+      [
+        "A",
+        "wanted",
+        "want<u>ed</u>"
+      ],
+      [
+        "B",
+        "needed",
+        "need<u>ed</u>"
+      ],
+      [
+        "C",
+        "visited",
+        "visit<u>ed</u>"
+      ],
+      [
+        "D",
+        "washed",
+        "wash<u>ed</u>"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. wanted /ˈwɒntɪd/: phần ed phát âm là /ɪd/. B. needed /ˈniːdɪd/: phần ed phát âm là /ɪd/. C. visited /ˈvɪzɪtɪd/: phần ed phát âm là /ɪd/. D. washed /wɒʃt/: phần ed phát âm là /t/. => washed khác ba từ còn lại vì phần ed phát âm là /t/, trong khi ba từ còn lại phát âm là /ɪd/."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 4 - MY NEIGHBOURHOOD (TEST)",
+    "items": [
+      [
+        "A",
+        "food",
+        "f<u>oo</u>d"
+      ],
+      [
+        "B",
+        "school",
+        "sch<u>oo</u>l"
+      ],
+      [
+        "C",
+        "book",
+        "b<u>oo</u>k"
+      ],
+      [
+        "D",
+        "room",
+        "r<u>oo</u>m"
+      ]
+    ],
+    "answer": "C",
+    "explain": "A. food /fuːd/: phần oo phát âm là /uː/. B. school /skuːl/: phần oo phát âm là /uː/. C. book /bʊk/: phần oo phát âm là /ʊ/. D. room /ruːm/: phần oo phát âm là /uː/. => book khác ba từ còn lại vì phần oo phát âm là /ʊ/, trong khi ba từ còn lại phát âm là /uː/."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 4 - MY NEIGHBOURHOOD (TEST)",
+    "items": [
+      [
+        "A",
+        "neighbourhood",
+        "neighbourhood"
+      ],
+      [
+        "B",
+        "gallery",
+        "gallery"
+      ],
+      [
+        "C",
+        "railway",
+        "railway"
+      ],
+      [
+        "D",
+        "cathedral",
+        "cathedral"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. neighbourhood /ˈneɪ.bə.hʊd/: trọng âm âm tiết thứ nhất. B. gallery /ˈɡæl.ər.i/: trọng âm âm tiết thứ nhất. C. railway /ˈreɪl.weɪ/: trọng âm âm tiết thứ nhất. D. cathedral /kəˈθiː.drəl/: trọng âm âm tiết thứ hai. Ta có: “cathedral” có trọng âm chính ở âm tiết thứ hai, khác ba từ còn lại."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 4 - MY NEIGHBOURHOOD (TEST)",
+    "items": [
+      [
+        "A",
+        "convenient",
+        "convenient"
+      ],
+      [
+        "B",
+        "exciting",
+        "exciting"
+      ],
+      [
+        "C",
+        "expensive",
+        "expensive"
+      ],
+      [
+        "D",
+        "beautiful",
+        "beautiful"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. convenient /kənˈviː.ni.ənt/: trọng âm âm tiết thứ hai. B. exciting /ɪkˈsaɪ.tɪŋ/: trọng âm âm tiết thứ hai. C. expensive /ɪkˈspen.sɪv/: trọng âm âm tiết thứ hai. D. beautiful /ˈbjuː.tɪ.fəl/: trọng âm âm tiết thứ nhất. Ta có: “beautiful” có trọng âm ở âm tiết thứ nhất, khác ba từ còn lại."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 5 - NATURAL WONDERS OF VIET NAM (BTRL)",
+    "items": [
+      [
+        "A",
+        "islands",
+        "island<u>s</u>"
+      ],
+      [
+        "B",
+        "rivers",
+        "river<u>s</u>"
+      ],
+      [
+        "C",
+        "caves",
+        "cave<u>s</u>"
+      ],
+      [
+        "D",
+        "rocks",
+        "rock<u>s</u>"
+      ]
+    ],
+    "answer": "D",
+    "explain": "=> Đuôi -s trong islands, rivers và caves được phát âm /z/, còn rocks có -s phát âm /s/. Vì vậy rocks khác ba từ còn lại."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 5 - NATURAL WONDERS OF VIET NAM (BTRL)",
+    "items": [
+      [
+        "A",
+        "packed",
+        "pack<u>ed</u>"
+      ],
+      [
+        "B",
+        "walked",
+        "walk<u>ed</u>"
+      ],
+      [
+        "C",
+        "needed",
+        "need<u>ed</u>"
+      ],
+      [
+        "D",
+        "watched",
+        "watch<u>ed</u>"
+      ]
+    ],
+    "answer": "C",
+    "explain": "=> Đuôi -ed trong packed, walked và watched được phát âm /t/, còn needed có -ed phát âm /ɪd/."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 5 - NATURAL WONDERS OF VIET NAM (BTRL)",
+    "items": [
+      [
+        "A",
+        "broad",
+        "br<u>oa</u>d"
+      ],
+      [
+        "B",
+        "road",
+        "r<u>oa</u>d"
+      ],
+      [
+        "C",
+        "coast",
+        "c<u>oa</u>st"
+      ],
+      [
+        "D",
+        "boat",
+        "b<u>oa</u>t"
+      ]
+    ],
+    "answer": "A",
+    "explain": "Ta có: “oa” trong road, coast và boat được phát âm /əʊ/, còn broad có “oa” phát âm /ɔː/. Vì vậy broad khác ba từ còn lại."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 5 - NATURAL WONDERS OF VIET NAM (BTRL)",
+    "items": [
+      [
+        "A",
+        "suncream",
+        "s<u>u</u>ncream"
+      ],
+      [
+        "B",
+        "put",
+        "p<u>u</u>t"
+      ],
+      [
+        "C",
+        "lunch",
+        "l<u>u</u>nch"
+      ],
+      [
+        "D",
+        "must",
+        "m<u>u</u>st"
+      ]
+    ],
+    "answer": "B",
+    "explain": "Ta có: “u” trong suncream, lunch và must được phát âm /ʌ/, còn put có “u” phát âm /ʊ/. Vì vậy put khác ba từ còn lại."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 5 - NATURAL WONDERS OF VIET NAM (BTRL)",
+    "items": [
+      [
+        "A",
+        "bread",
+        "br<u>ea</u>d"
+      ],
+      [
+        "B",
+        "team",
+        "t<u>ea</u>m"
+      ],
+      [
+        "C",
+        "sea",
+        "s<u>ea</u>"
+      ],
+      [
+        "D",
+        "beach",
+        "b<u>ea</u>ch"
+      ]
+    ],
+    "answer": "A",
+    "explain": "Ta có: “ea” trong team, sea và beach được phát âm /iː/, còn bread có “ea” phát âm /e/. Vì vậy bread khác ba từ còn lại."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 5 - NATURAL WONDERS OF VIET NAM (BTRL)",
+    "items": [
+      [
+        "A",
+        "hotel",
+        "hotel"
+      ],
+      [
+        "B",
+        "island",
+        "island"
+      ],
+      [
+        "C",
+        "mountain",
+        "mountain"
+      ],
+      [
+        "D",
+        "compass",
+        "compass"
+      ]
+    ],
+    "answer": "A",
+    "explain": "A. hotel /həʊˈtel/: trọng âm 2. B. island /ˈaɪ.lənd/: trọng âm 1. C. mountain /ˈmaʊn.tɪn/: trọng âm 1. D. compass /ˈkʌm.pəs/: trọng âm 1. => hotel là từ duy nhất nhấn âm tiết 2."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 5 - NATURAL WONDERS OF VIET NAM (BTRL)",
+    "items": [
+      [
+        "A",
+        "natural",
+        "natural"
+      ],
+      [
+        "B",
+        "exciting",
+        "exciting"
+      ],
+      [
+        "C",
+        "national",
+        "national"
+      ],
+      [
+        "D",
+        "beautiful",
+        "beautiful"
+      ]
+    ],
+    "answer": "B",
+    "explain": "A. natural /ˈnætʃ.ər.əl/: trọng âm 1. B. exciting /ɪkˈsaɪ.tɪŋ/: trọng âm 2. C. national /ˈnæʃ.ən.əl/: trọng âm 1. D. beautiful /ˈbjuː.tɪ.fəl/: trọng âm 1. => exciting nhấn âm tiết 2; ba từ còn lại nhấn âm tiết 1."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 5 - NATURAL WONDERS OF VIET NAM (BTRL)",
+    "items": [
+      [
+        "A",
+        "waterfall",
+        "waterfall"
+      ],
+      [
+        "B",
+        "suncream",
+        "suncream"
+      ],
+      [
+        "C",
+        "between",
+        "between"
+      ],
+      [
+        "D",
+        "backpack",
+        "backpack"
+      ]
+    ],
+    "answer": "C",
+    "explain": "A. waterfall /ˈwɔː.tə.fɔːl/: trọng âm 1. B. suncream /ˈsʌn.kriːm/: trọng âm 1. C. between /bɪˈtwiːn/: trọng âm 2. D. backpack /ˈbæk.pæk/: trọng âm 1. => between nhấn âm tiết 2; ba từ còn lại nhấn âm tiết 1."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 5 - NATURAL WONDERS OF VIET NAM (BTRL)",
+    "items": [
+      [
+        "A",
+        "amazing",
+        "amazing"
+      ],
+      [
+        "B",
+        "attractive",
+        "attractive"
+      ],
+      [
+        "C",
+        "adventure",
+        "adventure"
+      ],
+      [
+        "D",
+        "scenery",
+        "scenery"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. amazing /əˈmeɪ.zɪŋ/: trọng âm 2. B. attractive /əˈtræk.tɪv/: trọng âm 2. C. adventure /ədˈven.tʃər/: trọng âm 2. D. scenery /ˈsiː.nər.i/: trọng âm 1. => scenery nhấn âm tiết 1; ba từ còn lại nhấn âm tiết 2."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 5 - NATURAL WONDERS OF VIET NAM (BTRL)",
+    "items": [
+      [
+        "A",
+        "arrive",
+        "arrive"
+      ],
+      [
+        "B",
+        "desert",
+        "desert"
+      ],
+      [
+        "C",
+        "forest",
+        "forest"
+      ],
+      [
+        "D",
+        "island",
+        "island"
+      ]
+    ],
+    "answer": "A",
+    "explain": "A. arrive /əˈraɪv/: trọng âm 2. B. desert /ˈdez.ət/: trọng âm 1. C. forest /ˈfɒr.ɪst/: trọng âm 1. D. island /ˈaɪ.lənd/: trọng âm 1. => arrive nhấn âm tiết 2; ba từ còn lại nhấn âm tiết 1."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 5 - NATURAL WONDERS OF VIET NAM (TEST)",
+    "items": [
+      [
+        "A",
+        "rivers",
+        "river<u>s</u>"
+      ],
+      [
+        "B",
+        "caves",
+        "cave<u>s</u>"
+      ],
+      [
+        "C",
+        "islands",
+        "island<u>s</u>"
+      ],
+      [
+        "D",
+        "rocks",
+        "rock<u>s</u>"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. rivers /ˈrɪvəz/: phần s phát âm là /z/. B. caves /keɪvz/: phần s phát âm là /z/. C. islands /ˈaɪləndz/: phần s phát âm là /z/. D. rocks /rɒks/: phần s phát âm là /s/. => rocks khác ba từ còn lại vì phần s phát âm là /s/, trong khi rivers, caves và islands có phần s phát âm là /z/."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 5 - NATURAL WONDERS OF VIET NAM (TEST)",
+    "items": [
+      [
+        "A",
+        "walked",
+        "walk<u>ed</u>"
+      ],
+      [
+        "B",
+        "packed",
+        "pack<u>ed</u>"
+      ],
+      [
+        "C",
+        "needed",
+        "need<u>ed</u>"
+      ],
+      [
+        "D",
+        "watched",
+        "watch<u>ed</u>"
+      ]
+    ],
+    "answer": "C",
+    "explain": "A. walked /wɔːkt/: phần ed phát âm là /t/. B. packed /pækt/: phần ed phát âm là /t/. C. needed /ˈniːdɪd/: phần ed phát âm là /ɪd/. D. watched /wɒtʃt/: phần ed phát âm là /t/. => needed khác ba từ còn lại vì phần ed phát âm là /ɪd/, trong khi walked, packed và watched có phần ed phát âm là /t/."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 5 - NATURAL WONDERS OF VIET NAM (TEST)",
+    "items": [
+      [
+        "A",
+        "island",
+        "island"
+      ],
+      [
+        "B",
+        "mountain",
+        "mountain"
+      ],
+      [
+        "C",
+        "compass",
+        "compass"
+      ],
+      [
+        "D",
+        "hotel",
+        "hotel"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. island /ˈaɪ.lənd/: trọng âm rơi vào âm tiết thứ nhất. B. mountain /ˈmaʊn.tɪn/: trọng âm rơi vào âm tiết thứ nhất. C. compass /ˈkʌm.pəs/: trọng âm rơi vào âm tiết thứ nhất. D. hotel /həʊˈtel/: trọng âm rơi vào âm tiết thứ hai. => hotel khác ba từ còn lại vì có trọng âm chính ở âm tiết thứ hai; ba từ còn lại có trọng âm chính ở âm tiết thứ nhất."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 5 - NATURAL WONDERS OF VIET NAM (TEST)",
+    "items": [
+      [
+        "A",
+        "natural",
+        "natural"
+      ],
+      [
+        "B",
+        "national",
+        "national"
+      ],
+      [
+        "C",
+        "beautiful",
+        "beautiful"
+      ],
+      [
+        "D",
+        "amazing",
+        "amazing"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. natural /ˈnætʃ.ər.əl/: trọng âm rơi vào âm tiết thứ nhất. B. national /ˈnæʃ.ən.əl/: trọng âm rơi vào âm tiết thứ nhất. C. beautiful /ˈbjuː.tɪ.fəl/: trọng âm rơi vào âm tiết thứ nhất. D. amazing /əˈmeɪ.zɪŋ/: trọng âm rơi vào âm tiết thứ hai. => amazing khác ba từ còn lại vì có trọng âm chính ở âm tiết thứ hai; ba từ còn lại có trọng âm chính ở âm tiết thứ nhất."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 6 - OUR TET HOLIDAY (BTRL)",
+    "items": [
+      [
+        "A",
+        "wished",
+        "wish<u>ed</u>"
+      ],
+      [
+        "B",
+        "celebrated",
+        "celebrat<u>ed</u>"
+      ],
+      [
+        "C",
+        "decorated",
+        "decorat<u>ed</u>"
+      ],
+      [
+        "D",
+        "visited",
+        "visit<u>ed</u>"
+      ]
+    ],
+    "answer": "A",
+    "explain": "A. wished /wɪʃt/: đuôi -ed phát âm /t/. B. celebrated /ˈsel.ə.breɪ.tɪd/: đuôi -ed phát âm /ɪd/. C. decorated /ˈdek.ə.reɪ.tɪd/: đuôi -ed phát âm /ɪd/. D. visited /ˈvɪz.ɪ.tɪd/: đuôi -ed phát âm /ɪd/. Ta có: Đuôi -ed được phát âm /t/ sau âm vô thanh /ʃ/. Với các động từ có âm cuối /t/ hoặc /d/, -ed được phát âm /ɪd/. Vì vậy wished khác ba từ còn lại."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 6 - OUR TET HOLIDAY (BTRL)",
+    "items": [
+      [
+        "A",
+        "wishes",
+        "wish<u>es</u>"
+      ],
+      [
+        "B",
+        "dishes",
+        "dish<u>es</u>"
+      ],
+      [
+        "C",
+        "boxes",
+        "box<u>es</u>"
+      ],
+      [
+        "D",
+        "envelopes",
+        "envelop<u>e</u><u>s</u>"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. wishes /ˈwɪʃ.ɪz/: đuôi -es phát âm /ɪz/. B. dishes /ˈdɪʃ.ɪz/: đuôi -es phát âm /ɪz/. C. boxes /ˈbɒk.sɪz/: đuôi -es phát âm /ɪz/. D. envelopes /ˈen.və.ləʊps/: đuôi -s phát âm /s/. Ta có: Sau các âm /ʃ/ và /s/, đuôi -es thường được phát âm /ɪz/. Từ envelope kết thúc bằng âm vô thanh /p/, nên -s trong envelopes được phát âm /s/. Vì vậy envelopes khác ba từ còn lại."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 6 - OUR TET HOLIDAY (BTRL)",
+    "items": [
+      [
+        "A",
+        "peach",
+        "p<u>ea</u>ch"
+      ],
+      [
+        "B",
+        "meal",
+        "m<u>ea</u>l"
+      ],
+      [
+        "C",
+        "clean",
+        "cl<u>ea</u>n"
+      ],
+      [
+        "D",
+        "heavy",
+        "h<u>ea</u>vy"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. peach /piːtʃ/: “ea” phát âm /iː/. B. meal /miːl/: “ea” phát âm /iː/. C. clean /kliːn/: “ea” phát âm /iː/. D. heavy /ˈhev.i/: “ea” phát âm /e/. Ta có: “ea” trong peach, meal và clean được phát âm /iː/, còn “ea” trong heavy được phát âm /e/. Vì vậy heavy là từ khác."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 6 - OUR TET HOLIDAY (BTRL)",
+    "items": [
+      [
+        "A",
+        "throw",
+        "<u>th</u>row"
+      ],
+      [
+        "B",
+        "three",
+        "<u>th</u>ree"
+      ],
+      [
+        "C",
+        "thank",
+        "<u>th</u>ank"
+      ],
+      [
+        "D",
+        "this",
+        "<u>th</u>is"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. throw /θrəʊ/: “th” phát âm /θ/. B. three /θriː/: “th” phát âm /θ/. C. thank /θæŋk/: “th” phát âm /θ/. D. this /ðɪs/: “th” phát âm /ð/. Ta có: “th” trong throw, three và thank là âm vô thanh /θ/, còn “th” trong this là âm hữu thanh /ð/. Vì vậy this khác ba từ còn lại."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 6 - OUR TET HOLIDAY (BTRL)",
+    "items": [
+      [
+        "A",
+        "lucky",
+        "l<u>u</u>cky"
+      ],
+      [
+        "B",
+        "music",
+        "m<u>u</u>sic"
+      ],
+      [
+        "C",
+        "custom",
+        "c<u>u</u>stom"
+      ],
+      [
+        "D",
+        "sun",
+        "s<u>u</u>n"
+      ]
+    ],
+    "answer": "B",
+    "explain": "A. lucky /ˈlʌk.i/: “u” phát âm /ʌ/. B. music /ˈmjuː.zɪk/: “u” phát âm /juː/. C. custom /ˈkʌs.təm/: “u” phát âm /ʌ/. D. sun /sʌn/: “u” phát âm /ʌ/. Ta có: “u” trong lucky, custom và sun được phát âm /ʌ/, còn “u” trong music được phát âm /juː/. Vì vậy music khác ba từ còn lại."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 6 - OUR TET HOLIDAY (BTRL)",
+    "items": [
+      [
+        "A",
+        "custom",
+        "custom"
+      ],
+      [
+        "B",
+        "midnight",
+        "midnight"
+      ],
+      [
+        "C",
+        "behave",
+        "behave"
+      ],
+      [
+        "D",
+        "relative",
+        "relative"
+      ]
+    ],
+    "answer": "C",
+    "explain": "A. custom /ˈkʌs.təm/: trọng âm rơi vào âm tiết thứ nhất. B. midnight /ˈmɪd.naɪt/: trọng âm rơi vào âm tiết thứ nhất. C. behave /bɪˈheɪv/: trọng âm rơi vào âm tiết thứ hai. D. relative /ˈrel.ə.tɪv/: trọng âm rơi vào âm tiết thứ nhất. Ta có: custom, midnight và relative đều có trọng âm chính ở âm tiết thứ nhất; behave có trọng âm chính ở âm tiết thứ hai."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 6 - OUR TET HOLIDAY (BTRL)",
+    "items": [
+      [
+        "A",
+        "celebrate",
+        "celebrate"
+      ],
+      [
+        "B",
+        "decorate",
+        "decorate"
+      ],
+      [
+        "C",
+        "family",
+        "family"
+      ],
+      [
+        "D",
+        "success",
+        "success"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. celebrate /ˈsel.ə.breɪt/: trọng âm rơi vào âm tiết thứ nhất. B. decorate /ˈdek.ə.reɪt/: trọng âm rơi vào âm tiết thứ nhất. C. family /ˈfæm.əl.i/: trọng âm rơi vào âm tiết thứ nhất. D. success /səkˈses/: trọng âm rơi vào âm tiết thứ hai. Ta có: celebrate, decorate và family đều có trọng âm chính ở âm tiết thứ nhất; success có trọng âm chính ở âm tiết thứ hai."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 6 - OUR TET HOLIDAY (BTRL)",
+    "items": [
+      [
+        "A",
+        "firework",
+        "firework"
+      ],
+      [
+        "B",
+        "success",
+        "success"
+      ],
+      [
+        "C",
+        "temple",
+        "temple"
+      ],
+      [
+        "D",
+        "welcome",
+        "welcome"
+      ]
+    ],
+    "answer": "B",
+    "explain": "A. firework /ˈfaɪə.wɜːk/: trọng âm rơi vào âm tiết thứ nhất. B. success /səkˈses/: trọng âm rơi vào âm tiết thứ hai. C. temple /ˈtem.pəl/: trọng âm rơi vào âm tiết thứ nhất. D. welcome /ˈwel.kəm/: trọng âm rơi vào âm tiết thứ nhất. Ta có: firework, temple và welcome đều có trọng âm chính ở âm tiết thứ nhất; success có trọng âm chính ở âm tiết thứ hai."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 6 - OUR TET HOLIDAY (BTRL)",
+    "items": [
+      [
+        "A",
+        "relative",
+        "relative"
+      ],
+      [
+        "B",
+        "gathering",
+        "gathering"
+      ],
+      [
+        "C",
+        "envelope",
+        "envelope"
+      ],
+      [
+        "D",
+        "behave",
+        "behave"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. relative /ˈrel.ə.tɪv/: trọng âm rơi vào âm tiết thứ nhất. B. gathering /ˈɡæð.ər.ɪŋ/: trọng âm rơi vào âm tiết thứ nhất. C. envelope /ˈen.və.ləʊp/: trọng âm rơi vào âm tiết thứ nhất. D. behave /bɪˈheɪv/: trọng âm rơi vào âm tiết thứ hai. Ta có: relative, gathering và envelope đều có trọng âm chính ở âm tiết thứ nhất; behave có trọng âm chính ở âm tiết thứ hai."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 6 - OUR TET HOLIDAY (BTRL)",
+    "items": [
+      [
+        "A",
+        "celebrate",
+        "celebrate"
+      ],
+      [
+        "B",
+        "decorate",
+        "decorate"
+      ],
+      [
+        "C",
+        "success",
+        "success"
+      ],
+      [
+        "D",
+        "relative",
+        "relative"
+      ]
+    ],
+    "answer": "C",
+    "explain": "A. celebrate /ˈsel.ə.breɪt/: trọng âm rơi vào âm tiết thứ nhất. B. decorate /ˈdek.ə.reɪt/: trọng âm rơi vào âm tiết thứ nhất. C. success /səkˈses/: trọng âm rơi vào âm tiết thứ hai. D. relative /ˈrel.ə.tɪv/: trọng âm rơi vào âm tiết thứ nhất. Ta có: celebrate, decorate và relative đều có trọng âm chính ở âm tiết thứ nhất; success có trọng âm chính ở âm tiết thứ hai."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 6 - OUR TET HOLIDAY (TEST)",
+    "items": [
+      [
+        "A",
+        "wanted",
+        "want<u>ed</u>"
+      ],
+      [
+        "B",
+        "needed",
+        "need<u>ed</u>"
+      ],
+      [
+        "C",
+        "visited",
+        "visit<u>ed</u>"
+      ],
+      [
+        "D",
+        "washed",
+        "wash<u>ed</u>"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. wanted /ˈwɒn.tɪd/: đuôi -ed phát âm /ɪd/.\nB. needed /ˈniː.dɪd/: đuôi -ed phát âm /ɪd/.\nC. visited /ˈvɪz.ɪ.tɪd/: đuôi -ed phát âm /ɪd/.\nD. washed /wɒʃt/: đuôi -ed phát âm /t/. Ta có: Đuôi -ed được phát âm /ɪd/ khi động từ kết thúc bằng âm /t/ hoặc /d/. Vì vậy, wanted, needed và visited đều có -ed phát âm /ɪd/. Trong washed, động từ wash kết thúc bằng âm vô thanh /ʃ/, nên -ed được phát âm /t/. Vì vậy washed khác ba từ còn lại."
+  },
+  {
+    "kind": "pron",
+    "source": "UNIT 6 - OUR TET HOLIDAY (TEST)",
+    "items": [
+      [
+        "A",
+        "firework",
+        "f<u>i</u>rework"
+      ],
+      [
+        "B",
+        "wish",
+        "w<u>i</u>sh"
+      ],
+      [
+        "C",
+        "relative",
+        "relat<u>i</u>ve"
+      ],
+      [
+        "D",
+        "midnight",
+        "m<u>i</u>dnight"
+      ]
+    ],
+    "answer": "A",
+    "explain": "A. firework /ˈfaɪə.wɜːk/: “i” phát âm /aɪ/.\nB. wish /wɪʃ/: “i” phát âm /ɪ/.\nC. relative /ˈrel.ə.tɪv/: “i” phát âm /ɪ/.\nD. midnight /ˈmɪd.naɪt/: “i” được gạch chân phát âm /ɪ/. Ta có: “i” trong wish, relative và midnight được phát âm /ɪ/, còn “i” trong firework được phát âm /aɪ/. Vì vậy firework khác ba từ còn lại. “i” trong wish, midnight và relative được phát âm /ɪ/, còn “i” trong firework được phát âm /aɪ/. Vì vậy firework khác ba từ còn lại."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 6 - OUR TET HOLIDAY (TEST)",
+    "items": [
+      [
+        "A",
+        "lucky",
+        "lucky"
+      ],
+      [
+        "B",
+        "custom",
+        "custom"
+      ],
+      [
+        "C",
+        "success",
+        "success"
+      ],
+      [
+        "D",
+        "relative",
+        "relative"
+      ]
+    ],
+    "answer": "C",
+    "explain": "A. lucky /ˈlʌk.i/: trọng âm rơi vào âm tiết thứ nhất.\nB. custom /ˈkʌs.təm/: trọng âm rơi vào âm tiết thứ nhất.\nC. success /səkˈses/: trọng âm rơi vào âm tiết thứ hai.\nD. relative /ˈrel.ə.tɪv/: trọng âm rơi vào âm tiết thứ nhất. Ta có: lucky, custom và relative đều có trọng âm chính ở âm tiết thứ nhất; success có trọng âm chính ở âm tiết thứ hai. lucky, custom và relative đều có trọng âm chính ở âm tiết thứ nhất; success có trọng âm chính ở âm tiết thứ hai."
+  },
+  {
+    "kind": "stress",
+    "source": "UNIT 6 - OUR TET HOLIDAY (TEST)",
+    "items": [
+      [
+        "A",
+        "celebrate",
+        "celebrate"
+      ],
+      [
+        "B",
+        "decorate",
+        "decorate"
+      ],
+      [
+        "C",
+        "relative",
+        "relative"
+      ],
+      [
+        "D",
+        "behave",
+        "behave"
+      ]
+    ],
+    "answer": "D",
+    "explain": "A. celebrate /ˈsel.ə.breɪt/: trọng âm rơi vào âm tiết thứ nhất.\nB. decorate /ˈdek.ə.reɪt/: trọng âm rơi vào âm tiết thứ nhất.\nC. relative /ˈrel.ə.tɪv/: trọng âm rơi vào âm tiết thứ nhất.\nD. behave /bɪˈheɪv/: trọng âm rơi vào âm tiết thứ hai. Ta có: celebrate, decorate và relative đều có trọng âm chính ở âm tiết thứ nhất; behave có trọng âm chính ở âm tiết thứ hai."
+  }
+];
+let questions = allQuestions.slice();
+let current=0,score=0,answered=false,history=[],displayItems=[],displayAnswer='';
+const $=id=>document.getElementById(id);
+
+function setMode(mode){
+ document.querySelectorAll('.f-tab').forEach(b=>b.classList.toggle('active', b.dataset.mode===mode));
+ questions = mode==='all' ? allQuestions.slice() : allQuestions.filter(q=>q.kind===mode);
+ restart();
+}
+
+function speak(text){
+ if(!('speechSynthesis' in window)){alert('Your browser does not support speech audio. Please use Chrome or Edge.');return;}
+ speechSynthesis.cancel();
+ const u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=.82;u.pitch=1;
+ const voices=speechSynthesis.getVoices();const v=voices.find(x=>/^en-US/i.test(x.lang))||voices.find(x=>/^en/i.test(x.lang));if(v)u.voice=v;
+ speechSynthesis.speak(u);
+}
+
+function render(){
+ answered=false;
+ const q=questions[current];
+ $('instruction').textContent = q.kind==='pron'
+  ? 'Choose A, B, C, or D to indicate the word whose underlined part differs from the other three in pronunciation.'
+  : 'Choose A, B, C, or D to indicate the word that differs from the other three in the position of primary stress.';
+ $('qnumber').textContent=`QUESTION ${current+1} / ${questions.length}`;
+ $('qsource').textContent=q.source || '';
+ $('progress').style.width=((current+1)/questions.length*100)+'%';
+ $('scorePill').textContent=`⭐ Score: ${score} / ${questions.length}`;
+ $('feedback').className='feedback';$('feedback').textContent='';$('nextBtn').disabled=true;
+ $('options').innerHTML='';
+
+ const shuffledItems=q.items.slice();
+ for(let i=shuffledItems.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[shuffledItems[i],shuffledItems[j]]=[shuffledItems[j],shuffledItems[i]];}
+ const letters=['A','B','C','D'];
+ displayItems=letters.map((letter,i)=>[letter, shuffledItems[i][1], shuffledItems[i][2] || shuffledItems[i][1]]);
+ const correctWord=q.items.find(item=>item[0]===q.answer)[1];
+ displayAnswer=displayItems.find(item=>item[1]===correctWord)[0];
+
+ displayItems.forEach(([letter,word,wordHtml])=>{
+  const card=document.createElement('div');card.className='option';card.id='opt'+letter;
+  const pick=document.createElement('button');pick.className='pick';pick.textContent=letter;pick.setAttribute('aria-label','Choose '+letter);pick.onclick=(e)=>{e.stopPropagation();choose(letter);};
+  const label=document.createElement('div');label.className='word';label.innerHTML=wordHtml;
+  const audio=document.createElement('button');audio.className='audio';audio.innerHTML='🔊';audio.title='Listen to '+word;audio.setAttribute('aria-label','Listen to '+word);audio.onclick=(e)=>{e.stopPropagation();speak(word);};
+  card.append(pick,label,audio);card.onclick=()=>choose(letter);
+  $('options').append(card);
+ });
+}
+
+function choose(letter){
+ if(answered)return;
+ answered=true;
+ const q=questions[current];
+ const correct=letter===displayAnswer;
+ if(correct)score++;
+ displayItems.forEach(([shownLetter])=>{
+  const el=$('opt'+shownLetter);
+  if(shownLetter===displayAnswer)el.classList.add('correct');
+  else if(shownLetter===letter)el.classList.add('wrong');
+ });
+ const correctItem=displayItems.find(x=>x[0]===displayAnswer);
+ const correctWord=correctItem?correctItem[1]:'';
+ const fb=$('feedback');
+ fb.className='feedback show '+(correct?'good':'bad');
+ fb.innerHTML=(correct?`✓ Excellent! Correct answer: <b>${correctWord}</b>`:`✗ Not quite. The correct answer is <b>${correctWord}</b> (${displayAnswer}).`) +
+  ` <button type="button" style="padding:2px 8px;font-size:13px;border-radius:8px;border:none;background:#4361ee;color:#fff;cursor:pointer;margin-left:6px;" onclick="speak('${correctWord.replace(/'/g, "\\'")}')">🔊 Nghe lại</button><br>` + q.explain;
+ $('scorePill').textContent=`⭐ Score: ${score} / ${questions.length}`;
+ if(correctWord)setTimeout(()=>speak(correctWord),250);
+ $('nextBtn').disabled=false;
+ $('nextBtn').textContent=current===questions.length-1?'See my result 🏆':'Next question ➜';
+ history.push({chosen:letter,correct:displayAnswer,ok:correct});
+}
+
+function speakQuestion(){speak(displayItems.map(x=>x[1]).join('. '));}
+function repeatQuestion(){speechSynthesis.cancel();render();}
+function nextQuestion(){if(!answered)return;if(current<questions.length-1){current++;render();}else showResult();}
+function showResult(){
+ $('quiz').hidden=true;$('result').hidden=false;$('progress').style.width='100%';
+ const percent=Math.round(score/questions.length*100);
+ $('result').innerHTML=`<div class="emoji">${percent>=80?'🏆':percent>=50?'🌟':'💪'}</div><h2>Practice completed!</h2><p>You got <b>${score} / ${questions.length}</b> correct (${percent}%).</p><div class="review">${questions.map((q,i)=>`<div><b>Question ${i+1} (${q.source}):</b> Correct word: <b>${q.items.find(x=>x[0]===q.answer)[1]}</b> — ${q.explain}</div>`).join('')}</div><br><button class="primary" onclick="restart()">↻ Practise again</button>`;
+}
+function restart(){current=0;score=0;history=[];$('quiz').hidden=false;$('result').hidden=true;render();}
+if('speechSynthesis' in window){speechSynthesis.getVoices();speechSynthesis.onvoiceschanged=()=>speechSynthesis.getVoices();}
+render();
+</script>
+<!-- OFFLINE DICTIONARY MODULE -->
+<style id="globalDictStyle">
+.dict-modal-overlay {
+  display: none;
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.45);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  z-index: 99998;
+}
+.dict-popup-card {
+  display: none;
+  position: fixed;
+  top: 50%; left: 50%;
+  transform: translate(-50%, -50%) scale(0.9);
+  background: #ffffff;
+  padding: 26px 24px;
+  border-radius: 24px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.28);
+  z-index: 99999;
+  width: 90%;
+  max-width: 420px;
+  text-align: center;
+  opacity: 0;
+  transition: all 0.22s cubic-bezier(0.34, 1.56, 0.64, 1);
+  box-sizing: border-box;
+}
+.dict-popup-card.show {
+  display: block !important;
+  opacity: 1 !important;
+  transform: translate(-50%, -50%) scale(1) !important;
+}
+.dict-close-x {
+  position: absolute;
+  top: 14px; right: 16px;
+  border: none;
+  background: #f1f5f9;
+  color: #64748b;
+  width: 32px; height: 32px;
+  border-radius: 50%;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  transition: 0.2s;
+}
+.dict-close-x:hover { background: #e2e8f0; color: #0f172a; }
+.dict-title {
+  font-size: 28px;
+  font-weight: 800;
+  color: #3a86ff;
+  margin-bottom: 6px;
+  text-transform: capitalize;
+}
+.dict-badge {
+  display: inline-block;
+  background: #e0f2fe;
+  color: #0284c7;
+  font-size: 13px;
+  font-weight: 700;
+  padding: 3px 12px;
+  border-radius: 20px;
+  margin-bottom: 6px;
+}
+.dict-ipa {
+  font-size: 18px;
+  font-style: italic;
+  color: #64748b;
+  margin-bottom: 12px;
+}
+.dict-meaning {
+  font-size: 19px;
+  font-weight: 600;
+  color: #1e293b;
+  line-height: 1.5;
+  margin: 10px 0;
+  background: #f8fafc;
+  padding: 12px;
+  border-radius: 14px;
+  border-left: 4px solid #3a86ff;
+  text-align: left;
+}
+.dict-note {
+  font-size: 13px;
+  color: #94a3b8;
+  font-style: italic;
+  margin-bottom: 10px;
+}
+.dict-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 16px;
+}
+.dict-btn {
+  padding: 10px 22px;
+  border-radius: 50px;
+  border: none;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.dict-btn.btn-speak { background: #e0e7ff; color: #4361ee; }
+.dict-btn.btn-speak:hover { background: #4361ee; color: #fff; transform: scale(1.04); }
+.dict-btn.btn-close { background: #fee2e2; color: #ef4444; }
+.dict-btn.btn-close:hover { background: #ef4444; color: #fff; transform: scale(1.04); }
+#dictionaryPopup { display: none !important; }
+</style>
+
+<div id="globalDictOverlay" class="dict-modal-overlay" onclick="closeGlobalDict()"></div>
+<div id="globalDictPopup" class="dict-popup-card">
+  <button class="dict-close-x" onclick="closeGlobalDict()" title="Đóng">✕</button>
+  <div id="globalDictWord" class="dict-title">Word</div>
+  <div id="globalDictType" class="dict-badge">(Từ loại)</div>
+  <div id="globalDictPhonetic" class="dict-ipa">/Phát âm/</div>
+  <div id="globalDictMeaning" class="dict-meaning">Nghĩa tiếng Việt</div>
+  <div id="globalDictNote" class="dict-note" style="display:none;"></div>
+  <div class="dict-actions">
+    <button class="dict-btn btn-speak" onclick="speakCurrentDictWord()">🔊 Nghe lại</button>
+    <button class="dict-btn btn-close" onclick="closeGlobalDict()">✖ Đóng</button>
+  </div>
+</div>
+
+<script id="globalDictScript">
+const masterDict = {"neighbourhood": {"meaning": "khu phố, khu vực lân cận", "phonetic": "/ˈneɪ.bə.hʊd/", "type": "noun (danh từ)"}, "neighborhood": {"meaning": "khu phố, khu vực lân cận", "phonetic": "/ˈneɪ.bə.hʊd/", "type": "noun (danh từ)"}, "square": {"meaning": "quảng trường", "phonetic": "/skweər/", "type": "noun (danh từ)"}, "art gallery": {"meaning": "phòng trưng bày nghệ thuật", "phonetic": "/ˈɑːt ˌɡæl.ər.i/", "type": "noun (danh từ)"}, "gallery": {"meaning": "phòng tranh, triển lãm", "phonetic": "/ˈɡæl.ər.i/", "type": "noun (danh từ)"}, "cathedral": {"meaning": "nhà thờ lớn", "phonetic": "/kəˈθiː.drəl/", "type": "noun (danh từ)"}, "temple": {"meaning": "đền, miếu", "phonetic": "/ˈtem.pəl/", "type": "noun (danh từ)"}, "railway station": {"meaning": "ga tàu hỏa", "phonetic": "/ˈreɪl.weɪ ˌsteɪ.ʃən/", "type": "noun (danh từ)"}, "railway": {"meaning": "đường sắt", "phonetic": "/ˈreɪl.weɪ/", "type": "noun (danh từ)"}, "station": {"meaning": "nhà ga, trạm", "phonetic": "/ˈsteɪ.ʃən/", "type": "noun (danh từ)"}, "suburb": {"meaning": "vùng ngoại ô", "phonetic": "/ˈsʌb.ɜːb/", "type": "noun (danh từ)"}, "suburbs": {"meaning": "vùng ngoại ô (số nhiều)", "phonetic": "/ˈsʌb.ɜːbz/", "type": "noun (danh từ)"}, "workshop": {"meaning": "xưởng, xưởng thủ công", "phonetic": "/ˈwɜːk.ʃɒp/", "type": "noun (danh từ)"}, "turning": {"meaning": "chỗ rẽ, ngã rẽ", "phonetic": "/ˈtɜː.nɪŋ/", "type": "noun (danh từ)"}, "noisy": {"meaning": "ồn ào, náo nhiệt", "phonetic": "/ˈnɔɪ.zi/", "type": "adjective (tính từ)"}, "crowded": {"meaning": "đông đúc, chật chội", "phonetic": "/ˈkraʊ.dɪd/", "type": "adjective (tính từ)"}, "peaceful": {"meaning": "thanh bình, yên ả", "phonetic": "/ˈpiːs.fəl/", "type": "adjective (tính từ)"}, "quiet": {"meaning": "yên tĩnh, thanh tĩnh", "phonetic": "/ˈkwaɪ.ət/", "type": "adjective (tính từ)"}, "busy": {"meaning": "nhộn nhịp, bận rộn", "phonetic": "/ˈbɪz.i/", "type": "adjective (tính từ)"}, "modern": {"meaning": "hiện đại, tân tiến", "phonetic": "/ˈmɒd.ən/", "type": "adjective (tính từ)"}, "convenient": {"meaning": "thuận tiện, tiện lợi", "phonetic": "/kənˈviː.ni.ənt/", "type": "adjective (tính từ)"}, "inconvenient": {"meaning": "bất tiện", "phonetic": "/ˌɪn.kənˈviː.ni.ənt/", "type": "adjective (tính từ)"}, "boring": {"meaning": "buồn tẻ, chán ngắt", "phonetic": "/ˈbɔː.rɪŋ/", "type": "adjective (tính từ)"}, "bored": {"meaning": "cảm thấy buồn chán", "phonetic": "/bɔːd/", "type": "adjective (tính từ)"}, "narrow": {"meaning": "hẹp, chật hẹp", "phonetic": "/ˈnær.əʊ/", "type": "adjective (tính từ)"}, "wide": {"meaning": "rộng, rộng rãi", "phonetic": "/waɪd/", "type": "adjective (tính từ)"}, "historic": {"meaning": "cổ kính, mang tính lịch sử", "phonetic": "/hɪˈstɒr.ɪk/", "type": "adjective (tính từ)"}, "historical": {"meaning": "thuộc về lịch sử", "phonetic": "/hɪˈstɒr.ɪ.kəl/", "type": "adjective (tính từ)"}, "history": {"meaning": "lịch sử", "phonetic": "/ˈhɪs.tər.i/", "type": "noun (danh từ)"}, "polluted": {"meaning": "bị ô nhiễm", "phonetic": "/pəˈluː.tɪd/", "type": "adjective (tính từ)"}, "pollution": {"meaning": "sự ô nhiễm", "phonetic": "/pəˈluː.ʃən/", "type": "noun (danh từ)"}, "expensive": {"meaning": "đắt đỏ, tốn kém", "phonetic": "/ɪkˈspen.sɪv/", "type": "adjective (tính từ)"}, "cheap": {"meaning": "rẻ, giá rẻ", "phonetic": "/tʃiːp/", "type": "adjective (tính từ)"}, "clean": {"meaning": "lau dọn, sạch sẽ", "phonetic": "/kliːn/", "type": "verb/adj"}, "dirty": {"meaning": "bẩn, dơ bẩn", "phonetic": "/ˈdɜː.ti/", "type": "adjective (tính từ)"}, "hot": {"meaning": "nóng, nóng nực", "phonetic": "/hɒt/", "type": "adjective (tính từ)"}, "cold": {"meaning": "lạnh, lạnh giá", "phonetic": "/kəʊld/", "type": "adjective (tính từ)"}, "warm": {"meaning": "ấm áp", "phonetic": "/wɔːm/", "type": "adjective (tính từ)"}, "cool": {"meaning": "mát mẻ", "phonetic": "/kuːl/", "type": "adjective (tính từ)"}, "friendly": {"meaning": "thân thiện, cởi mở", "phonetic": "/ˈfrend.li/", "type": "adjective (tính từ)"}, "unfriendly": {"meaning": "không thân thiện", "phonetic": "/ʌnˈfrend.li/", "type": "adjective (tính từ)"}, "exciting": {"meaning": "thú vị, hào hứng", "phonetic": "/ɪkˈsaɪ.tɪŋ/", "type": "adjective (tính từ)"}, "excited": {"meaning": "hào hứng, phấn khởi", "phonetic": "/ɪkˈsaɪ.tɪd/", "type": "adjective (tính từ)"}, "delicious": {"meaning": "thơm ngon", "phonetic": "/dɪˈlɪʃ.əs/", "type": "adjective (tính từ)"}, "beautiful": {"meaning": "đẹp, xinh đẹp", "phonetic": "/ˈbjuː.tɪ.fəl/", "type": "adjective (tính từ)"}, "pagoda": {"meaning": "ngôi chùa", "phonetic": "/pəˈɡəʊ.də/", "type": "noun (danh từ)"}, "memorial": {"meaning": "đài tưởng niệm", "phonetic": "/məˈmɔː.ri.əl/", "type": "noun (danh từ)"}, "statue": {"meaning": "bức tượng", "phonetic": "/ˈstætʃ.uː/", "type": "noun (danh từ)"}, "palace": {"meaning": "cung điện", "phonetic": "/ˈpæl.ɪs/", "type": "noun (danh từ)"}, "grocery": {"meaning": "cửa hàng tạp hóa", "phonetic": "/ˈɡrəʊ.sər.i/", "type": "noun (danh từ)"}, "groceries": {"meaning": "hàng hóa tạp hóa", "phonetic": "/ˈɡrəʊ.sər.iz/", "type": "noun (danh từ)"}, "bakery": {"meaning": "tiệm bánh mì, tiệm bánh", "phonetic": "/ˈbeɪ.kər.i/", "type": "noun (danh từ)"}, "pharmacy": {"meaning": "hiệu thuốc, nhà thuốc", "phonetic": "/ˈfɑː.mə.si/", "type": "noun (danh từ)"}, "chemist": {"meaning": "hiệu thuốc", "phonetic": "/ˈkem.ɪst/", "type": "noun (danh từ)"}, "restaurant": {"meaning": "nhà hàng, quán ăn", "phonetic": "/ˈres.trɒnt/", "type": "noun (danh từ)"}, "cinema": {"meaning": "rạp chiếu phim", "phonetic": "/ˈsɪn.ə.mɑː/", "type": "noun (danh từ)"}, "theatre": {"meaning": "nhà hát, rạp hát", "phonetic": "/ˈθɪə.tər/", "type": "noun (danh từ)"}, "theater": {"meaning": "nhà hát, rạp hát", "phonetic": "/ˈθɪə.tər/", "type": "noun (danh từ)"}, "bookshop": {"meaning": "hiệu sách, nhà sách", "phonetic": "/ˈbʊk.ʃɒp/", "type": "noun (danh từ)"}, "bookstore": {"meaning": "hiệu sách", "phonetic": "/ˈbʊk.stɔːr/", "type": "noun (danh từ)"}, "market": {"meaning": "chợ", "phonetic": "/ˈmɑː.kɪt/", "type": "noun (danh từ)"}, "supermarket": {"meaning": "siêu thị", "phonetic": "/ˈsuː.pəˌmɑː.kɪt/", "type": "noun (danh từ)"}, "museum": {"meaning": "bảo tàng", "phonetic": "/mjuːˈziː.əm/", "type": "noun (danh từ)"}, "park": {"meaning": "công viên", "phonetic": "/pɑːk/", "type": "noun (danh từ)"}, "post office": {"meaning": "bưu điện", "phonetic": "/ˈpəʊst ˌɒf.ɪs/", "type": "noun (danh từ)"}, "post": {"meaning": "bưu điện, gửi thư", "phonetic": "/pəʊst/", "type": "noun/verb"}, "office": {"meaning": "văn phòng", "phonetic": "/ˈɒf.ɪs/", "type": "noun (danh từ)"}, "hospital": {"meaning": "bệnh viện", "phonetic": "/ˈhɒs.pɪ.təl/", "type": "noun (danh từ)"}, "school": {"meaning": "trường học", "phonetic": "/skuːl/", "type": "noun (danh từ)"}, "police": {"meaning": "cảnh sát, công an", "phonetic": "/pəˈliːs/", "type": "noun (danh từ)"}, "town": {"meaning": "thị trấn, thị xã", "phonetic": "/taʊn/", "type": "noun (danh từ)"}, "city": {"meaning": "thành phố, đô thị", "phonetic": "/ˈsɪt.i/", "type": "noun (danh từ)"}, "village": {"meaning": "ngôi làng, thôn dã", "phonetic": "/ˈvɪl.ɪdʒ/", "type": "noun (danh từ)"}, "street": {"meaning": "con đường, đường phố", "phonetic": "/striːt/", "type": "noun (danh từ)"}, "road": {"meaning": "con đường, đường đi", "phonetic": "/rəʊd/", "type": "noun (danh từ)"}, "lane": {"meaning": "ngõ, hẻm, làn đường", "phonetic": "/leɪn/", "type": "noun (danh từ)"}, "avenue": {"meaning": "đại lộ", "phonetic": "/ˈæv.ə.njuː/", "type": "noun (danh từ)"}, "corner": {"meaning": "góc phố, góc đường", "phonetic": "/ˈkɔː.nər/", "type": "noun (danh từ)"}, "crossroads": {"meaning": "ngã tư, giao lộ", "phonetic": "/ˈkrɒs.rəʊdz/", "type": "noun (danh từ)"}, "traffic": {"meaning": "giao thông, xe cộ", "phonetic": "/ˈtræf.ɪk/", "type": "noun (danh từ)"}, "traffic lights": {"meaning": "đèn giao thông", "phonetic": "/ˈtræf.ɪk ˌlaɪts/", "type": "noun (danh từ)"}, "bridge": {"meaning": "cây cầu", "phonetic": "/brɪdʒ/", "type": "noun (danh từ)"}, "river": {"meaning": "dòng sông", "phonetic": "/ˈrɪv.ər/", "type": "noun (danh từ)"}, "lake": {"meaning": "hồ nước", "phonetic": "/leɪk/", "type": "noun (danh từ)"}, "sea": {"meaning": "biển", "phonetic": "/siː/", "type": "noun (danh từ)"}, "beach": {"meaning": "bãi biển, bờ biển", "phonetic": "/biːtʃ/", "type": "noun (danh từ)"}, "mountain": {"meaning": "ngọn núi", "phonetic": "/ˈmaʊn.tɪn/", "type": "noun (danh từ)"}, "hill": {"meaning": "ngọn đồi", "phonetic": "/hɪl/", "type": "noun (danh từ)"}, "island": {"meaning": "hòn đảo", "phonetic": "/ˈaɪ.lənd/", "type": "noun (danh từ)"}, "building": {"meaning": "tòa nhà, công trình", "phonetic": "/ˈbɪl.dɪŋ/", "type": "noun (danh từ)"}, "house": {"meaning": "ngôi nhà", "phonetic": "/haʊs/", "type": "noun (danh từ)"}, "home": {"meaning": "tổ ấm, nhà", "phonetic": "/həʊm/", "type": "noun (danh từ)"}, "shop": {"meaning": "cửa hàng, tiệm", "phonetic": "/ʃɒp/", "type": "noun/verb"}, "store": {"meaning": "cửa hàng", "phonetic": "/stɔːr/", "type": "noun (danh từ)"}, "shopping": {"meaning": "việc mua sắm", "phonetic": "/ˈʃɒp.ɪŋ/", "type": "noun (danh từ)"}, "centre": {"meaning": "trung tâm", "phonetic": "/ˈsen.tər/", "type": "noun (danh từ)"}, "center": {"meaning": "trung tâm", "phonetic": "/ˈsen.tər/", "type": "noun (danh từ)"}, "central": {"meaning": "thuộc trung tâm", "phonetic": "/ˈsen.trəl/", "type": "adjective (tính từ)"}, "people": {"meaning": "người, người dân", "phonetic": "/ˈpiː.pəl/", "type": "noun (danh từ)"}, "tourist": {"meaning": "khách du lịch", "phonetic": "/ˈtʊə.rɪst/", "type": "noun (danh từ)"}, "visitor": {"meaning": "khách tham quan, du khách", "phonetic": "/ˈvɪz.ɪ.tər/", "type": "noun (danh từ)"}, "visit": {"meaning": "thăm, ghé thăm", "phonetic": "/ˈvɪz.ɪt/", "type": "verb (động từ)"}, "place": {"meaning": "nơi chốn, địa điểm", "phonetic": "/pleɪs/", "type": "noun (danh từ)"}, "food": {"meaning": "đồ ăn, thức ăn, món ăn", "phonetic": "/fuːd/", "type": "noun (danh từ)"}, "seafood": {"meaning": "hải sản", "phonetic": "/ˈsiː.fuːd/", "type": "noun (danh từ)"}, "dish": {"meaning": "món ăn, cái đĩa", "phonetic": "/dɪʃ/", "type": "noun (danh từ)"}, "coffee": {"meaning": "cà phê, quán cà phê", "phonetic": "/ˈkɒf.i/", "type": "noun (danh từ)"}, "cafe": {"meaning": "quán cà phê", "phonetic": "/ˈkæf.eɪ/", "type": "noun (danh từ)"}, "tea": {"meaning": "trà, chè", "phonetic": "/tiː/", "type": "noun (danh từ)"}, "water": {"meaning": "nước", "phonetic": "/ˈwɔː.tər/", "type": "noun (danh từ)"}, "milk": {"meaning": "sữa", "phonetic": "/mɪlk/", "type": "noun (danh từ)"}, "drink": {"meaning": "thức uống, uống", "phonetic": "/drɪŋk/", "type": "noun/verb"}, "eat": {"meaning": "ăn", "phonetic": "/iːt/", "type": "verb (động từ)"}, "live": {"meaning": "sống, sinh sống", "phonetic": "/lɪv/", "type": "verb (động từ)"}, "life": {"meaning": "cuộc sống, đời sống", "phonetic": "/laɪf/", "type": "noun (danh từ)"}, "living": {"meaning": "sinh hoạt, cuộc sống", "phonetic": "/ˈlɪv.ɪŋ/", "type": "noun (danh từ)"}, "stay": {"meaning": "ở lại, lưu trú", "phonetic": "/steɪ/", "type": "verb (động từ)"}, "go": {"meaning": "đi", "phonetic": "/ɡəʊ/", "type": "verb (động từ)"}, "walk": {"meaning": "đi bộ", "phonetic": "/wɔːk/", "type": "verb (động từ)"}, "cross": {"meaning": "băng qua, cây thánh giá", "phonetic": "/krɒs/", "type": "verb/noun"}, "turn": {"meaning": "rẽ, quẹo, quay", "phonetic": "/tɜːn/", "type": "verb (động từ)"}, "take": {"meaning": "lấy, bắt (xe, tàu), đi theo", "phonetic": "/teɪk/", "type": "verb (động từ)"}, "drive": {"meaning": "lái xe", "phonetic": "/draɪv/", "type": "verb/noun"}, "ride": {"meaning": "cưỡi, đạp xe", "phonetic": "/raɪd/", "type": "verb (động từ)"}, "bus": {"meaning": "xe buýt", "phonetic": "/bʌs/", "type": "noun (danh từ)"}, "car": {"meaning": "xe hơi, ô tô", "phonetic": "/kɑːr/", "type": "noun (danh từ)"}, "bicycle": {"meaning": "xe đạp", "phonetic": "/ˈbaɪ.sɪ.kəl/", "type": "noun (danh từ)"}, "bike": {"meaning": "xe đạp", "phonetic": "/baɪk/", "type": "noun (danh từ)"}, "motorbike": {"meaning": "xe máy", "phonetic": "/ˈməʊ.tə.baɪk/", "type": "noun (danh từ)"}, "train": {"meaning": "tàu hỏa, xe lửa", "phonetic": "/treɪn/", "type": "noun (danh từ)"}, "plane": {"meaning": "máy bay", "phonetic": "/pleɪn/", "type": "noun (danh từ)"}, "boat": {"meaning": "thuyền, tàu nhỏ", "phonetic": "/bəʊt/", "type": "noun (danh từ)"}, "ship": {"meaning": "tàu thủy", "phonetic": "/ʃɪp/", "type": "noun (danh từ)"}, "left": {"meaning": "bên trái, rẽ trái", "phonetic": "/left/", "type": "noun/adj/adv"}, "right": {"meaning": "đúng, bên phải", "phonetic": "/raɪt/", "type": "adj/adv/noun"}, "straight": {"meaning": "thẳng, đi thẳng", "phonetic": "/streɪt/", "type": "adjective/adverb"}, "ahead": {"meaning": "phía trước", "phonetic": "/əˈhed/", "type": "adverb (trạng từ)"}, "between": {"meaning": "ở giữa (hai người/vật)", "phonetic": "/bɪˈtwiːn/", "type": "preposition (giới từ)"}, "among": {"meaning": "ở giữa (nhiều người/vật)", "phonetic": "/əˈmʌŋ/", "type": "preposition (giới từ)"}, "next to": {"meaning": "bên cạnh, ngay sát", "phonetic": "/ˈnekst tuː/", "type": "preposition (giới từ)"}, "behind": {"meaning": "ở đằng sau, phía sau", "phonetic": "/bɪˈhaɪnd/", "type": "preposition (giới từ)"}, "in front of": {"meaning": "ở đằng trước, phía trước", "phonetic": "/ɪn ˈfrʌnt əv/", "type": "preposition (giới từ)"}, "front": {"meaning": "phía trước, mặt trước", "phonetic": "/frʌnt/", "type": "noun (danh từ)"}, "opposite": {"meaning": "đối diện", "phonetic": "/ˈɒp.ə.zɪt/", "type": "preposition (giới từ)"}, "near": {"meaning": "gần, ở gần", "phonetic": "/nɪər/", "type": "preposition/adj"}, "far": {"meaning": "xa, ở xa", "phonetic": "/fɑːr/", "type": "adjective/adverb"}, "across": {"meaning": "băng qua, ở bên kia", "phonetic": "/əˈkrɒs/", "type": "preposition (giới từ)"}, "along": {"meaning": "dọc theo", "phonetic": "/əˈlɒŋ/", "type": "preposition (giới từ)"}, "past": {"meaning": "đi qua, quá khứ", "phonetic": "/pɑːst/", "type": "prep/noun/adj"}, "through": {"meaning": "xuyên qua, qua", "phonetic": "/θruː/", "type": "preposition (giới từ)"}, "under": {"meaning": "ở dưới", "phonetic": "/ˈʌn.dər/", "type": "preposition (giới từ)"}, "over": {"meaning": "ở trên, vượt qua", "phonetic": "/ˈəʊ.vər/", "type": "preposition (giới từ)"}, "on": {"meaning": "ở trên, vào ngày", "phonetic": "/ɒn/", "type": "preposition (giới từ)"}, "in": {"meaning": "ở trong, vào tháng/năm", "phonetic": "/ɪn/", "type": "preposition (giới từ)"}, "at": {"meaning": "tại, vào lúc", "phonetic": "/æt/", "type": "preposition (giới từ)"}, "by": {"meaning": "bởi, bằng phương tiện", "phonetic": "/baɪ/", "type": "preposition (giới từ)"}, "with": {"meaning": "với, cùng với", "phonetic": "/wɪð/", "type": "preposition (giới từ)"}, "without": {"meaning": "không có", "phonetic": "/wɪˈðaʊt/", "type": "preposition (giới từ)"}, "for": {"meaning": "cho, vì, đối với", "phonetic": "/fɔːr/", "type": "preposition (giới từ)"}, "from": {"meaning": "từ, đến từ", "phonetic": "/frɒm/", "type": "preposition (giới từ)"}, "to": {"meaning": "đến, tới, để", "phonetic": "/tuː/", "type": "preposition (giới từ)"}, "of": {"meaning": "của, thuộc về", "phonetic": "/ɒv/", "type": "preposition (giới từ)"}, "about": {"meaning": "về, khoảng chừng", "phonetic": "/əˈbaʊt/", "type": "preposition (giới từ)"}, "narrower": {"meaning": "hẹp hơn (dạng so sánh của narrow)", "phonetic": "/ˈnær.əʊ.ər/", "type": "adj (so sánh hơn)"}, "wider": {"meaning": "rộng hơn (dạng so sánh của wide)", "phonetic": "/ˈwaɪ.dər/", "type": "adj (so sánh hơn)"}, "larger": {"meaning": "lớn hơn, rộng hơn (dạng so sánh của large)", "phonetic": "/ˈlɑː.dʒər/", "type": "adj (so sánh hơn)"}, "large": {"meaning": "rộng lớn, to lớn", "phonetic": "/lɑːdʒ/", "type": "adjective (tính từ)"}, "smaller": {"meaning": "nhỏ hơn (dạng so sánh của small)", "phonetic": "/ˈsmɔː.lər/", "type": "adj (so sánh hơn)"}, "small": {"meaning": "nhỏ, bé", "phonetic": "/smɔːl/", "type": "adjective (tính từ)"}, "quieter": {"meaning": "yên tĩnh hơn (dạng so sánh của quiet)", "phonetic": "/ˈkwaɪ.ə.tər/", "type": "adj (so sánh hơn)"}, "noisier": {"meaning": "ồn ào hơn (dạng so sánh của noisy)", "phonetic": "/ˈnɔɪ.zi.ər/", "type": "adj (so sánh hơn)"}, "busier": {"meaning": "nhộn nhịp hơn (dạng so sánh của busy)", "phonetic": "/ˈbɪz.i.ər/", "type": "adj (so sánh hơn)"}, "hotter": {"meaning": "nóng hơn (dạng so sánh của hot)", "phonetic": "/ˈhɒt.ər/", "type": "adj (so sánh hơn)"}, "colder": {"meaning": "lạnh hơn (dạng so sánh của cold)", "phonetic": "/ˈkəʊl.dər/", "type": "adj (so sánh hơn)"}, "cheaper": {"meaning": "rẻ hơn (dạng so sánh của cheap)", "phonetic": "/ˈtʃiː.pər/", "type": "adj (so sánh hơn)"}, "cleaner": {"meaning": "người quét dọn, sạch hơn", "phonetic": "/ˈkliː.nər/", "type": "noun/adj"}, "dirtier": {"meaning": "bẩn hơn (dạng so sánh của dirty)", "phonetic": "/ˈdɜː.ti.ər/", "type": "adj (so sánh hơn)"}, "older": {"meaning": "cũ hơn, nhiều tuổi hơn (so sánh của old)", "phonetic": "/ˈəʊl.dər/", "type": "adj (so sánh hơn)"}, "old": {"meaning": "cũ, cổ, già", "phonetic": "/əʊld/", "type": "adjective (tính từ)"}, "newer": {"meaning": "mới hơn (dạng so sánh của new)", "phonetic": "/ˈnjuː.ər/", "type": "adj (so sánh hơn)"}, "new": {"meaning": "mới, mới mẻ", "phonetic": "/njuː/", "type": "adjective (tính từ)"}, "better": {"meaning": "tốt hơn (so sánh của good)", "phonetic": "/ˈbet.ər/", "type": "adj (so sánh hơn)"}, "good": {"meaning": "tốt, hay, giỏi", "phonetic": "/ɡʊd/", "type": "adjective (tính từ)"}, "worse": {"meaning": "tệ hơn, xấu hơn (so sánh của bad)", "phonetic": "/wɜːs/", "type": "adj (so sánh hơn)"}, "bad": {"meaning": "xấu, tồi tệ", "phonetic": "/bæd/", "type": "adjective (tính từ)"}, "farther": {"meaning": "xa hơn (khoảng cách vật lý)", "phonetic": "/ˈfɑː.ðər/", "type": "adj (so sánh hơn)"}, "further": {"meaning": "xa hơn, sâu hơn", "phonetic": "/ˈfɜː.ðər/", "type": "adj (so sánh hơn)"}, "more": {"meaning": "nhiều hơn, hơn nữa", "phonetic": "/mɔːr/", "type": "determiner/adverb"}, "less": {"meaning": "ít hơn", "phonetic": "/les/", "type": "determiner/adverb"}, "most": {"meaning": "nhiều nhất, phần lớn", "phonetic": "/məʊst/", "type": "determiner/adverb"}, "least": {"meaning": "ít nhất", "phonetic": "/liːst/", "type": "determiner/adverb"}, "than": {"meaning": "hơn (dùng trong câu so sánh)", "phonetic": "/ðæn/", "type": "conjunction/prep"}, "much": {"meaning": "nhiều (danh từ không đếm được)", "phonetic": "/mʌtʃ/", "type": "determiner/pronoun"}, "many": {"meaning": "nhiều (danh từ đếm được)", "phonetic": "/ˈmen.i/", "type": "determiner/pronoun"}, "a lot of": {"meaning": "rất nhiều", "phonetic": "/ə lɒt əv/", "type": "determiner"}, "lots of": {"meaning": "rất nhiều", "phonetic": "/lɒts əv/", "type": "determiner"}, "some": {"meaning": "một vài, một ít", "phonetic": "/sʌm/", "type": "determiner/pronoun"}, "any": {"meaning": "bất kỳ, nào (câu phủ định/nghi vấn)", "phonetic": "/ˈen.i/", "type": "determiner/pronoun"}, "every": {"meaning": "mỗi, mọi", "phonetic": "/ˈev.ri/", "type": "determiner"}, "each": {"meaning": "từng, mỗi", "phonetic": "/iːtʃ/", "type": "determiner/pronoun"}, "attractive": {"meaning": "hấp dẫn, lôi cuốn, đẹp mắt", "phonetic": "/əˈtræk.tɪv/", "type": "adjective (tính từ)"}, "comfortable": {"meaning": "thoải mái, dễ chịu", "phonetic": "/ˈkʌm.fə.tə.bəl/", "type": "adjective (tính từ)"}, "uncomfortable": {"meaning": "không thoải mái", "phonetic": "/ʌnˈkʌm.fə.tə.bəl/", "type": "adjective (tính từ)"}, "benches": {"meaning": "những chiếc ghế dài", "phonetic": "/ˈben.tʃɪz/", "type": "noun (danh từ)"}, "bench": {"meaning": "chiếc ghế dài", "phonetic": "/bentʃ/", "type": "noun (danh từ)"}, "shade": {"meaning": "bóng râm, bóng mát", "phonetic": "/ʃeɪd/", "type": "noun (danh từ)"}, "shady": {"meaning": "râm mát, có bóng cây", "phonetic": "/ˈʃeɪ.di/", "type": "adjective (tính từ)"}, "trees": {"meaning": "những cái cây", "phonetic": "/triːz/", "type": "noun (danh từ)"}, "tree": {"meaning": "cây cối", "phonetic": "/triː/", "type": "noun (danh từ)"}, "flowers": {"meaning": "những bông hoa", "phonetic": "/ˈflaʊ.ərz/", "type": "noun (danh từ)"}, "flower": {"meaning": "bông hoa", "phonetic": "/ˈflaʊ.ər/", "type": "noun (danh từ)"}, "grass": {"meaning": "bãi cỏ, cỏ", "phonetic": "/ɡrɑːs/", "type": "noun (danh từ)"}, "air": {"meaning": "không khí", "phonetic": "/eər/", "type": "noun (danh từ)"}, "fresh": {"meaning": "trong lành, tươi ngon", "phonetic": "/freʃ/", "type": "adjective (tính từ)"}, "great": {"meaning": "tuyệt vời, to lớn", "phonetic": "/ɡreɪt/", "type": "adjective (tính từ)"}, "wonderful": {"meaning": "tuyệt vời, kỳ diệu", "phonetic": "/ˈwʌn.də.fəl/", "type": "adjective (tính từ)"}, "famous": {"meaning": "nổi tiếng", "phonetic": "/ˈfeɪ.məs/", "type": "adjective (tính từ)"}, "special": {"meaning": "đặc biệt", "phonetic": "/ˈspeʃ.əl/", "type": "adjective (tính từ)"}, "traditional": {"meaning": "truyền thống", "phonetic": "/trəˈdɪʃ.ən.əl/", "type": "adjective (tính từ)"}, "local": {"meaning": "thuộc địa phương, người địa phương", "phonetic": "/ˈləʊ.kəl/", "type": "adj/noun"}, "culture": {"meaning": "văn hóa", "phonetic": "/ˈkʌl.tʃər/", "type": "noun (danh từ)"}, "ancient": {"meaning": "cổ xưa, cổ kính", "phonetic": "/ˈeɪn.ʃənt/", "type": "adjective (tính từ)"}, "welcome": {"meaning": "chào mừng, hoan nghênh", "phonetic": "/ˈwel.kəm/", "type": "verb/noun/adj"}, "tell": {"meaning": "kể, bảo, nói", "phonetic": "/tel/", "type": "verb (động từ)"}, "say": {"meaning": "nói, phát biểu", "phonetic": "/seɪ/", "type": "verb (động từ)"}, "speak": {"meaning": "nói (ngôn ngữ), phát âm", "phonetic": "/spiːk/", "type": "verb (động từ)"}, "talk": {"meaning": "nói chuyện, trò chuyện", "phonetic": "/tɔːk/", "type": "verb/noun"}, "ask": {"meaning": "hỏi, yêu cầu", "phonetic": "/ɑːsk/", "type": "verb (động từ)"}, "answer": {"meaning": "trả lời, câu trả lời", "phonetic": "/ˈɑːn.sər/", "type": "verb/noun"}, "question": {"meaning": "câu hỏi, thắc mắc", "phonetic": "/ˈkwes.tʃən/", "type": "noun (danh từ)"}, "help": {"meaning": "giúp đỡ, sự trợ giúp", "phonetic": "/help/", "type": "verb/noun"}, "find": {"meaning": "tìm thấy, tìm kiếm", "phonetic": "/faɪnd/", "type": "verb (động từ)"}, "look": {"meaning": "nhìn, trông có vẻ", "phonetic": "/lʊk/", "type": "verb (động từ)"}, "see": {"meaning": "thấy, nhìn thấy", "phonetic": "/siː/", "type": "verb (động từ)"}, "watch": {"meaning": "xem, theo dõi, đồng hồ", "phonetic": "/wɒtʃ/", "type": "verb/noun"}, "hear": {"meaning": "nghe thấy", "phonetic": "/hɪər/", "type": "verb (động từ)"}, "listen": {"meaning": "lắng nghe", "phonetic": "/ˈlɪs.ən/", "type": "verb (động từ)"}, "feel": {"meaning": "cảm thấy", "phonetic": "/fiːl/", "type": "verb (động từ)"}, "know": {"meaning": "biết, hiểu biết", "phonetic": "/nəʊ/", "type": "verb (động từ)"}, "think": {"meaning": "nghĩ, suy nghĩ", "phonetic": "/θɪŋk/", "type": "verb (động từ)"}, "like": {"meaning": "thích, giống như", "phonetic": "/laɪk/", "type": "verb/prep"}, "love": {"meaning": "yêu, rất thích", "phonetic": "/lʌv/", "type": "verb/noun"}, "dislike": {"meaning": "không thích", "phonetic": "/dɪsˈlaɪk/", "type": "verb/noun"}, "hate": {"meaning": "ghét", "phonetic": "/heɪt/", "type": "verb/noun"}, "prefer": {"meaning": "thích hơn", "phonetic": "/prɪˈfɜːr/", "type": "verb (động từ)"}, "want": {"meaning": "muốn", "phonetic": "/wɒnt/", "type": "verb (động từ)"}, "need": {"meaning": "cần, nhu cầu", "phonetic": "/niːd/", "type": "verb/noun"}, "buy": {"meaning": "mua", "phonetic": "/baɪ/", "type": "verb (động từ)"}, "sell": {"meaning": "bán", "phonetic": "/sel/", "type": "verb (động từ)"}, "pay": {"meaning": "trả tiền, thanh toán", "phonetic": "/peɪ/", "type": "verb (động từ)"}, "spend": {"meaning": "tiêu (tiền), dành (thời gian)", "phonetic": "/spend/", "type": "verb (động từ)"}, "cost": {"meaning": "có giá là, chi phí", "phonetic": "/kɒst/", "type": "verb/noun"}, "give": {"meaning": "cho, tặng", "phonetic": "/ɡɪv/", "type": "verb (động từ)"}, "get": {"meaning": "nhận, lấy, trở nên", "phonetic": "/ɡet/", "type": "verb (động từ)"}, "make": {"meaning": "làm, chế tạo", "phonetic": "/meɪk/", "type": "verb (động từ)"}, "do": {"meaning": "làm, thực hiện", "phonetic": "/duː/", "type": "verb (động từ)"}, "play": {"meaning": "vở kịch, chơi", "phonetic": "/pleɪ/", "type": "noun/verb"}, "work": {"meaning": "làm việc, công việc", "phonetic": "/wɜːk/", "type": "verb/noun"}, "study": {"meaning": "học tập, nghiên cứu", "phonetic": "/ˈstʌd.i/", "type": "verb/noun"}, "learn": {"meaning": "học, học hỏi", "phonetic": "/lɜːn/", "type": "verb (động từ)"}, "read": {"meaning": "đọc", "phonetic": "/riːd/", "type": "verb (động từ)"}, "write": {"meaning": "viết", "phonetic": "/raɪt/", "type": "verb (động từ)"}, "draw": {"meaning": "vẽ", "phonetic": "/drɔː/", "type": "verb (động từ)"}, "sleep": {"meaning": "ngủ", "phonetic": "/sliːp/", "type": "verb/noun"}, "stop": {"meaning": "dừng lại, điểm dừng", "phonetic": "/stɒp/", "type": "verb/noun"}, "wait": {"meaning": "chờ đợi", "phonetic": "/weɪt/", "type": "verb (động từ)"}, "hurry": {"meaning": "nhanh lên, vội vã", "phonetic": "/ˈhʌr.i/", "type": "verb/noun"}, "arrive": {"meaning": "đến nơi", "phonetic": "/əˈraɪv/", "type": "verb (động từ)"}, "leave": {"meaning": "rời đi, để lại", "phonetic": "/liːv/", "type": "verb (động từ)"}, "start": {"meaning": "bắt đầu", "phonetic": "/stɑːt/", "type": "verb (động từ)"}, "finish": {"meaning": "hoàn thành, kết thúc", "phonetic": "/ˈfɪn.ɪʃ/", "type": "verb (động từ)"}, "enjoy": {"meaning": "thưởng thức, thích thú", "phonetic": "/ɪnˈdʒɔɪ/", "type": "verb (động từ)"}, "day": {"meaning": "ngày, ban ngày", "phonetic": "/deɪ/", "type": "noun (danh từ)"}, "night": {"meaning": "đêm, ban đêm", "phonetic": "/naɪt/", "type": "noun (danh từ)"}, "morning": {"meaning": "buổi sáng", "phonetic": "/ˈmɔː.nɪŋ/", "type": "noun (danh từ)"}, "afternoon": {"meaning": "buổi chiều", "phonetic": "/ˌɑːf.təˈnuːn/", "type": "noun (danh từ)"}, "evening": {"meaning": "buổi tối", "phonetic": "/ˈiːv.nɪŋ/", "type": "noun (danh từ)"}, "weekend": {"meaning": "cuối tuần", "phonetic": "/ˈwiːk.end/", "type": "noun (danh từ)"}, "week": {"meaning": "tuần", "phonetic": "/wiːk/", "type": "noun (danh từ)"}, "month": {"meaning": "tháng", "phonetic": "/mʌnθ/", "type": "noun (danh từ)"}, "year": {"meaning": "năm", "phonetic": "/jɪər/", "type": "noun (danh từ)"}, "today": {"meaning": "hôm nay", "phonetic": "/təˈdeɪ/", "type": "adverb/noun"}, "tomorrow": {"meaning": "ngày mai", "phonetic": "/təˈmɒr.əʊ/", "type": "adverb/noun"}, "yesterday": {"meaning": "hôm qua", "phonetic": "/ˈjes.tə.deɪ/", "type": "adverb/noun"}, "time": {"meaning": "thời gian, thời khắc", "phonetic": "/taɪm/", "type": "noun (danh từ)"}, "clock": {"meaning": "đồng hồ treo tường", "phonetic": "/klɒk/", "type": "noun (danh từ)"}, "weather": {"meaning": "thời tiết", "phonetic": "/ˈweð.ər/", "type": "noun (danh từ)"}, "sunny": {"meaning": "có nắng, nắng ráo", "phonetic": "/ˈsʌn.i/", "type": "adjective (tính từ)"}, "rainy": {"meaning": "có mưa", "phonetic": "/ˈreɪ.ni/", "type": "adjective (tính từ)"}, "windy": {"meaning": "có gió", "phonetic": "/ˈwɪn.di/", "type": "adjective (tính từ)"}, "cloudy": {"meaning": "nhiều mây", "phonetic": "/ˈklaʊ.di/", "type": "adjective (tính từ)"}, "rain": {"meaning": "mưa, cơn mưa", "phonetic": "/reɪn/", "type": "noun/verb"}, "sun": {"meaning": "mặt trời", "phonetic": "/sʌn/", "type": "noun (danh từ)"}, "i": {"meaning": "tôi, mình", "phonetic": "/aɪ/", "type": "pronoun (đại từ)"}, "you": {"meaning": "bạn, các bạn", "phonetic": "/juː/", "type": "pronoun (đại từ)"}, "we": {"meaning": "chúng tôi, chúng ta", "phonetic": "/wiː/", "type": "pronoun (đại từ)"}, "they": {"meaning": "họ, chúng nó", "phonetic": "/ðeɪ/", "type": "pronoun (đại từ)"}, "he": {"meaning": "anh ấy, cậu ấy", "phonetic": "/hiː/", "type": "pronoun (đại từ)"}, "she": {"meaning": "cô ấy, bà ấy", "phonetic": "/ʃiː/", "type": "pronoun (đại từ)"}, "it": {"meaning": "nó, điều đó", "phonetic": "/ɪt/", "type": "pronoun (đại từ)"}, "my": {"meaning": "của tôi", "phonetic": "/maɪ/", "type": "possessive (sở hữu)"}, "your": {"meaning": "của bạn", "phonetic": "/jɔːr/", "type": "possessive (sở hữu)"}, "our": {"meaning": "của chúng tôi/ta", "phonetic": "/aʊər/", "type": "possessive (sở hữu)"}, "their": {"meaning": "của họ", "phonetic": "/ðeər/", "type": "possessive (sở hữu)"}, "his": {"meaning": "của anh ấy", "phonetic": "/hɪz/", "type": "possessive (sở hữu)"}, "her": {"meaning": "của cô ấy, cô ấy", "phonetic": "/hɜːr/", "type": "possessive/pronoun"}, "its": {"meaning": "của nó", "phonetic": "/ɪts/", "type": "possessive (sở hữu)"}, "this": {"meaning": "cái này, điều này (ở gần)", "phonetic": "/ðɪs/", "type": "demonstrative"}, "that": {"meaning": "cái kia, điều đó (ở xa)", "phonetic": "/ðæt/", "type": "demonstrative"}, "these": {"meaning": "những cái này (số nhiều gần)", "phonetic": "/ðiːz/", "type": "demonstrative"}, "those": {"meaning": "những cái kia (số nhiều xa)", "phonetic": "/ðəʊz/", "type": "demonstrative"}, "here": {"meaning": "ở đây", "phonetic": "/hɪər/", "type": "adverb (trạng từ)"}, "there": {"meaning": "ở đó, ở kia", "phonetic": "/ðeər/", "type": "adverb (trạng từ)"}, "where": {"meaning": "ở đâu, nơi nào", "phonetic": "/weər/", "type": "adverb/conjunction"}, "what": {"meaning": "cái gì, gì", "phonetic": "/wɒt/", "type": "pronoun/determiner"}, "when": {"meaning": "khi nào, khi", "phonetic": "/wen/", "type": "adverb/conjunction"}, "why": {"meaning": "tại sao, vì sao", "phonetic": "/waɪ/", "type": "adverb (trạng từ)"}, "how": {"meaning": "như thế nào, bằng cách nào", "phonetic": "/haʊ/", "type": "adverb (trạng từ)"}, "who": {"meaning": "ai, người mà", "phonetic": "/huː/", "type": "pronoun (đại từ)"}, "which": {"meaning": "cái nào, người nào", "phonetic": "/wɪtʃ/", "type": "pronoun/determiner"}, "because": {"meaning": "bởi vì", "phonetic": "/bɪˈkɒz/", "type": "conjunction (liên từ)"}, "so": {"meaning": "vì vậy, rất", "phonetic": "/səʊ/", "type": "conjunction/adverb"}, "and": {"meaning": "và", "phonetic": "/ænd/", "type": "conjunction (liên từ)"}, "but": {"meaning": "nhưng", "phonetic": "/bʌt/", "type": "conjunction (liên từ)"}, "or": {"meaning": "hoặc, hay", "phonetic": "/ɔːr/", "type": "conjunction (liên từ)"}, "also": {"meaning": "cũng, ngoài ra", "phonetic": "/ˈɔːl.səʊ/", "type": "adverb (trạng từ)"}, "too": {"meaning": "quá, cũng vậy", "phonetic": "/tuː/", "type": "adverb (trạng từ)"}, "very": {"meaning": "rất, lắm", "phonetic": "/ˈver.i/", "type": "adverb (trạng từ)"}, "quite": {"meaning": "khá là, hoàn toàn", "phonetic": "/kwaɪt/", "type": "adverb (trạng từ)"}, "really": {"meaning": "thực sự, rất", "phonetic": "/ˈrɪə.li/", "type": "adverb (trạng từ)"}, "always": {"meaning": "luôn luôn", "phonetic": "/ˈɔːl.weɪz/", "type": "adverb (trạng từ)"}, "usually": {"meaning": "thường xuyên", "phonetic": "/ˈjuː.ʒu.ə.li/", "type": "adverb (trạng từ)"}, "often": {"meaning": "thường", "phonetic": "/ˈɒf.ən/", "type": "adverb (trạng từ)"}, "sometimes": {"meaning": "thỉnh thoảng, đôi khi", "phonetic": "/ˈsʌm.taɪmz/", "type": "adverb (trạng từ)"}, "rarely": {"meaning": "hiếm khi", "phonetic": "/ˈreə.li/", "type": "adverb (trạng từ)"}, "never": {"meaning": "không bao giờ", "phonetic": "/ˈnev.ər/", "type": "adverb (trạng từ)"}, "first": {"meaning": "đầu tiên, thứ nhất", "phonetic": "/fɜːst/", "type": "ordinal/adverb"}, "second": {"meaning": "thứ hai, giây", "phonetic": "/ˈsek.ənd/", "type": "ordinal/noun"}, "third": {"meaning": "thứ ba", "phonetic": "/θɜːd/", "type": "ordinal (số thứ tự)"}, "then": {"meaning": "sau đó, tiếp theo", "phonetic": "/ðen/", "type": "adverb (trạng từ)"}, "after": {"meaning": "sau, sau khi", "phonetic": "/ˈɑːf.tər/", "type": "prep/conjunction"}, "before": {"meaning": "trước, trước khi", "phonetic": "/bɪˈfɔːr/", "type": "prep/conjunction"}, "finally": {"meaning": "cuối cùng", "phonetic": "/ˈfaɪ.nəl.i/", "type": "adverb (trạng từ)"}, "the": {"meaning": "cái / con / người (mạo từ xác định)", "phonetic": "/ðə, ðiː/", "type": "article (mạo từ)"}, "a": {"meaning": "một (mạo từ không xác định)", "phonetic": "/eɪ, ə/", "type": "article (mạo từ)"}, "an": {"meaning": "một (đứng trước nguyên âm)", "phonetic": "/æn, ən/", "type": "article (mạo từ)"}, "is": {"meaning": "thì, là, ở (ngôi thứ 3 số ít)", "phonetic": "/ɪz/", "type": "verb (to be)"}, "are": {"meaning": "thì, là, ở (ngôi số nhiều/you)", "phonetic": "/ɑːr/", "type": "verb (to be)"}, "am": {"meaning": "thì, là (đi với I)", "phonetic": "/æm/", "type": "verb (to be)"}, "was": {"meaning": "đã là, đã ở (quá khứ số ít)", "phonetic": "/wɒz/", "type": "verb (to be)"}, "were": {"meaning": "đã là, đã ở (quá khứ số nhiều)", "phonetic": "/wɜːr/", "type": "verb (to be)"}, "be": {"meaning": "thì, là, ở, trở thành", "phonetic": "/biː/", "type": "verb (động từ)"}, "been": {"meaning": "từng ở, đã là (quá khứ phân từ)", "phonetic": "/biːn/", "type": "verb (to be)"}, "have": {"meaning": "có, dùng (bữa)", "phonetic": "/hæv/", "type": "verb (động từ)"}, "has": {"meaning": "có (ngôi thứ 3 số ít)", "phonetic": "/hæz/", "type": "verb (động từ)"}, "had": {"meaning": "đã có (quá khứ)", "phonetic": "/hæd/", "type": "verb (động từ)"}, "can": {"meaning": "có thể (khả năng)", "phonetic": "/kæn/", "type": "modal verb"}, "could": {"meaning": "có thể (quá khứ/lịch sự)", "phonetic": "/kʊd/", "type": "modal verb"}, "must": {"meaning": "phải (bắt buộc)", "phonetic": "/mʌst/", "type": "modal verb"}, "should": {"meaning": "nên (khuyên bảo)", "phonetic": "/ʃʊd/", "type": "modal verb"}, "will": {"meaning": "sẽ (tương lai)", "phonetic": "/wɪl/", "type": "modal verb"}, "would": {"meaning": "sẽ, muốn (lịch sự)", "phonetic": "/wʊd/", "type": "modal verb"}, "may": {"meaning": "có thể, có lẽ", "phonetic": "/meɪ/", "type": "modal verb"}, "might": {"meaning": "có thể (xác suất thấp)", "phonetic": "/maɪt/", "type": "modal verb"}, "not": {"meaning": "không (phủ định)", "phonetic": "/nɒt/", "type": "adverb (trạng từ)"}, "no": {"meaning": "không, không có", "phonetic": "/nəʊ/", "type": "determiner/excl"}, "yes": {"meaning": "vâng, có, đúng", "phonetic": "/jes/", "type": "exclamation"}, "wrong": {"meaning": "sai, không đúng", "phonetic": "/rɒŋ/", "type": "adjective (tính từ)"}, "true": {"meaning": "đúng, chính xác", "phonetic": "/truː/", "type": "adjective (tính từ)"}, "false": {"meaning": "sai, không đúng sự thật", "phonetic": "/fɔːls/", "type": "adjective (tính từ)"}, "name": {"meaning": "tên, gọi tên", "phonetic": "/neɪm/", "type": "noun/verb"}, "friend": {"meaning": "người bạn", "phonetic": "/frend/", "type": "noun (danh từ)"}, "family": {"meaning": "gia đình", "phonetic": "/ˈfæm.əl.i/", "type": "noun (danh từ)"}, "parents": {"meaning": "bố mẹ, cha mẹ", "phonetic": "/ˈpeə.rənts/", "type": "noun (danh từ)"}, "father": {"meaning": "người cha, bố", "phonetic": "/ˈfɑː.ðər/", "type": "noun (danh từ)"}, "mother": {"meaning": "người mẹ, mẹ", "phonetic": "/ˈmʌð.ər/", "type": "noun (danh từ)"}, "brother": {"meaning": "anh trai, em trai", "phonetic": "/ˈbrʌð.ər/", "type": "noun (danh từ)"}, "sister": {"meaning": "chị gái, em gái", "phonetic": "/ˈsɪs.tər/", "type": "noun (danh từ)"}, "son": {"meaning": "con trai", "phonetic": "/sʌn/", "type": "noun (danh từ)"}, "daughter": {"meaning": "con gái", "phonetic": "/ˈdɔː.tər/", "type": "noun (danh từ)"}, "child": {"meaning": "đứa trẻ, con", "phonetic": "/tʃaɪld/", "type": "noun (danh từ)"}, "children": {"meaning": "những đứa trẻ, trẻ em", "phonetic": "/ˈtʃɪl.drən/", "type": "noun (danh từ)"}, "man": {"meaning": "người đàn ông", "phonetic": "/mæn/", "type": "noun (danh từ)"}, "men": {"meaning": "những người đàn ông", "phonetic": "/men/", "type": "noun (danh từ)"}, "woman": {"meaning": "người phụ nữ", "phonetic": "/ˈwʊm.ən/", "type": "noun (danh từ)"}, "women": {"meaning": "những người phụ nữ", "phonetic": "/ˈwɪm.ɪn/", "type": "noun (danh từ)"}, "boy": {"meaning": "cậu bé, bé trai", "phonetic": "/bɔɪ/", "type": "noun (danh từ)"}, "girl": {"meaning": "cô bé, bé gái", "phonetic": "/ɡɜːl/", "type": "noun (danh từ)"}, "student": {"meaning": "học sinh, sinh viên", "phonetic": "/ˈstjuː.dənt/", "type": "noun (danh từ)"}, "teacher": {"meaning": "thầy cô giáo", "phonetic": "/ˈtiː.tʃər/", "type": "noun (danh từ)"}, "trip": {"meaning": "chuyến đi, chuyến du lịch", "phonetic": "/trɪp/", "type": "noun (danh từ)"}, "tour": {"meaning": "chuyến tham quan, tour du lịch", "phonetic": "/tʊər/", "type": "noun (danh từ)"}, "travel": {"meaning": "du lịch, đi lại", "phonetic": "/ˈtræv.əl/", "type": "verb/noun"}, "map": {"meaning": "bản đồ", "phonetic": "/mæp/", "type": "noun (danh từ)"}, "sign": {"meaning": "biển báo, dấu hiệu", "phonetic": "/saɪn/", "type": "noun (danh từ)"}, "way": {"meaning": "đường đi, cách thức", "phonetic": "/weɪ/", "type": "noun (danh từ)"}, "lost": {"meaning": "bị lạc, lạc đường", "phonetic": "/lɒst/", "type": "adjective (tính từ)"}, "direction": {"meaning": "phương hướng, chỉ đường", "phonetic": "/daɪˈrek.ʃən/", "type": "noun (danh từ)"}, "directions": {"meaning": "lời chỉ đường", "phonetic": "/daɪˈrek.ʃənz/", "type": "noun (danh từ)"}, "north": {"meaning": "phía bắc", "phonetic": "/nɔːθ/", "type": "noun/adj/adv"}, "south": {"meaning": "phía nam", "phonetic": "/saʊθ/", "type": "noun/adj/adv"}, "east": {"meaning": "phía đông", "phonetic": "/iːst/", "type": "noun/adj/adv"}, "west": {"meaning": "phía tây", "phonetic": "/west/", "type": "noun/adj/adv"}, "heavy": {"meaning": "nặng, dày đặc (giao thông)", "phonetic": "/ˈhev.i/", "type": "adjective (tính từ)"}, "light": {"meaning": "nhẹ, ánh sáng", "phonetic": "/laɪt/", "type": "adj/noun"}, "safe": {"meaning": "an toàn", "phonetic": "/seɪf/", "type": "adjective (tính từ)"}, "dangerous": {"meaning": "nguy hiểm", "phonetic": "/ˈdeɪn.dʒər.əs/", "type": "adjective (tính từ)"}, "high": {"meaning": "cao", "phonetic": "/haɪ/", "type": "adjective (tính từ)"}, "low": {"meaning": "thấp", "phonetic": "/ləʊ/", "type": "adjective (tính từ)"}, "long": {"meaning": "dài, lâu", "phonetic": "/lɒŋ/", "type": "adjective (tính từ)"}, "short": {"meaning": "ngắn, thấp", "phonetic": "/ʃɔːt/", "type": "adjective (tính từ)"}, "tall": {"meaning": "cao ráo (người, cây, nhà)", "phonetic": "/tɔːl/", "type": "adjective (tính từ)"}, "fast": {"meaning": "nhanh, nhanh chóng", "phonetic": "/fɑːst/", "type": "adjective/adverb"}, "slow": {"meaning": "chậm chạp", "phonetic": "/sləʊ/", "type": "adjective (tính từ)"}, "quick": {"meaning": "nhanh", "phonetic": "/kwɪk/", "type": "adjective (tính từ)"}, "quickly": {"meaning": "một cách nhanh chóng", "phonetic": "/ˈkwɪk.li/", "type": "adverb (trạng từ)"}, "slowly": {"meaning": "một cách chậm rãi", "phonetic": "/ˈsləʊ.li/", "type": "adverb (trạng từ)"}, "easily": {"meaning": "một cách dễ dàng", "phonetic": "/ˈiː.zəl.i/", "type": "adverb (trạng từ)"}, "easy": {"meaning": "dễ dàng, đơn giản", "phonetic": "/ˈiː.zi/", "type": "adjective (tính từ)"}, "difficult": {"meaning": "khó khăn", "phonetic": "/ˈdɪf.ɪ.kəlt/", "type": "adjective (tính từ)"}, "hard": {"meaning": "khó, chăm chỉ, cứng", "phonetic": "/hɑːd/", "type": "adjective/adverb"}, "simple": {"meaning": "đơn giản, mộc mạc", "phonetic": "/ˈsɪm.pəl/", "type": "adjective (tính từ)"}, "interesting": {"meaning": "thú vị, hấp dẫn", "phonetic": "/ˈɪn.trəs.tɪŋ/", "type": "adjective (tính từ)"}, "interested": {"meaning": "quan tâm, có hứng thú", "phonetic": "/ˈɪn.trəs.tɪd/", "type": "adjective (tính từ)"}, "art": {"meaning": "nghệ thuật, mỹ thuật", "phonetic": "/ɑːt/", "type": "noun (danh từ)"}, "artist": {"meaning": "họa sĩ, nghệ sĩ", "phonetic": "/ˈɑː.tɪst/", "type": "noun (danh từ)"}, "paint": {"meaning": "sơn, vẽ màu", "phonetic": "/peɪnt/", "type": "verb/noun"}, "painting": {"meaning": "bức tranh, hội họa", "phonetic": "/ˈpeɪn.tɪŋ/", "type": "noun (danh từ)"}, "picture": {"meaning": "bức ảnh, bức tranh", "phonetic": "/ˈpɪk.tʃər/", "type": "noun (danh từ)"}, "photo": {"meaning": "bức ảnh, ảnh chụp", "phonetic": "/ˈfəʊ.təʊ/", "type": "noun (danh từ)"}, "photograph": {"meaning": "bức ảnh", "phonetic": "/ˈfəʊ.tə.ɡrɑːf/", "type": "noun (danh từ)"}, "camera": {"meaning": "máy ảnh, máy quay", "phonetic": "/ˈkæm.rə/", "type": "noun (danh từ)"}, "souvenir": {"meaning": "quà lưu niệm", "phonetic": "/ˌsuː.vənˈɪər/", "type": "noun (danh từ)"}, "gift": {"meaning": "món quà", "phonetic": "/ɡɪft/", "type": "noun (danh từ)"}, "present": {"meaning": "món quà, hiện tại", "phonetic": "/ˈprez.ənt/", "type": "noun/adj"}, "movie": {"meaning": "bộ phim", "phonetic": "/ˈmuː.vi/", "type": "noun (danh từ)"}, "film": {"meaning": "phim, cuốn phim", "phonetic": "/fɪlm/", "type": "noun (danh từ)"}, "music": {"meaning": "âm nhạc", "phonetic": "/ˈmjuː.zɪk/", "type": "noun (danh từ)"}, "musician": {"meaning": "nhạc sĩ", "phonetic": "/mjuːˈzɪʃ.ən/", "type": "noun (danh từ)"}, "song": {"meaning": "bài hát", "phonetic": "/sɒŋ/", "type": "noun (danh từ)"}, "sing": {"meaning": "hát", "phonetic": "/sɪŋ/", "type": "verb (động từ)"}, "singer": {"meaning": "ca sĩ", "phonetic": "/ˈsɪŋ.ər/", "type": "noun (danh từ)"}, "dance": {"meaning": "khiêu vũ, nhảy múa", "phonetic": "/dɑːns/", "type": "verb/noun"}, "dancer": {"meaning": "vũ công", "phonetic": "/ˈdɑːn.sər/", "type": "noun (danh từ)"}, "apartment": {"meaning": "căn hộ", "phonetic": "/əˈpɑːt.mənt/", "type": "noun (danh từ)"}, "flat": {"meaning": "căn hộ, bằng phẳng", "phonetic": "/flæt/", "type": "noun/adj"}, "floor": {"meaning": "tầng lầu, sàn nhà", "phonetic": "/flɔːr/", "type": "noun (danh từ)"}, "room": {"meaning": "căn phòng", "phonetic": "/ruːm/", "type": "noun (danh từ)"}, "kitchen": {"meaning": "nhà bếp", "phonetic": "/ˈkɪtʃ.ən/", "type": "noun (danh từ)"}, "bedroom": {"meaning": "phòng ngủ", "phonetic": "/ˈbed.ruːm/", "type": "noun (danh từ)"}, "living room": {"meaning": "phòng khách", "phonetic": "/ˈlɪv.ɪŋ ˌruːm/", "type": "noun (danh từ)"}, "bathroom": {"meaning": "phòng tắm", "phonetic": "/ˈbɑːθ.ruːm/", "type": "noun (danh từ)"}, "garden": {"meaning": "khu vườn", "phonetic": "/ˈɡɑː.dən/", "type": "noun (danh từ)"}, "yard": {"meaning": "khoảng sân", "phonetic": "/jɑːd/", "type": "noun (danh từ)"}, "balcony": {"meaning": "ban công", "phonetic": "/ˈbæl.kə.ni/", "type": "noun (danh từ)"}, "door": {"meaning": "cửa ra vào", "phonetic": "/dɔːr/", "type": "noun (danh từ)"}, "window": {"meaning": "cửa sổ", "phonetic": "/ˈwɪn.dəʊ/", "type": "noun (danh từ)"}, "wall": {"meaning": "bức tường", "phonetic": "/wɔːl/", "type": "noun (danh từ)"}, "roof": {"meaning": "mái nhà", "phonetic": "/ruːf/", "type": "noun (danh từ)"}, "chimney": {"meaning": "ống khói", "phonetic": "/ˈtʃɪm.ni/", "type": "noun (danh từ)"}, "gate": {"meaning": "cổng, cánh cổng", "phonetic": "/ɡeɪt/", "type": "noun (danh từ)"}, "fence": {"meaning": "hàng rào", "phonetic": "/fens/", "type": "noun (danh từ)"}, "wash": {"meaning": "rửa, giặt", "phonetic": "/wɒʃ/", "type": "verb (động từ)"}, "cook": {"meaning": "nấu ăn, đầu bếp", "phonetic": "/kʊk/", "type": "verb/noun"}, "breakfast": {"meaning": "bữa sáng", "phonetic": "/ˈbrek.fəst/", "type": "noun (danh từ)"}, "lunch": {"meaning": "bữa trưa", "phonetic": "/lʌntʃ/", "type": "noun (danh từ)"}, "dinner": {"meaning": "bữa tối", "phonetic": "/ˈdɪn.ər/", "type": "noun (danh từ)"}, "meal": {"meaning": "bữa ăn", "phonetic": "/mɪəl/", "type": "noun (danh từ)"}, "bread": {"meaning": "bánh mì", "phonetic": "/bred/", "type": "noun (danh từ)"}, "rice": {"meaning": "cơm, gạo", "phonetic": "/raɪs/", "type": "noun (danh từ)"}, "noodles": {"meaning": "mì, bún, phở", "phonetic": "/ˈnuː.dəlz/", "type": "noun (danh từ)"}, "noodle": {"meaning": "sợi mì, món mì", "phonetic": "/ˈnuː.dəl/", "type": "noun (danh từ)"}, "soup": {"meaning": "món súp, canh, nước dùng", "phonetic": "/suːp/", "type": "noun (danh từ)"}, "meat": {"meaning": "thịt", "phonetic": "/miːt/", "type": "noun (danh từ)"}, "beef": {"meaning": "thịt bò", "phonetic": "/biːf/", "type": "noun (danh từ)"}, "pork": {"meaning": "thịt lợn", "phonetic": "/pɔːk/", "type": "noun (danh từ)"}, "chicken": {"meaning": "thịt gà, con gà", "phonetic": "/ˈtʃɪk.ɪn/", "type": "noun (danh từ)"}, "fish": {"meaning": "con cá, món cá", "phonetic": "/fɪʃ/", "type": "noun/verb"}, "vegetable": {"meaning": "rau củ", "phonetic": "/ˈvedʒ.tə.bəl/", "type": "noun (danh từ)"}, "vegetables": {"meaning": "các loại rau củ", "phonetic": "/ˈvedʒ.tə.bəlz/", "type": "noun (danh từ)"}, "fruit": {"meaning": "trái cây, hoa quả", "phonetic": "/fruːt/", "type": "noun (danh từ)"}, "apple": {"meaning": "quả táo", "phonetic": "/ˈæp.əl/", "type": "noun (danh từ)"}, "orange": {"meaning": "quả cam, màu cam", "phonetic": "/ˈɒr.ɪndʒ/", "type": "noun/adj"}, "banana": {"meaning": "quả chuối", "phonetic": "/bəˈnɑː.nə/", "type": "noun (danh từ)"}, "sugar": {"meaning": "đường", "phonetic": "/ˈʃʊɡ.ər/", "type": "noun (danh từ)"}, "salt": {"meaning": "muối", "phonetic": "/sɒlt/", "type": "noun (danh từ)"}, "pepper": {"meaning": "hạt tiêu, quả ớt", "phonetic": "/ˈpep.ər/", "type": "noun (danh từ)"}, "sweet": {"meaning": "ngọt ngào, kẹo", "phonetic": "/swiːt/", "type": "adj/noun"}, "sour": {"meaning": "chua", "phonetic": "/saʊər/", "type": "adjective (tính từ)"}, "spicy": {"meaning": "cay, nhiều gia vị", "phonetic": "/ˈspaɪ.si/", "type": "adjective (tính từ)"}, "taste": {"meaning": "mùi vị, nếm vị", "phonetic": "/teɪst/", "type": "noun/verb"}, "smell": {"meaning": "ngửi, có mùi là", "phonetic": "/smel/", "type": "verb/noun"}, "look like": {"meaning": "trông giống như", "phonetic": "/lʊk laɪk/", "type": "phrasal verb"}, "take a photo": {"meaning": "chụp ảnh", "phonetic": "/teɪk ə ˈfəʊ.təʊ/", "type": "phrase"}, "take photos": {"meaning": "chụp những bức ảnh", "phonetic": "/teɪk ˈfəʊ.təʊz/", "type": "phrase"}, "take care of": {"meaning": "chăm sóc", "phonetic": "/teɪk keər əv/", "type": "phrase"}, "look for": {"meaning": "tìm kiếm", "phonetic": "/lʊk fɔːr/", "type": "phrasal verb"}, "look at": {"meaning": "nhìn vào", "phonetic": "/lʊk æt/", "type": "phrasal verb"}, "get lost": {"meaning": "bị lạc đường", "phonetic": "/ɡet lɒst/", "type": "phrase"}, "cross the road": {"meaning": "băng qua đường", "phonetic": "/krɒs ðə rəʊd/", "type": "phrase"}, "go straight": {"meaning": "đi thẳng", "phonetic": "/ɡəʊ streɪt/", "type": "phrase"}, "turn left": {"meaning": "rẽ trái", "phonetic": "/tɜːn left/", "type": "phrase"}, "turn right": {"meaning": "rẽ phải", "phonetic": "/tɜːn raɪt/", "type": "phrase"}, "take the first turning": {"meaning": "rẽ ở ngã rẽ đầu tiên", "phonetic": "/teɪk ðə fɜːst ˈtɜː.nɪŋ/", "type": "phrase"}, "take the second turning": {"meaning": "rẽ ở ngã rẽ thứ hai", "phonetic": "/teɪk ðə ˈsek.ənd ˈtɜː.nɪŋ/", "type": "phrase"}, "on the left": {"meaning": "ở bên tay trái", "phonetic": "/ɒn ðə left/", "type": "phrase"}, "on the right": {"meaning": "ở bên tay phải", "phonetic": "/ɒn ðə raɪt/", "type": "phrase"}, "at the end of": {"meaning": "ở cuối (con đường, phòng)", "phonetic": "/æt ði end əv/", "type": "phrase"}, "excuse me": {"meaning": "xin lỗi, làm phiền (khi hỏi đường)", "phonetic": "/ɪkˈskjuːz miː/", "type": "phrase"}, "thank you": {"meaning": "cảm ơn bạn", "phonetic": "/θæŋk juː/", "type": "phrase"}, "thanks": {"meaning": "cảm ơn", "phonetic": "/θæŋks/", "type": "exclamation"}, "you are welcome": {"meaning": "không có chi", "phonetic": "/juː ɑːr ˈwel.kəm/", "type": "phrase"}, "can you tell me": {"meaning": "bạn có thể chỉ cho tôi...", "phonetic": "/kæn juː tel miː/", "type": "phrase"}, "how to get to": {"meaning": "đường đi đến...", "phonetic": "/haʊ tuː ɡet tuː/", "type": "phrase"}, "where is": {"meaning": "...ở đâu?", "phonetic": "/weər ɪz/", "type": "phrase"}, "is there a": {"meaning": "có một... ở gần đây không?", "phonetic": "/ɪz ðeər ə/", "type": "phrase"}, "are there any": {"meaning": "có những... không?", "phonetic": "/ɑːr ðeər ˈen.i/", "type": "phrase"}, "da nang": {"meaning": "Đà Nẵng (thành phố ven biển miền Trung)", "phonetic": "/dɑː næŋ/", "type": "proper noun"}, "ha noi": {"meaning": "Hà Nội (thủ đô Việt Nam)", "phonetic": "/hɑː nɔɪ/", "type": "proper noun"}, "hanoi": {"meaning": "Hà Nội (thủ đô Việt Nam)", "phonetic": "/hɑː nɔɪ/", "type": "proper noun"}, "hoi an": {"meaning": "Hội An (phố cổ ở Quảng Nam)", "phonetic": "/hɔɪ æn/", "type": "proper noun"}, "hue": {"meaning": "Huế (cố đô miền Trung)", "phonetic": "/hweɪ/", "type": "proper noun"}, "london": {"meaning": "Luân Đôn (thủ đô nước Anh)", "phonetic": "/ˈlʌn.dən/", "type": "proper noun"}, "paris": {"meaning": "Pa-ri (thủ đô nước Pháp)", "phonetic": "/ˈpær.ɪs/", "type": "proper noun"}, "vietnam": {"meaning": "Việt Nam", "phonetic": "/ˌvjetˈnæm/", "type": "proper noun"}, "vietnamese": {"meaning": "người Việt, tiếng Việt", "phonetic": "/ˌvjet.nəˈmiːz/", "type": "noun/adj"}, "english": {"meaning": "tiếng Anh, người Anh", "phonetic": "/ˈɪŋ.ɡlɪʃ/", "type": "noun/adj"}, "unit": {"meaning": "bài học, đơn vị bài", "phonetic": "/ˈjuː.nɪt/", "type": "noun (danh từ)"}, "lesson": {"meaning": "bài học, tiết học", "phonetic": "/ˈles.ən/", "type": "noun (danh từ)"}, "exercise": {"meaning": "bài tập, rèn luyện", "phonetic": "/ˈek.sə.saɪz/", "type": "noun/verb"}, "practice": {"meaning": "thực hành, luyện tập", "phonetic": "/ˈpræk.tɪs/", "type": "noun/verb"}, "practise": {"meaning": "luyện tập, rèn luyện", "phonetic": "/ˈpræk.tɪs/", "type": "verb (động từ)"}, "pronunciation": {"meaning": "sự phát âm, cách phát âm", "phonetic": "/prəˌnʌn.siˈeɪ.ʃən/", "type": "noun (danh từ)"}, "stress": {"meaning": "trọng âm, áp lực", "phonetic": "/stres/", "type": "noun (danh từ)"}, "syllable": {"meaning": "âm tiết", "phonetic": "/ˈsɪl.ə.bəl/", "type": "noun (danh từ)"}, "sound": {"meaning": "âm thanh, phát ra âm thanh", "phonetic": "/saʊnd/", "type": "noun/verb"}, "meaning": {"meaning": "ý nghĩa, định nghĩa", "phonetic": "/ˈmiː.nɪŋ/", "type": "noun (danh từ)"}, "vocabulary": {"meaning": "từ vựng", "phonetic": "/vəˈkæb.jə.lər.i/", "type": "noun (danh từ)"}, "grammar": {"meaning": "ngữ pháp", "phonetic": "/ˈɡræm.ər/", "type": "noun (danh từ)"}, "reading": {"meaning": "bài đọc, kỹ năng đọc", "phonetic": "/ˈriː.dɪŋ/", "type": "noun (danh từ)"}, "listening": {"meaning": "bài nghe, kỹ năng nghe", "phonetic": "/ˈlɪs.ən.ɪŋ/", "type": "noun (danh từ)"}, "writing": {"meaning": "bài viết, kỹ năng viết", "phonetic": "/ˈraɪ.tɪŋ/", "type": "noun (danh từ)"}, "speaking": {"meaning": "kỹ năng nói", "phonetic": "/ˈspiː.kɪŋ/", "type": "noun (danh từ)"}, "area": {"meaning": "khu vực, diện tích", "phonetic": "/ˈeə.ri.ə/", "type": "noun (danh từ)"}, "around": {"meaning": "xung quanh, khoảng", "phonetic": "/əˈraʊnd/", "type": "preposition/adverb"}, "atmosphere": {"meaning": "bầu không khí, khí quyển", "phonetic": "/ˈæt.məs.fɪər/", "type": "noun (danh từ)"}, "attention": {"meaning": "sự chú ý", "phonetic": "/əˈten.ʃən/", "type": "noun (danh từ)"}, "away": {"meaning": "xa, đi xa", "phonetic": "/əˈweɪ/", "type": "adverb (trạng từ)"}, "back": {"meaning": "phía sau, quay lại, cái lưng", "phonetic": "/bæk/", "type": "noun/adv/verb"}, "become": {"meaning": "trở nên, trở thành", "phonetic": "/bɪˈkʌm/", "type": "verb (động từ)"}, "becomes": {"meaning": "trở nên, trở thành (số ít)", "phonetic": "/bɪˈkʌmz/", "type": "verb (động từ)"}, "became": {"meaning": "đã trở thành (quá khứ)", "phonetic": "/bɪˈkeɪm/", "type": "verb (động từ)"}, "beside": {"meaning": "bên cạnh", "phonetic": "/bɪˈsaɪd/", "type": "preposition (giới từ)"}, "besides": {"meaning": "ngoài ra, hơn nữa", "phonetic": "/bɪˈsaɪdz/", "type": "prep/adverb"}, "big": {"meaning": "to lớn, bự", "phonetic": "/bɪɡ/", "type": "adjective (tính từ)"}, "bigger": {"meaning": "to hơn, lớn hơn", "phonetic": "/ˈbɪɡ.ər/", "type": "adj (so sánh hơn)"}, "biggest": {"meaning": "to nhất, lớn nhất", "phonetic": "/ˈbɪɡ.ɪst/", "type": "adj (so sánh nhất)"}, "board": {"meaning": "tấm bảng, lên tàu/xe", "phonetic": "/bɔːd/", "type": "noun/verb"}, "breeze": {"meaning": "cơn gió nhẹ, gió mát", "phonetic": "/briːz/", "type": "noun (danh từ)"}, "calm": {"meaning": "bình tĩnh, êm đềm", "phonetic": "/kɑːm/", "type": "adjective (tính từ)"}, "capital": {"meaning": "thủ đô, chữ hoa, vốn", "phonetic": "/ˈkæp.ɪ.təl/", "type": "noun/adj"}, "care": {"meaning": "quan tâm, chăm sóc", "phonetic": "/keər/", "type": "verb/noun"}, "careful": {"meaning": "cẩn thận, kỹ lưỡng", "phonetic": "/ˈkeə.fəl/", "type": "adjective (tính từ)"}, "carefully": {"meaning": "một cách cẩn thận", "phonetic": "/ˈkeə.fəl.i/", "type": "adverb (trạng từ)"}, "careless": {"meaning": "bất cẩn, cẩu thả", "phonetic": "/ˈkeə.ləs/", "type": "adjective (tính từ)"}, "catch": {"meaning": "bắt lấy, đón (xe, tàu)", "phonetic": "/kætʃ/", "type": "verb (động từ)"}, "cause": {"meaning": "nguyên nhân, gây ra", "phonetic": "/kɔːz/", "type": "noun/verb"}, "celebrate": {"meaning": "kỷ niệm, ăn mừng", "phonetic": "/ˈsel.ə.breɪt/", "type": "verb (động từ)"}, "chance": {"meaning": "cơ hội, khả năng", "phonetic": "/tʃɑːns/", "type": "noun (danh từ)"}, "change": {"meaning": "thay đổi, đổi, tiền lẻ", "phonetic": "/tʃeɪndʒ/", "type": "verb/noun"}, "character": {"meaning": "tính cách, nhân vật", "phonetic": "/ˈkær.ək.tər/", "type": "noun (danh từ)"}, "characteristic": {"meaning": "đặc điểm, đặc trưng", "phonetic": "/ˌkær.ək.təˈrɪs.tɪk/", "type": "noun/adj"}, "check": {"meaning": "kiểm tra, rà soát", "phonetic": "/tʃek/", "type": "verb/noun"}, "choice": {"meaning": "sự lựa chọn, phương án", "phonetic": "/tʃɔɪs/", "type": "noun (danh từ)"}, "choose": {"meaning": "chọn lựa, tuyển chọn", "phonetic": "/tʃuːz/", "type": "verb (động từ)"}, "chose": {"meaning": "đã chọn (quá khứ)", "phonetic": "/tʃəʊz/", "type": "verb (động từ)"}, "chosen": {"meaning": "được chọn (phân từ)", "phonetic": "/ˈtʃəʊ.zən/", "type": "verb (động từ)"}, "circle": {"meaning": "hình tròn, khoanh tròn", "phonetic": "/ˈsɜː.kəl/", "type": "noun/verb"}, "clear": {"meaning": "rõ ràng, quang đãng, trong vắt", "phonetic": "/klɪər/", "type": "adjective (tính từ)"}, "clearly": {"meaning": "một cách rõ ràng", "phonetic": "/ˈklɪə.li/", "type": "adverb (trạng từ)"}, "climb": {"meaning": "leo trèo, leo núi", "phonetic": "/klaɪm/", "type": "verb (động từ)"}, "close": {"meaning": "đóng, gần gũi", "phonetic": "/kləʊz/", "type": "verb/adj"}, "clothes": {"meaning": "quần áo, y phục", "phonetic": "/kləʊðz/", "type": "noun (danh từ)"}, "clothing": {"meaning": "trang phục", "phonetic": "/ˈkləʊ.ðɪŋ/", "type": "noun (danh từ)"}, "cloud": {"meaning": "đám mây", "phonetic": "/klaʊd/", "type": "noun (danh từ)"}, "coast": {"meaning": "bờ biển, duyên hải", "phonetic": "/kəʊst/", "type": "noun (danh từ)"}, "colour": {"meaning": "màu sắc", "phonetic": "/ˈkʌl.ər/", "type": "noun/verb"}, "color": {"meaning": "màu sắc", "phonetic": "/ˈkʌl.ər/", "type": "noun/verb"}, "colourful": {"meaning": "nhiều màu sắc, rực rỡ", "phonetic": "/ˈkʌl.ə.fəl/", "type": "adjective (tính từ)"}, "colorful": {"meaning": "nhiều màu sắc, rực rỡ", "phonetic": "/ˈkʌl.ə.fəl/", "type": "adjective (tính từ)"}, "come": {"meaning": "đến, tới", "phonetic": "/kʌm/", "type": "verb (động từ)"}, "came": {"meaning": "đã đến (quá khứ)", "phonetic": "/keɪm/", "type": "verb (động từ)"}, "common": {"meaning": "phổ biến, chung", "phonetic": "/ˈkɒm.ən/", "type": "adjective (tính từ)"}, "compare": {"meaning": "so sánh, đối chiếu", "phonetic": "/kəmˈpeər/", "type": "verb (động từ)"}, "comparison": {"meaning": "sự so sánh", "phonetic": "/kəmˈpær.ɪ.sən/", "type": "noun (danh từ)"}, "complete": {"meaning": "hoàn thành, đầy đủ", "phonetic": "/kəmˈpliːt/", "type": "verb/adj"}, "completely": {"meaning": "hoàn toàn, trọn vẹn", "phonetic": "/kəmˈpliːt.li/", "type": "adverb (trạng từ)"}, "condition": {"meaning": "điều kiện, tình trạng", "phonetic": "/kənˈdɪʃ.ən/", "type": "noun (danh từ)"}, "connect": {"meaning": "kết nối, liên kết", "phonetic": "/kəˈnekt/", "type": "verb (động từ)"}, "contain": {"meaning": "chứa đựng, bao gồm", "phonetic": "/kənˈteɪn/", "type": "verb (động từ)"}, "continue": {"meaning": "tiếp tục", "phonetic": "/kənˈtɪn.juː/", "type": "verb (động từ)"}, "conversation": {"meaning": "cuộc trò chuyện, đàm thoại", "phonetic": "/ˌkɒn.vəˈseɪ.ʃən/", "type": "noun (danh từ)"}, "correct": {"meaning": "đúng, chính xác, sửa đổi", "phonetic": "/kəˈrekt/", "type": "adj/verb"}, "correctly": {"meaning": "một cách chính xác", "phonetic": "/kəˈrekt.li/", "type": "adverb (trạng từ)"}, "country": {"meaning": "đất nước, vùng quê", "phonetic": "/ˈkʌn.tri/", "type": "noun (danh từ)"}, "countryside": {"meaning": "vùng nông thôn, đồng quê", "phonetic": "/ˈkʌn.tri.saɪd/", "type": "noun (danh từ)"}, "crowd": {"meaning": "đám đông", "phonetic": "/kraʊd/", "type": "noun/verb"}, "daily": {"meaning": "hàng ngày", "phonetic": "/ˈdeɪ.li/", "type": "adj/adv"}, "dark": {"meaning": "tối, màu đậm", "phonetic": "/dɑːk/", "type": "adjective/noun"}, "date": {"meaning": "ngày tháng, cuộc hẹn hò", "phonetic": "/deɪt/", "type": "noun/verb"}, "decide": {"meaning": "quyết định", "phonetic": "/dɪˈsaɪd/", "type": "verb (động từ)"}, "decision": {"meaning": "sự quyết định", "phonetic": "/dɪˈsɪʒ.ən/", "type": "noun (danh từ)"}, "describe": {"meaning": "miêu tả, mô tả", "phonetic": "/dɪˈskraɪb/", "type": "verb (động từ)"}, "description": {"meaning": "sự miêu tả", "phonetic": "/dɪˈskrɪp.ʃən/", "type": "noun (danh từ)"}, "different": {"meaning": "khác biệt, khác nhau", "phonetic": "/ˈdɪf.ər.ənt/", "type": "adjective (tính từ)"}, "difference": {"meaning": "sự khác biệt", "phonetic": "/ˈdɪf.ər.əns/", "type": "noun (danh từ)"}, "driver": {"meaning": "người lái xe, tài xế", "phonetic": "/ˈdraɪ.vər/", "type": "noun (danh từ)"}, "drop": {"meaning": "rơi, thả xuống, giọt nước", "phonetic": "/drɒp/", "type": "verb/noun"}, "dry": {"meaning": "khô ráo, làm khô", "phonetic": "/draɪ/", "type": "adj/verb"}, "during": {"meaning": "trong suốt (khoảng thời gian)", "phonetic": "/ˈdʒʊə.rɪŋ/", "type": "preposition (giới từ)"}, "early": {"meaning": "sớm", "phonetic": "/ˈɜː.li/", "type": "adj/adv"}, "empty": {"meaning": "trống rỗng, trống không", "phonetic": "/ˈemp.ti/", "type": "adjective/verb"}, "end": {"meaning": "kết thúc, điểm cuối", "phonetic": "/end/", "type": "noun/verb"}, "enough": {"meaning": "đủ, đầy đủ", "phonetic": "/ɪˈnʌf/", "type": "determiner/adv"}, "environment": {"meaning": "môi trường", "phonetic": "/ɪnˈvaɪ.rən.mənt/", "type": "noun (danh từ)"}, "especially": {"meaning": "đặc biệt là", "phonetic": "/ɪˈspeʃ.əl.i/", "type": "adverb (trạng từ)"}, "example": {"meaning": "ví dụ, bài mẫu", "phonetic": "/ɪɡˈzɑːm.pəl/", "type": "noun (danh từ)"}, "explain": {"meaning": "giải thích", "phonetic": "/ɪkˈspleɪn/", "type": "verb (động từ)"}, "explanation": {"meaning": "lời giải thích", "phonetic": "/ˌek.spləˈneɪ.ʃən/", "type": "noun (danh từ)"}, "express": {"meaning": "bày tỏ, tàu tốc hành", "phonetic": "/ɪkˈspres/", "type": "verb/adj"}, "expression": {"meaning": "cụm từ, biểu cảm", "phonetic": "/ɪkˈspreʃ.ən/", "type": "noun (danh từ)"}, "fact": {"meaning": "sự thật, dữ kiện", "phonetic": "/fækt/", "type": "noun (danh từ)"}, "fill": {"meaning": "làm đầy, điền vào", "phonetic": "/fɪl/", "type": "verb (động từ)"}, "following": {"meaning": "tiếp theo, sau đây", "phonetic": "/ˈfɒl.əʊ.ɪŋ/", "type": "adj/prep"}, "form": {"meaning": "hình thức, dạng thức, tạo thành", "phonetic": "/fɔːm/", "type": "noun/verb"}, "future": {"meaning": "tương lai", "phonetic": "/ˈfjuː.tʃər/", "type": "noun/adj"}, "general": {"meaning": "chung, tổng quát, đại tướng", "phonetic": "/ˈdʒen.ər.əl/", "type": "adj/noun"}, "grow": {"meaning": "phát triển, trồng trọt", "phonetic": "/ɡrəʊ/", "type": "verb (động từ)"}, "happen": {"meaning": "xảy ra, diễn ra", "phonetic": "/ˈhæp.ən/", "type": "verb (động từ)"}, "header": {"meaning": "phần đầu trang", "phonetic": "/ˈhed.ər/", "type": "noun (danh từ)"}, "highlight": {"meaning": "làm nổi bật, điểm nhấn", "phonetic": "/ˈhaɪ.laɪt/", "type": "verb/noun"}, "hold": {"meaning": "cầm, nắm, tổ chức", "phonetic": "/həʊld/", "type": "verb (động từ)"}, "holiday": {"meaning": "kỳ nghỉ, ngày lễ", "phonetic": "/ˈhɒl.ə.deɪ/", "type": "noun (danh từ)"}, "important": {"meaning": "quan trọng, trọng yếu", "phonetic": "/ɪmˈpɔː.tənt/", "type": "adjective (tính từ)"}, "increase": {"meaning": "tăng lên, sự gia tăng", "phonetic": "/ɪnˈkriːs/", "type": "verb/noun"}, "inside": {"meaning": "bên trong", "phonetic": "/ɪnˈsaɪd/", "type": "prep/noun/adv"}, "introduce": {"meaning": "giới thiệu", "phonetic": "/ˌɪn.trəˈdjuːs/", "type": "verb (động từ)"}, "introduction": {"meaning": "sự giới thiệu", "phonetic": "/ˌɪn.trəˈdʌk.ʃən/", "type": "noun (danh từ)"}, "invite": {"meaning": "mời mọc", "phonetic": "/ɪnˈvaɪt/", "type": "verb (động từ)"}, "journey": {"meaning": "chuyến đi, hành trình", "phonetic": "/ˈdʒɜː.ni/", "type": "noun (danh từ)"}, "keep": {"meaning": "giữ, tiếp tục giữ", "phonetic": "/kiːp/", "type": "verb (động từ)"}, "kind": {"meaning": "tốt bụng, loại/loài", "phonetic": "/kaɪnd/", "type": "adj/noun"}, "land": {"meaning": "mặt đất, vùng đất, hạ cánh", "phonetic": "/lænd/", "type": "noun/verb"}, "language": {"meaning": "ngôn ngữ, tiếng", "phonetic": "/ˈlæŋ.ɡwɪdʒ/", "type": "noun (danh từ)"}, "last": {"meaning": "cuối cùng, kéo dài", "phonetic": "/lɑːst/", "type": "adj/adv/verb"}, "late": {"meaning": "muộn, trễ", "phonetic": "/leɪt/", "type": "adj/adv"}, "later": {"meaning": "sau này, lát nữa", "phonetic": "/ˈleɪ.tər/", "type": "adverb (trạng từ)"}, "level": {"meaning": "mức độ, cấp bậc, mặt bằng", "phonetic": "/ˈlev.əl/", "type": "noun/adj"}, "line": {"meaning": "đường kẻ, dòng, hàng", "phonetic": "/laɪn/", "type": "noun (danh từ)"}, "main": {"meaning": "chính, chủ yếu", "phonetic": "/meɪn/", "type": "adjective (tính từ)"}, "mainly": {"meaning": "chủ yếu là", "phonetic": "/ˈmeɪn.li/", "type": "adverb (trạng từ)"}, "match": {"meaning": "nối, trận đấu, que diêm", "phonetic": "/mætʃ/", "type": "verb/noun"}, "nature": {"meaning": "thiên nhiên, tự nhiên", "phonetic": "/ˈneɪ.tʃər/", "type": "noun (danh từ)"}, "natural": {"meaning": "tự nhiên", "phonetic": "/ˈnætʃ.ər.əl/", "type": "adjective (tính từ)"}, "naturally": {"meaning": "một cách tự nhiên", "phonetic": "/ˈnætʃ.ər.əl.i/", "type": "adverb (trạng từ)"}, "next": {"meaning": "tiếp theo, bên cạnh", "phonetic": "/nekst/", "type": "adj/adv/prep"}, "nice": {"meaning": "xinh đẹp, tốt bụng, dễ thương", "phonetic": "/naɪs/", "type": "adjective (tính từ)"}, "nicer": {"meaning": "dễ thương hơn, đẹp hơn", "phonetic": "/ˈnaɪ.sər/", "type": "adj (so sánh hơn)"}, "nicest": {"meaning": "dễ thương nhất, đẹp nhất", "phonetic": "/ˈnaɪ.sɪst/", "type": "adj (so sánh nhất)"}, "normal": {"meaning": "bình thường", "phonetic": "/ˈnɔː.məl/", "type": "adjective (tính từ)"}, "normally": {"meaning": "thông thường", "phonetic": "/ˈnɔː.mə.li/", "type": "adverb (trạng từ)"}, "number": {"meaning": "con số, số lượng", "phonetic": "/ˈnʌm.bər/", "type": "noun (danh từ)"}, "object": {"meaning": "đồ vật, mục tiêu", "phonetic": "/ˈɒb.dʒɪkt/", "type": "noun (danh từ)"}, "open": {"meaning": "mở ra, cởi mở", "phonetic": "/ˈəʊ.pən/", "type": "verb/adj"}, "order": {"meaning": "thứ tự, gọi món, ra lệnh", "phonetic": "/ˈɔː.dər/", "type": "noun/verb"}, "other": {"meaning": "khác, người khác", "phonetic": "/ˈʌð.ər/", "type": "adj/pronoun"}, "others": {"meaning": "những người/vật khác", "phonetic": "/ˈʌð.ərz/", "type": "pronoun (đại từ)"}, "outside": {"meaning": "bên ngoài", "phonetic": "/ˌaʊtˈsaɪd/", "type": "prep/noun/adv"}, "part": {"meaning": "phần, bộ phận", "phonetic": "/pɑːt/", "type": "noun (danh từ)"}, "passage": {"meaning": "đoạn văn, hành lang", "phonetic": "/ˈpæs.ɪdʒ/", "type": "noun (danh từ)"}, "paragraph": {"meaning": "đoạn văn", "phonetic": "/ˈpær.ə.ɡrɑːf/", "type": "noun (danh từ)"}, "passenger": {"meaning": "hành khách", "phonetic": "/ˈpæs.ən.dʒər/", "type": "noun (danh từ)"}, "path": {"meaning": "con đường mòn, lối đi", "phonetic": "/pɑːθ/", "type": "noun (danh từ)"}, "perfect": {"meaning": "hoàn hảo", "phonetic": "/ˈpɜː.fɪkt/", "type": "adjective (tính từ)"}, "perfectly": {"meaning": "một cách hoàn hảo", "phonetic": "/ˈpɜː.fɪkt.li/", "type": "adverb (trạng từ)"}, "phrase": {"meaning": "cụm từ", "phonetic": "/freɪz/", "type": "noun (danh từ)"}, "point": {"meaning": "điểm, chỉ tay", "phonetic": "/pɔɪnt/", "type": "noun/verb"}, "polite": {"meaning": "lịch sự, lễ phép", "phonetic": "/pəˈlaɪt/", "type": "adjective (tính từ)"}, "politely": {"meaning": "một cách lịch sự", "phonetic": "/pəˈlaɪt.li/", "type": "adverb (trạng từ)"}, "popular": {"meaning": "phổ biến, được ưa thích", "phonetic": "/ˈpɒp.jə.lər/", "type": "adjective (tính từ)"}, "population": {"meaning": "dân số", "phonetic": "/ˌpɒp.jəˈleɪ.ʃən/", "type": "noun (danh từ)"}, "possible": {"meaning": "có thể, khả thi", "phonetic": "/ˈpɒs.ə.bəl/", "type": "adjective (tính từ)"}, "possibly": {"meaning": "có thể", "phonetic": "/ˈpɒs.ə.bli/", "type": "adverb (trạng từ)"}, "problem": {"meaning": "vấn đề, trở ngại", "phonetic": "/ˈprɒb.ləm/", "type": "noun (danh từ)"}, "progress": {"meaning": "tiến độ, sự tiến bộ", "phonetic": "/ˈprəʊ.ɡres/", "type": "noun (danh từ)"}, "proud": {"meaning": "tự hào", "phonetic": "/praʊd/", "type": "adjective (tính từ)"}, "provide": {"meaning": "cung cấp", "phonetic": "/prəˈvaɪd/", "type": "verb (động từ)"}, "public": {"meaning": "công cộng, công chúng", "phonetic": "/ˈpʌb.lɪk/", "type": "adj/noun"}, "real": {"meaning": "thật, thực tế", "phonetic": "/rɪəl/", "type": "adjective (tính từ)"}, "reason": {"meaning": "lý do, nguyên do", "phonetic": "/ˈriː.zən/", "type": "noun (danh từ)"}, "receive": {"meaning": "nhận được", "phonetic": "/rɪˈsiːv/", "type": "verb (động từ)"}, "relax": {"meaning": "thư giãn, nghỉ ngơi", "phonetic": "/rɪˈlæks/", "type": "verb (động từ)"}, "relaxing": {"meaning": "mang tính thư giãn", "phonetic": "/rɪˈlæk.sɪŋ/", "type": "adjective (tính từ)"}, "remember": {"meaning": "nhớ, ghi nhớ", "phonetic": "/rɪˈmem.bər/", "type": "verb (động từ)"}, "repeat": {"meaning": "lặp lại, nhắc lại", "phonetic": "/rɪˈpiːt/", "type": "verb (động từ)"}, "replace": {"meaning": "thay thế", "phonetic": "/rɪˈpleɪs/", "type": "verb (động từ)"}, "rule": {"meaning": "quy tắc, luật lệ, thống trị", "phonetic": "/ruːl/", "type": "noun/verb"}, "run": {"meaning": "chạy, điều hành", "phonetic": "/rʌn/", "type": "verb (động từ)"}, "sand": {"meaning": "cát", "phonetic": "/sænd/", "type": "noun (danh từ)"}, "sandy": {"meaning": "đầy cát, phủ cát", "phonetic": "/ˈsæn.di/", "type": "adjective (tính từ)"}, "scenery": {"meaning": "phong cảnh, cảnh vật", "phonetic": "/ˈsiː.nər.i/", "type": "noun (danh từ)"}, "scramble": {"meaning": "xáo trộn, bò trườn", "phonetic": "/ˈskræm.bəl/", "type": "verb/noun"}, "select": {"meaning": "lựa chọn, chọn lọc", "phonetic": "/sɪˈlekt/", "type": "verb/adj"}, "selection": {"meaning": "sự lựa chọn", "phonetic": "/sɪˈlek.ʃən/", "type": "noun (danh từ)"}, "sentence": {"meaning": "câu, bản án", "phonetic": "/ˈsen.təns/", "type": "noun/verb"}, "service": {"meaning": "dịch vụ", "phonetic": "/ˈsɜː.vɪs/", "type": "noun (danh từ)"}, "share": {"meaning": "chia sẻ, dùng chung", "phonetic": "/ʃeər/", "type": "verb/noun"}, "similar": {"meaning": "tương tự, giống nhau", "phonetic": "/ˈsɪm.ɪ.lər/", "type": "adjective (tính từ)"}, "sit": {"meaning": "ngồi", "phonetic": "/sɪt/", "type": "verb (động từ)"}, "site": {"meaning": "địa điểm, khu vực", "phonetic": "/saɪt/", "type": "noun (danh từ)"}, "stand": {"meaning": "đứng, gian hàng", "phonetic": "/stænd/", "type": "verb/noun"}, "swap": {"meaning": "hoán đổi, đổi chỗ", "phonetic": "/swɒp/", "type": "verb/noun"}, "tasty": {"meaning": "ngon miệng", "phonetic": "/ˈteɪ.sti/", "type": "adjective (tính từ)"}, "team": {"meaning": "đội ngũ, đội nhóm", "phonetic": "/tiːm/", "type": "noun (danh từ)"}, "view": {"meaning": "tầm nhìn, quang cảnh, quan điểm", "phonetic": "/vjuː/", "type": "noun/verb"}, "word": {"meaning": "từ ngữ, lời nói", "phonetic": "/wɜːd/", "type": "noun (danh từ)"}, "above": {"meaning": "ở trên, phía trên", "phonetic": "/əˈbʌv/", "type": "preposition / adverb"}, "accessible": {"meaning": "dễ tiếp cận, có thể tới được", "phonetic": "/əkˈsesəbl/", "type": "adjective"}, "accuracy": {"meaning": "độ chính xác", "phonetic": "/ˈækjərəsi/", "type": "noun"}, "action": {"meaning": "hành động", "phonetic": "/ˈækʃn/", "type": "noun"}, "activity": {"meaning": "hoạt động", "phonetic": "/ækˈtɪvəti/", "type": "noun"}, "adjective": {"meaning": "tính từ", "phonetic": "/ˈædʒɪktɪv/", "type": "noun"}, "adjectives": {"meaning": "các tính từ", "phonetic": "/ˈædʒɪktɪvz/", "type": "noun (plural)"}, "affordable": {"meaning": "giá cả phải chăng, vừa túi tiền", "phonetic": "/əˈfɔːdəbl/", "type": "adjective"}, "again": {"meaning": "lại, một lần nữa", "phonetic": "/əˈɡen/", "type": "adverb"}, "all": {"meaning": "tất cả, toàn bộ", "phonetic": "/ɔːl/", "type": "determiner / pronoun"}, "antonym": {"meaning": "từ trái nghĩa", "phonetic": "/ˈæntənɪm/", "type": "noun"}, "antonyms": {"meaning": "các từ trái nghĩa", "phonetic": "/ˈæntənɪmz/", "type": "noun (plural)"}, "arts": {"meaning": "nghệ thuật, mỹ thuật", "phonetic": "/ɑːts/", "type": "noun (plural)"}, "as": {"meaning": "như, như là, khi", "phonetic": "/æz/", "type": "preposition / conjunction"}, "audio": {"meaning": "âm thanh, đoạn ghi âm", "phonetic": "/ˈɔːdiəʊ/", "type": "noun"}, "best": {"meaning": "tốt nhất, hay nhất", "phonetic": "/best/", "type": "adjective / adverb"}, "beyond": {"meaning": "vượt ra ngoài, ở xa hơn", "phonetic": "/bɪˈjɒnd/", "type": "preposition"}, "blank": {"meaning": "chỗ trống, khoảng trống", "phonetic": "/blæŋk/", "type": "noun / adjective"}, "blue": {"meaning": "màu xanh da trời, xanh lam", "phonetic": "/bluː/", "type": "adjective / noun"}, "buildings": {"meaning": "các tòa nhà, công trình kiến trúc", "phonetic": "/ˈbɪldɪŋz/", "type": "noun (plural)"}, "cards": {"meaning": "các thẻ, quân bài", "phonetic": "/kɑːdz/", "type": "noun (plural)"}, "challenge": {"meaning": "thử thách, thách thức", "phonetic": "/ˈtʃælɪndʒ/", "type": "noun / verb"}, "click": {"meaning": "nhấp chuột, bấm vào", "phonetic": "/klɪk/", "type": "verb / noun"}, "closest": {"meaning": "gần nhất, sát nghĩa nhất", "phonetic": "/ˈkləʊsɪst/", "type": "adjective (superlative)"}, "collocation": {"meaning": "cụm từ cố định, cách kết hợp từ", "phonetic": "/ˌkɒləˈkeɪʃn/", "type": "noun"}, "communication": {"meaning": "giao tiếp, sự liên lạc", "phonetic": "/kəˌmjuːnɪˈkeɪʃn/", "type": "noun"}, "comparative": {"meaning": "so sánh hơn, cấp so sánh", "phonetic": "/kəmˈpærətɪv/", "type": "noun / adjective"}, "comprehension": {"meaning": "sự hiểu, bài đọc hiểu", "phonetic": "/ˌkɒmprɪˈhenʃn/", "type": "noun"}, "contemporary": {"meaning": "đương đại, hiện đại", "phonetic": "/kənˈtemprəri/", "type": "adjective"}, "context": {"meaning": "ngữ cảnh, bối cảnh", "phonetic": "/ˈkɒntekst/", "type": "noun"}, "continuous": {"meaning": "tiếp diễn, liên tục", "phonetic": "/kənˈtɪnjuəs/", "type": "adjective"}, "currently": {"meaning": "hiện tại, hiện nay", "phonetic": "/ˈkʌrəntli/", "type": "adverb"}, "described": {"meaning": "được miêu tả, đã miêu tả", "phonetic": "/dɪˈskraɪbd/", "type": "verb (past)"}, "describing": {"meaning": "đang miêu tả", "phonetic": "/dɪˈskraɪbɪŋ/", "type": "verb (V-ing)"}, "device": {"meaning": "thiết bị, dụng cụ", "phonetic": "/dɪˈvaɪs/", "type": "noun"}, "differently": {"meaning": "khác nhau, một cách khác biệt", "phonetic": "/ˈdɪfrəntli/", "type": "adverb"}, "differs": {"meaning": "khác biệt, bất đồng", "phonetic": "/ˈdɪfəz/", "type": "verb (singular)"}, "discover": {"meaning": "khám phá, tìm ra", "phonetic": "/dɪˈskʌvə(r)/", "type": "verb"}, "district": {"meaning": "quận, huyện, khu vực", "phonetic": "/ˈdɪstrɪkt/", "type": "noun"}, "dropdown": {"meaning": "menu thả xuống, danh sách chọn", "phonetic": "/ˈdrɒpdaʊn/", "type": "noun / adjective"}, "easier": {"meaning": "dễ dàng hơn", "phonetic": "/ˈiːziə(r)/", "type": "adjective (comparative)"}, "entrance": {"meaning": "lối vào, cổng vào", "phonetic": "/ˈentrəns/", "type": "noun"}, "everything": {"meaning": "mọi thứ, tất cả", "phonetic": "/ˈevriθɪŋ/", "type": "pronoun"}, "exchange": {"meaning": "trao đổi, giao dịch", "phonetic": "/ɪksˈtʃeɪndʒ/", "type": "verb / noun"}, "exchanges": {"meaning": "các cuộc trao đổi", "phonetic": "/ɪksˈtʃeɪndʒɪz/", "type": "noun (plural) / verb"}, "explanations": {"meaning": "những lời giải thích", "phonetic": "/ˌekspləˈneɪʃnz/", "type": "noun (plural)"}, "fashioned": {"meaning": "theo phong cách (ví dụ old-fashioned: cổ điển)", "phonetic": "/ˈfæʃnd/", "type": "adjective"}, "final": {"meaning": "cuối cùng, quyết định", "phonetic": "/ˈfaɪnl/", "type": "adjective / noun"}, "fits": {"meaning": "vừa vặn, phù hợp", "phonetic": "/fɪts/", "type": "verb (singular)"}, "fixed": {"meaning": "cố định, đã được sửa chữa", "phonetic": "/fɪkst/", "type": "adjective / verb"}, "global": {"meaning": "toàn cầu, toàn thể", "phonetic": "/ˈɡləʊbl/", "type": "adjective"}, "grade": {"meaning": "lớp học, điểm số", "phonetic": "/ɡreɪd/", "type": "noun"}, "guests": {"meaning": "khách, các vị khách", "phonetic": "/ɡests/", "type": "noun (plural)"}, "guide": {"meaning": "người hướng dẫn, hướng dẫn", "phonetic": "/ɡaɪd/", "type": "noun / verb"}, "helps": {"meaning": "giúp đỡ", "phonetic": "/helps/", "type": "verb (singular)"}, "hope": {"meaning": "hy vọng", "phonetic": "/həʊp/", "type": "verb / noun"}, "implies": {"meaning": "ngụ ý, hàm ý", "phonetic": "/ɪmˈplaɪz/", "type": "verb (singular)"}, "incorrect": {"meaning": "không đúng, sai", "phonetic": "/ˌɪnkəˈrekt/", "type": "adjective"}, "indicate": {"meaning": "chỉ ra, biểu thị", "phonetic": "/ˈɪndɪkeɪt/", "type": "verb"}, "indicates": {"meaning": "chỉ ra, biểu thị", "phonetic": "/ˈɪndɪkeɪts/", "type": "verb (singular)"}, "instructions": {"meaning": "hướng dẫn, lời chỉ dẫn", "phonetic": "/ɪnˈstrʌkʃnz/", "type": "noun (plural)"}, "known": {"meaning": "được biết đến", "phonetic": "/nəʊn/", "type": "adjective / verb"}, "leaving": {"meaning": "rời đi, để lại", "phonetic": "/ˈliːvɪŋ/", "type": "verb (V-ing)"}, "letter": {"meaning": "chữ cái, bức thư", "phonetic": "/ˈletə(r)/", "type": "noun"}, "library": {"meaning": "thư viện", "phonetic": "/ˈlaɪbrəri/", "type": "noun"}, "lively": {"meaning": "sống động, nhộn nhịp", "phonetic": "/ˈlaɪvli/", "type": "adjective"}, "loading": {"meaning": "đang tải", "phonetic": "/ˈləʊdɪŋ/", "type": "noun / verb"}, "locals": {"meaning": "người dân địa phương", "phonetic": "/ˈləʊklz/", "type": "noun (plural)"}, "logically": {"meaning": "một cách hợp lý, theo logic", "phonetic": "/ˈlɒdʒɪkli/", "type": "adverb"}, "looks": {"meaning": "trông có vẻ, nhìn", "phonetic": "/lʊks/", "type": "verb (singular) / noun"}, "mark": {"meaning": "đánh dấu, điểm số", "phonetic": "/mɑːk/", "type": "verb / noun"}, "marked": {"meaning": "được đánh dấu", "phonetic": "/mɑːkt/", "type": "adjective / verb"}, "matching": {"meaning": "bài tập nối, sự ghép đôi", "phonetic": "/ˈmætʃɪŋ/", "type": "noun / adjective"}, "meals": {"meaning": "các bữa ăn", "phonetic": "/miːlz/", "type": "noun (plural)"}, "means": {"meaning": "có nghĩa là, phương tiện", "phonetic": "/miːnz/", "type": "verb (singular) / noun"}, "modifies": {"meaning": "bổ nghĩa cho, sửa đổi", "phonetic": "/ˈmɒdɪfaɪz/", "type": "verb (singular)"}, "movement": {"meaning": "sự chuyển động, phong trào", "phonetic": "/ˈmuːvmənt/", "type": "noun"}, "multiple": {"meaning": "nhiều, nhiều lựa chọn", "phonetic": "/ˈmʌltɪpl/", "type": "adjective"}, "noun": {"meaning": "danh từ", "phonetic": "/naʊn/", "type": "noun"}, "now": {"meaning": "bây giờ, ngay lúc này", "phonetic": "/naʊ/", "type": "adverb"}, "opened": {"meaning": "đã mở, được mở", "phonetic": "/ˈəʊpənd/", "type": "verb (past)"}, "opposites": {"meaning": "các từ trái nghĩa, sự đối lập", "phonetic": "/ˈɒpəzɪts/", "type": "noun (plural)"}, "outstanding": {"meaning": "nổi bật, xuất sắc", "phonetic": "/aʊtˈstændɪŋ/", "type": "adjective"}, "pen": {"meaning": "bút mực, công cụ vẽ", "phonetic": "/pen/", "type": "noun"}, "places": {"meaning": "các địa điểm, nơi chốn", "phonetic": "/pleɪsɪz/", "type": "noun (plural)"}, "please": {"meaning": "làm ơn, xin vui lòng", "phonetic": "/pliːz/", "type": "interjection / verb"}, "position": {"meaning": "vị trí, chỗ", "phonetic": "/pəˈzɪʃn/", "type": "noun"}, "preparing": {"meaning": "đang chuẩn bị", "phonetic": "/prɪˈpeərɪŋ/", "type": "verb (V-ing)"}, "preposition": {"meaning": "giới từ", "phonetic": "/ˌprepəˈzɪʃn/", "type": "noun"}, "preview": {"meaning": "xem trước", "phonetic": "/ˈpriːvjuː/", "type": "verb / noun"}, "primary": {"meaning": "chính, tiểu học, căn bản", "phonetic": "/ˈpraɪməri/", "type": "adjective"}, "prize": {"meaning": "giải thưởng", "phonetic": "/praɪz/", "type": "noun"}, "pronounced": {"meaning": "được phát âm", "phonetic": "/prəˈnaʊnst/", "type": "verb / adjective"}, "properly": {"meaning": "đúng mực, chính xác", "phonetic": "/ˈprɒpəli/", "type": "adverb"}, "questions": {"meaning": "các câu hỏi", "phonetic": "/ˈkwestʃənz/", "type": "noun (plural)"}, "quiz": {"meaning": "câu đố, bài kiểm tra nhanh", "phonetic": "/kwɪz/", "type": "noun"}, "ready": {"meaning": "sẵn sàng", "phonetic": "/ˈredi/", "type": "adjective"}, "recognize": {"meaning": "nhận ra, công nhận", "phonetic": "/ˈrekəɡnaɪz/", "type": "verb"}, "recognized": {"meaning": "được công nhận, nhận ra", "phonetic": "/ˈrekəɡnaɪzd/", "type": "verb (past)"}, "referring": {"meaning": "đang ám chỉ, tham khảo", "phonetic": "/rɪˈfɜːrɪŋ/", "type": "verb (V-ing)"}, "region": {"meaning": "vùng, khu vực", "phonetic": "/ˈriːdʒən/", "type": "noun"}, "reset": {"meaning": "làm lại từ đầu, thiết lập lại", "phonetic": "/ˌriːˈset/", "type": "verb / noun"}, "rest": {"meaning": "nghỉ ngơi, phần còn lại", "phonetic": "/rest/", "type": "noun / verb"}, "restart": {"meaning": "khởi động lại, bắt đầu lại", "phonetic": "/ˌriːˈstɑːt/", "type": "verb / noun"}, "review": {"meaning": "ôn tập, đánh giá lại", "phonetic": "/rɪˈvjuː/", "type": "verb / noun"}, "riverside": {"meaning": "bờ sông, ven sông", "phonetic": "/ˈrɪvəsaɪd/", "type": "noun / adjective"}, "same": {"meaning": "giống nhau, tương tự", "phonetic": "/seɪm/", "type": "adjective / pronoun"}, "saturday": {"meaning": "Thứ Bảy", "phonetic": "/ˈsætədeɪ/", "type": "noun"}, "score": {"meaning": "điểm số", "phonetic": "/skɔː(r)/", "type": "noun / verb"}, "show": {"meaning": "hiển thị, chỉ ra", "phonetic": "/ʃəʊ/", "type": "verb / noun"}, "side": {"meaning": "phía, cạnh, bên", "phonetic": "/saɪd/", "type": "noun"}, "something": {"meaning": "điều gì đó, thứ gì đó", "phonetic": "/ˈsʌmθɪŋ/", "type": "pronoun"}, "speaker": {"meaning": "người nói, loa phát thanh", "phonetic": "/ˈspiːkə(r)/", "type": "noun"}, "star": {"meaning": "ngôi sao", "phonetic": "/stɑː(r)/", "type": "noun"}, "still": {"meaning": "vẫn, còn", "phonetic": "/stɪl/", "type": "adverb / adjective"}, "strong": {"meaning": "mạnh mẽ, khỏe mạnh", "phonetic": "/strɒŋ/", "type": "adjective"}, "students": {"meaning": "học sinh, sinh viên", "phonetic": "/ˈstjuːdnts/", "type": "noun (plural)"}, "submit": {"meaning": "nộp bài, gửi", "phonetic": "/səbˈmɪt/", "type": "verb"}, "success": {"meaning": "sự thành công", "phonetic": "/səkˈses/", "type": "noun"}, "synonym": {"meaning": "từ đồng nghĩa", "phonetic": "/ˈsɪnənɪm/", "type": "noun"}, "synonyms": {"meaning": "các từ đồng nghĩa", "phonetic": "/ˈsɪnənɪmz/", "type": "noun (plural)"}, "task": {"meaning": "nhiệm vụ, bài tập", "phonetic": "/tɑːsk/", "type": "noun"}, "teams": {"meaning": "các đội, nhóm", "phonetic": "/tiːmz/", "type": "noun (plural)"}, "tense": {"meaning": "thì (ngữ pháp)", "phonetic": "/tens/", "type": "noun"}, "text": {"meaning": "văn bản, đoạn văn", "phonetic": "/tekst/", "type": "noun"}, "three": {"meaning": "số ba (3)", "phonetic": "/θriː/", "type": "number"}, "treat": {"meaning": "đối xử, thết đãi", "phonetic": "/triːt/", "type": "verb / noun"}, "underlined": {"meaning": "được gạch chân", "phonetic": "/ˌʌndəˈlaɪnd/", "type": "adjective"}, "undo": {"meaning": "hoàn tác, hủy thao tác", "phonetic": "/ʌnˈduː/", "type": "verb"}, "use": {"meaning": "sử dụng, dùng", "phonetic": "/juːz/", "type": "verb / noun"}, "uses": {"meaning": "sử dụng, công dụng", "phonetic": "/ˈjuːzɪz/", "type": "verb (singular) / noun"}, "visitors": {"meaning": "khách tham quan, du khách", "phonetic": "/ˈvɪzɪtəz/", "type": "noun (plural)"}, "voca": {"meaning": "từ vựng (viết tắt của vocabulary)", "phonetic": "/vəˈkæb/", "type": "noun"}, "voice": {"meaning": "giọng nói, giọng đọc", "phonetic": "/vɔɪs/", "type": "noun"}, "volunteers": {"meaning": "những người tình nguyện", "phonetic": "/ˌvɒlənˈtɪəz/", "type": "noun (plural)"}, "welcoming": {"meaning": "niềm nở, hiếu khách", "phonetic": "/ˈwelkəmɪŋ/", "type": "adjective"}, "well": {"meaning": "tốt, giỏi, cái giếng", "phonetic": "/wel/", "type": "adverb / noun"}, "whose": {"meaning": "của ai (đại từ quan hệ sở hữu)", "phonetic": "/huːz/", "type": "pronoun / determiner"}, "active": {"meaning": "năng động, tích cực", "phonetic": "/ˈæk.tɪv/", "type": "adj"}, "adventure": {"meaning": "cuộc phiêu lưu", "phonetic": "/ədˈven.tʃər/", "type": "n"}, "amazing": {"meaning": "tuyệt vời, kinh ngạc", "phonetic": "/əˈmeɪ.zɪŋ/", "type": "adj"}, "answered": {"meaning": "đã trả lời (quá khứ của answer)", "phonetic": "/ˈɑːn.səd/", "type": "v (past)"}, "appearance": {"meaning": "ngoại hình, vẻ bề ngoài", "phonetic": "/əˈpɪə.rəns/", "type": "n"}, "backpack": {"meaning": "ba lô", "phonetic": "/ˈbæk.pæk/", "type": "n"}, "bag": {"meaning": "cái cặp, túi xách", "phonetic": "/bæɡ/", "type": "n"}, "begin": {"meaning": "bắt đầu", "phonetic": "/bɪˈɡɪn/", "type": "v"}, "behave": {"meaning": "cư xử", "phonetic": "/bɪˈheɪv/", "type": "v"}, "book": {"meaning": "quyển sách", "phonetic": "/bʊk/", "type": "n"}, "books": {"meaning": "những quyển sách (số nhiều của book)", "phonetic": "/bʊks/", "type": "n (plural)"}, "bookshelf": {"meaning": "giá sách, kệ sách", "phonetic": "/ˈbʊk.ʃelf/", "type": "n"}, "boxes": {"meaning": "những cái hộp (số nhiều của box)", "phonetic": "/ˈbɒk.sɪz/", "type": "n (plural)"}, "broad": {"meaning": "rộng, rộng lớn", "phonetic": "/brɔːd/", "type": "adj"}, "calculator": {"meaning": "máy tính cầm tay", "phonetic": "/ˈkæl.kjə.leɪ.tər/", "type": "n"}, "called": {"meaning": "đã gọi (quá khứ của call)", "phonetic": "/kɔːld/", "type": "v (past)"}, "caring": {"meaning": "chu đáo, quan tâm", "phonetic": "/ˈkeə.rɪŋ/", "type": "adj"}, "caves": {"meaning": "những hang động (số nhiều của cave)", "phonetic": "/keɪvz/", "type": "n (plural)"}, "celebrated": {"meaning": "đã tổ chức kỷ niệm (quá khứ của celebrate)", "phonetic": "/ˈsel.ə.breɪ.tɪd/", "type": "v (past)"}, "chair": {"meaning": "cái ghế", "phonetic": "/tʃeər/", "type": "n"}, "changed": {"meaning": "đã thay đổi (quá khứ của change)", "phonetic": "/tʃeɪndʒd/", "type": "v (past)"}, "cheek": {"meaning": "má (khuôn mặt)", "phonetic": "/tʃiːk/", "type": "n"}, "cheeks": {"meaning": "đôi má (số nhiều của cheek)", "phonetic": "/tʃiːks/", "type": "n (plural)"}, "chemistry": {"meaning": "môn Hóa học", "phonetic": "/ˈkem.ɪ.stri/", "type": "n"}, "classmate": {"meaning": "bạn cùng lớp", "phonetic": "/ˈklɑːs.meɪt/", "type": "n"}, "cleaned": {"meaning": "đã lau dọn (quá khứ của clean)", "phonetic": "/kliːnd/", "type": "v (past)"}, "clever": {"meaning": "thông minh, lanh lợi", "phonetic": "/ˈklev.ər/", "type": "adj"}, "compass": {"meaning": "la bàn", "phonetic": "/ˈkʌm.pəs/", "type": "n"}, "computer": {"meaning": "máy tính", "phonetic": "/kəmˈpjuː.tər/", "type": "n"}, "confident": {"meaning": "tự tin", "phonetic": "/ˈkɒn.fɪ.dənt/", "type": "adj"}, "cooker": {"meaning": "nồi cơm điện / bếp", "phonetic": "/ˈkʊk.ər/", "type": "n"}, "creative": {"meaning": "sáng tạo", "phonetic": "/kriˈeɪ.tɪv/", "type": "adj"}, "cupboard": {"meaning": "tủ chén, tủ đựng đồ", "phonetic": "/ˈkʌb.əd/", "type": "n"}, "custom": {"meaning": "phong tục, tập quán", "phonetic": "/ˈkʌs.təm/", "type": "n"}, "decorate": {"meaning": "trang trí", "phonetic": "/ˈdek.ə.reɪt/", "type": "v"}, "decorated": {"meaning": "đã trang trí (quá khứ của decorate)", "phonetic": "/ˈdek.ə.reɪ.tɪd/", "type": "v (past)"}, "department": {"meaning": "cửa hàng bách hóa / khoa", "phonetic": "/dɪˈpɑːt.mənt/", "type": "n"}, "desert": {"meaning": "sa mạc", "phonetic": "/ˈdez.ət/", "type": "n"}, "desk": {"meaning": "bàn học", "phonetic": "/desk/", "type": "n"}, "dishes": {"meaning": "bát đĩa, món ăn (số nhiều của dish)", "phonetic": "/ˈdɪʃ.ɪz/", "type": "n (plural)"}, "downstairs": {"meaning": "ở tầng dưới", "phonetic": "/ˌdaʊnˈsteəz/", "type": "adv"}, "education": {"meaning": "giáo dục", "phonetic": "/ˌedʒ.ʊˈkeɪ.ʃən/", "type": "n"}, "envelope": {"meaning": "phong bì, bao lì xì", "phonetic": "/ˈen.və.ləʊp/", "type": "n"}, "envelopes": {"meaning": "những bao lì xì (số nhiều của envelope)", "phonetic": "/ˈen.və.ləʊps/", "type": "n (plural)"}, "face": {"meaning": "khuôn mặt", "phonetic": "/feɪs/", "type": "n"}, "favourite": {"meaning": "yêu thích", "phonetic": "/ˈfeɪ.vər.ɪt/", "type": "adj"}, "firework": {"meaning": "pháo hoa", "phonetic": "/ˈfaɪə.wɜːk/", "type": "n"}, "floors": {"meaning": "tầng, sàn nhà (số nhiều của floor)", "phonetic": "/flɔːz/", "type": "n (plural)"}, "forest": {"meaning": "khu rừng", "phonetic": "/ˈfɒr.ɪst/", "type": "n"}, "friends": {"meaning": "những người bạn (số nhiều của friend)", "phonetic": "/frendz/", "type": "n (plural)"}, "funny": {"meaning": "vui tính, hài hước", "phonetic": "/ˈfʌn.i/", "type": "adj"}, "furniture": {"meaning": "đồ nội thất (không đếm được)", "phonetic": "/ˈfɜː.nɪ.tʃər/", "type": "n"}, "game": {"meaning": "trò chơi", "phonetic": "/ɡeɪm/", "type": "n"}, "games": {"meaning": "những trò chơi (số nhiều của game)", "phonetic": "/ɡeɪmz/", "type": "n (plural)"}, "gathering": {"meaning": "buổi tụ họp", "phonetic": "/ˈɡæð.ər.ɪŋ/", "type": "n"}, "helped": {"meaning": "đã giúp đỡ (quá khứ của help)", "phonetic": "/helpt/", "type": "v (past)"}, "homework": {"meaning": "bài tập về nhà", "phonetic": "/ˈhəʊm.wɜːk/", "type": "n"}, "hotel": {"meaning": "khách sạn", "phonetic": "/həʊˈtel/", "type": "n"}, "information": {"meaning": "thông tin", "phonetic": "/ˌɪn.fəˈmeɪ.ʃən/", "type": "n"}, "international": {"meaning": "quốc tế", "phonetic": "/ˌɪn.təˈnæʃ.ən.əl/", "type": "adj"}, "interview": {"meaning": "cuộc phỏng vấn", "phonetic": "/ˈɪn.tə.vjuː/", "type": "n/v"}, "islands": {"meaning": "những hòn đảo (số nhiều của island)", "phonetic": "/ˈaɪ.ləndz/", "type": "n (plural)"}, "jumped": {"meaning": "đã nhảy (quá khứ của jump)", "phonetic": "/dʒʌmpt/", "type": "v (past)"}, "lamp": {"meaning": "cái đèn", "phonetic": "/læmp/", "type": "n"}, "lamps": {"meaning": "những cái đèn (số nhiều của lamp)", "phonetic": "/læmps/", "type": "n (plural)"}, "lessons": {"meaning": "những bài học (số nhiều của lesson)", "phonetic": "/ˈles.ənz/", "type": "n (plural)"}, "lived": {"meaning": "đã sống (quá khứ của live)", "phonetic": "/lɪvd/", "type": "v (past)"}, "loved": {"meaning": "đã yêu thích (quá khứ của love)", "phonetic": "/lʌvd/", "type": "v (past)"}, "lovingly": {"meaning": "một cách yêu thương", "phonetic": "/ˈlʌv.ɪŋ.li/", "type": "adv"}, "lucky": {"meaning": "may mắn", "phonetic": "/ˈlʌk.i/", "type": "adj"}, "maps": {"meaning": "những tấm bản đồ (số nhiều của map)", "phonetic": "/mæps/", "type": "n (plural)"}, "midnight": {"meaning": "nửa đêm (12 giờ đêm)", "phonetic": "/ˈmɪd.naɪt/", "type": "n"}, "moved": {"meaning": "đã di chuyển (quá khứ của move)", "phonetic": "/muːvd/", "type": "v (past)"}, "national": {"meaning": "thuộc quốc gia", "phonetic": "/ˈnæʃ.ən.əl/", "type": "adj"}, "needed": {"meaning": "đã cần (quá khứ của need)", "phonetic": "/ˈniː.dɪd/", "type": "v (past)"}, "notebook": {"meaning": "quyển vở", "phonetic": "/ˈnəʊt.bʊk/", "type": "n"}, "outdoor": {"meaning": "ngoài trời", "phonetic": "/ˌaʊtˈdɔːr/", "type": "adj"}, "packed": {"meaning": "đã đóng gói (quá khứ của pack)", "phonetic": "/pækt/", "type": "v (past)"}, "painted": {"meaning": "đã sơn, vẽ (quá khứ của paint)", "phonetic": "/ˈpeɪn.tɪd/", "type": "v (past)"}, "peach": {"meaning": "quả đào / hoa đào", "phonetic": "/piːtʃ/", "type": "n"}, "personality": {"meaning": "tính cách", "phonetic": "/ˌpɜː.sənˈæl.ə.ti/", "type": "n"}, "photos": {"meaning": "những bức ảnh (số nhiều của photo)", "phonetic": "/ˈfəʊ.təʊz/", "type": "n (plural)"}, "picnic": {"meaning": "chuyến dã ngoại", "phonetic": "/ˈpɪk.nɪk/", "type": "n"}, "pictures": {"meaning": "những bức tranh (số nhiều của picture)", "phonetic": "/ˈpɪk.tʃəz/", "type": "n (plural)"}, "played": {"meaning": "đã chơi (quá khứ của play)", "phonetic": "/pleɪd/", "type": "v (past)"}, "playground": {"meaning": "sân chơi", "phonetic": "/ˈpleɪ.ɡraʊnd/", "type": "n"}, "pool": {"meaning": "hồ bơi", "phonetic": "/puːl/", "type": "n"}, "put": {"meaning": "đặt, để", "phonetic": "/pʊt/", "type": "v"}, "relative": {"meaning": "họ hàng, người thân", "phonetic": "/ˈrel.ə.tɪv/", "type": "n"}, "remembered": {"meaning": "đã nhớ (quá khứ của remember)", "phonetic": "/rɪˈmem.bəd/", "type": "v (past)"}, "rivers": {"meaning": "những dòng sông (số nhiều của river)", "phonetic": "/ˈrɪv.əz/", "type": "n (plural)"}, "rocks": {"meaning": "những tảng đá (số nhiều của rock)", "phonetic": "/rɒks/", "type": "n (plural)"}, "rooms": {"meaning": "những căn phòng (số nhiều của room)", "phonetic": "/ruːmz/", "type": "n (plural)"}, "rubber": {"meaning": "cục tẩy", "phonetic": "/ˈrʌb.ər/", "type": "n"}, "shared": {"meaning": "đã chia sẻ (quá khứ của share)", "phonetic": "/ʃeəd/", "type": "v (past)"}, "shops": {"meaning": "những cửa hàng (số nhiều của shop)", "phonetic": "/ʃɒps/", "type": "n (plural)"}, "shoulder": {"meaning": "bờ vai", "phonetic": "/ˈʃəʊl.dər/", "type": "n"}, "shoulders": {"meaning": "đôi vai (số nhiều của shoulder)", "phonetic": "/ˈʃəʊl.dəz/", "type": "n (plural)"}, "slim": {"meaning": "mảnh khảnh, thon thả", "phonetic": "/slɪm/", "type": "adj"}, "smiled": {"meaning": "đã mỉm cười (quá khứ của smile)", "phonetic": "/smaɪld/", "type": "v (past)"}, "sofa": {"meaning": "ghế sô-pha", "phonetic": "/ˈsəʊ.fə/", "type": "n"}, "sofas": {"meaning": "những ghế sô-pha (số nhiều của sofa)", "phonetic": "/ˈsəʊ.fəz/", "type": "n (plural)"}, "stayed": {"meaning": "đã ở lại (quá khứ của stay)", "phonetic": "/steɪd/", "type": "v (past)"}, "strange": {"meaning": "kỳ lạ", "phonetic": "/streɪndʒ/", "type": "adj"}, "studied": {"meaning": "đã học (quá khứ của study)", "phonetic": "/ˈstʌd.id/", "type": "v (past)"}, "subject": {"meaning": "môn học", "phonetic": "/ˈsʌb.dʒɪkt/", "type": "n"}, "subjects": {"meaning": "các môn học (số nhiều của subject)", "phonetic": "/ˈsʌb.dʒɪkts/", "type": "n (plural)"}, "suncream": {"meaning": "kem chống nắng", "phonetic": "/ˈsʌn.kriːm/", "type": "n"}, "swim": {"meaning": "bơi lội", "phonetic": "/swɪm/", "type": "v"}, "thank": {"meaning": "cảm ơn", "phonetic": "/θæŋk/", "type": "v"}, "thin": {"meaning": "gầy, mảnh", "phonetic": "/θɪn/", "type": "adj"}, "throw": {"meaning": "ném, vứt", "phonetic": "/θrəʊ/", "type": "v"}, "together": {"meaning": "cùng nhau", "phonetic": "/təˈɡeð.ər/", "type": "adv"}, "uniform": {"meaning": "đồng phục", "phonetic": "/ˈjuː.nɪ.fɔːm/", "type": "n"}, "uniforms": {"meaning": "những bộ đồng phục (số nhiều của uniform)", "phonetic": "/ˈjuː.nɪ.fɔːmz/", "type": "n (plural)"}, "upstairs": {"meaning": "ở tầng trên", "phonetic": "/ˌʌpˈsteəz/", "type": "adv"}, "visited": {"meaning": "đã thăm (quá khứ của visit)", "phonetic": "/ˈvɪz.ɪ.tɪd/", "type": "v (past)"}, "walked": {"meaning": "đã đi bộ (quá khứ của walk)", "phonetic": "/wɔːkt/", "type": "v (past)"}, "wanted": {"meaning": "đã muốn (quá khứ của want)", "phonetic": "/ˈwɒn.tɪd/", "type": "v (past)"}, "wardrobe": {"meaning": "tủ quần áo", "phonetic": "/ˈwɔː.drəʊb/", "type": "n"}, "washed": {"meaning": "đã rửa, giặt (quá khứ của wash)", "phonetic": "/wɒʃt/", "type": "v (past)"}, "watched": {"meaning": "đã xem (quá khứ của watch)", "phonetic": "/wɒtʃt/", "type": "v (past)"}, "waterfall": {"meaning": "thác nước", "phonetic": "/ˈwɔː.tə.fɔːl/", "type": "n"}, "wish": {"meaning": "ước, chúc", "phonetic": "/wɪʃ/", "type": "v/n"}, "wished": {"meaning": "đã chúc/ước (quá khứ của wish)", "phonetic": "/wɪʃt/", "type": "v (past)"}, "wishes": {"meaning": "lời chúc (số nhiều của wish)", "phonetic": "/ˈwɪʃ.ɪz/", "type": "n/v"}};
+
+function lookupOfflineDict(rawWord) {
+  if (!rawWord) return null;
+  const word = rawWord.toLowerCase().trim().replace(/^[^a-z]+|[^a-z]+$/g, '');
+  if (!word) return null;
+
+  if (masterDict[word]) return { ...masterDict[word], word: word };
+
+  // Stemming rules
+  if (word.endsWith('ies') && masterDict[word.slice(0, -3) + 'y']) {
+    const root = word.slice(0, -3) + 'y';
+    return { ...masterDict[root], word: word, note: `(Dạng của từ gốc "${root}")` };
+  }
+  if (word.endsWith('es') && masterDict[word.slice(0, -2)]) {
+    const root = word.slice(0, -2);
+    return { ...masterDict[root], word: word, note: `(Dạng của từ gốc "${root}")` };
+  }
+  if (word.endsWith('s') && !word.endsWith('ss') && masterDict[word.slice(0, -1)]) {
+    const root = word.slice(0, -1);
+    return { ...masterDict[root], word: word, note: `(Dạng của từ gốc "${root}")` };
+  }
+  if (word.endsWith('ing')) {
+    let base = word.slice(0, -3);
+    if (masterDict[base]) return { ...masterDict[base], word: word, note: `(Dạng V-ing của "${base}")` };
+    if (masterDict[base + 'e']) return { ...masterDict[base + 'e'], word: word, note: `(Dạng V-ing của "${base + 'e'}")` };
+    if (base.length > 2 && base[base.length - 1] === base[base.length - 2] && masterDict[base.slice(0, -1)]) {
+      return { ...masterDict[base.slice(0, -1)], word: word, note: `(Dạng V-ing của "${base.slice(0, -1)}")` };
+    }
+  }
+  if (word.endsWith('ed')) {
+    let base = word.slice(0, -2);
+    if (masterDict[base]) return { ...masterDict[base], word: word, note: `(Quá khứ / phân từ của "${base}")` };
+    if (masterDict[base + 'd']) return { ...masterDict[base + 'd'], word: word, note: `(Quá khứ / phân từ của "${base + 'd'}")` };
+    if (word.endsWith('ied') && masterDict[word.slice(0, -3) + 'y']) {
+      return { ...masterDict[word.slice(0, -3) + 'y'], word: word, note: `(Quá khứ / phân từ của "${word.slice(0, -3) + 'y'}")` };
+    }
+  }
+  if (word.endsWith('er')) {
+    let base = word.slice(0, -2);
+    if (masterDict[base]) return { ...masterDict[base], word: word, note: `(So sánh hơn của "${base}")` };
+    if (masterDict[base + 'e']) return { ...masterDict[base + 'e'], word: word, note: `(So sánh hơn của "${base + 'e'}")` };
+    if (word.endsWith('ier') && masterDict[word.slice(0, -3) + 'y']) {
+      return { ...masterDict[word.slice(0, -3) + 'y'], word: word, note: `(So sánh hơn của "${word.slice(0, -3) + 'y'}")` };
+    }
+  }
+  if (word.endsWith('est')) {
+    let base = word.slice(0, -3);
+    if (masterDict[base]) return { ...masterDict[base], word: word, note: `(So sánh nhất của "${base}")` };
+    if (masterDict[base + 'e']) return { ...masterDict[base + 'e'], word: word, note: `(So sánh nhất của "${base + 'e'}")` };
+    if (word.endsWith('iest') && masterDict[word.slice(0, -4) + 'y']) {
+      return { ...masterDict[word.slice(0, -4) + 'y'], word: word, note: `(So sánh nhất của "${word.slice(0, -4) + 'y'}")` };
+    }
+  }
+  if (word.endsWith('ly')) {
+    let base = word.slice(0, -2);
+    if (masterDict[base]) return { ...masterDict[base], word: word, note: `(Trạng từ của "${base}")` };
+    if (word.endsWith('ily') && masterDict[word.slice(0, -3) + 'y']) {
+      return { ...masterDict[word.slice(0, -3) + 'y'], word: word, note: `(Trạng từ của "${word.slice(0, -3) + 'y'}")` };
+    }
+  }
+
+  // Fallback
+  return {
+    word: rawWord,
+    meaning: "Từ vựng tiếng Anh (bấm loa để nghe phát âm)",
+    phonetic: "",
+    type: "vocabulary"
+  };
+}
+
+let currentDictWord = '';
+
+function speakWordText(text) {
+  if (!('speechSynthesis' in window)) return;
+  window.speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(text);
+  u.lang = 'en-US';
+  u.rate = 0.85;
+  const voices = window.speechSynthesis.getVoices();
+  const enVoice = voices.find(v => (v.name.includes('Natural') || v.name.includes('Google') || v.name.includes('Jenny') || v.name.includes('Zira') || v.name.includes('Female')) && v.lang.startsWith('en'))
+               || voices.find(v => v.lang.startsWith('en-US'))
+               || voices.find(v => v.lang.startsWith('en'));
+  if (enVoice) u.voice = enVoice;
+  window.speechSynthesis.speak(u);
+}
+
+function openGlobalDict(word) {
+  if (!word || word.length < 2) return;
+  const def = lookupOfflineDict(word);
+  if (!def) return;
+
+  currentDictWord = def.word || word;
+
+  // Dừng bài tập audio nếu đang phát
+  if (typeof stopSentenceAudio === 'function') {
+    try { stopSentenceAudio(); } catch(e) {}
+  }
+  document.querySelectorAll('audio').forEach(a => {
+    try { a.pause(); } catch(e) {}
+  });
+
+  // PHÁT ÂM LIỀN KHI CLICK!
+  speakWordText(currentDictWord);
+
+  const popup = document.getElementById('globalDictPopup');
+  if (popup) {
+    const wordEl = popup.querySelector('.dict-title') || document.getElementById('globalDictWord');
+    const typeEl = popup.querySelector('.dict-badge') || document.getElementById('globalDictType');
+    const ipaEl = popup.querySelector('.dict-ipa') || document.getElementById('globalDictPhonetic');
+    const meaningEl = popup.querySelector('.dict-meaning') || document.getElementById('globalDictMeaning');
+    const noteEl = popup.querySelector('.dict-note') || document.getElementById('globalDictNote');
+
+    if (wordEl) wordEl.textContent = currentDictWord;
+    if (typeEl) {
+      typeEl.textContent = def.type ? def.type : '';
+      typeEl.style.display = def.type ? 'inline-block' : 'none';
+    }
+    if (ipaEl) {
+      ipaEl.textContent = def.phonetic || '';
+      ipaEl.style.display = def.phonetic ? 'block' : 'none';
+    }
+    if (meaningEl) meaningEl.textContent = def.meaning || '(Đang cập nhật nghĩa)';
+    if (noteEl) {
+      noteEl.textContent = def.note || '';
+      noteEl.style.display = def.note ? 'block' : 'none';
+    }
+  }
+
+  // Cập nhật cả old elements nếu file có sẵn
+  const oldWord = document.getElementById('dictWord');
+  if (oldWord) oldWord.textContent = currentDictWord;
+  const oldType = document.getElementById('dictType');
+  if (oldType) oldType.textContent = def.type || '';
+  const oldIpa = document.getElementById('dictPhonetic');
+  if (oldIpa) oldIpa.textContent = def.phonetic || '';
+  const oldMeaning = document.getElementById('dictMeaning');
+  if (oldMeaning) oldMeaning.textContent = def.meaning || '';
+
+  const overlay = document.getElementById('globalDictOverlay');
+  if (overlay) overlay.style.display = 'block';
+  if (popup) popup.classList.add('show');
+}
+
+function closeGlobalDict() {
+  const overlay = document.getElementById('globalDictOverlay');
+  const popup = document.getElementById('globalDictPopup');
+  if (overlay) overlay.style.display = 'none';
+  if (popup) popup.classList.remove('show');
+
+  const oldPopup = document.getElementById('dictionaryPopup');
+  if (oldPopup) oldPopup.classList.remove('show');
+  const mainOverlay = document.getElementById('mainOverlay');
+  if (mainOverlay) mainOverlay.style.display = 'none';
+}
+
+function speakCurrentDictWord() {
+  if (currentDictWord) speakWordText(currentDictWord);
+}
+
+window.showDictionaryModal = function(word) { openGlobalDict(word); };
+window.showDict = function(word) { openGlobalDict(word); };
+window.openGlobalDict = openGlobalDict;
+window.closeGlobalDict = closeGlobalDict;
+window.speakCurrentDictWord = speakCurrentDictWord;
+
+window.addEventListener('keydown', function(e) {
+  if (e.key === 'Escape') closeGlobalDict();
+});
+
+document.addEventListener('click', function(e) {
+  if (e.target.closest('#globalDictPopup, #globalDictOverlay, .dict-popup-card, #dictionaryPopup')) return;
+  if (e.target.closest('button, select, input, option, audio, canvas, .speaker-btn, .action-btn, .footer-btn, .btn-util, .nav-btn, .dict-btn, #volume-slider, #penCanvas, .custom-select-wrapper, [role="button"]')) {
+    return;
+  }
+  if (typeof penEnabled !== 'undefined' && penEnabled) return;
+  if (typeof isDrawing !== 'undefined' && isDrawing) return;
+
+  let word = '';
+  if (document.caretRangeFromPoint) {
+    const range = document.caretRangeFromPoint(e.clientX, e.clientY);
+    if (range && range.startContainer && range.startContainer.nodeType === Node.TEXT_NODE) {
+      const text = range.startContainer.textContent;
+      let start = range.startOffset;
+      let end = range.startOffset;
+      while (start > 0 && /[a-zA-Z'’-]/.test(text[start - 1])) start--;
+      while (end < text.length && /[a-zA-Z'’-]/.test(text[end])) end++;
+      word = text.slice(start, end).trim();
+    }
+  } else if (document.caretPositionFromPoint) {
+    const pos = document.caretPositionFromPoint(e.clientX, e.clientY);
+    if (pos && pos.offsetNode && pos.offsetNode.nodeType === Node.TEXT_NODE) {
+      const text = pos.offsetNode.textContent;
+      let start = pos.offset;
+      let end = pos.offset;
+      while (start > 0 && /[a-zA-Z'’-]/.test(text[start - 1])) start--;
+      while (end < text.length && /[a-zA-Z'’-]/.test(text[end])) end++;
+      word = text.slice(start, end).trim();
+    }
+  }
+
+  if (!word && e.target.classList && e.target.classList.contains('word')) {
+    word = e.target.textContent;
+  }
+
+  word = word.replace(/^[^a-zA-Z]+|[^a-zA-Z]+$/g, '');
+  if (word && word.length >= 2 && !/^\d+$/.test(word)) {
+    if (/[àáạảãâầấậẩẫăằắặẳẵèéẹẻẽêềếệểễìíịỉĩòóọỏõôồốộổỗơờớợởỡùúụủũưừứựửữỳýỵỷỹđ]/i.test(word)) return;
+    openGlobalDict(word);
+  }
+});
+</script>
+<!-- END OFFLINE DICTIONARY MODULE -->
+
+
+  <a id="btnPortalHome" href="../index.html" style="position:fixed;bottom:14px;left:14px;z-index:9999;text-decoration:none;background:#1d4ed8;color:#fff;font-family:'Segoe UI',Arial,sans-serif;font-weight:700;font-size:13px;padding:8px 14px;border-radius:999px;box-shadow:0 4px 12px rgba(29,78,216,0.3);">📚 MỤC LỤC</a>
+</body>
+</html>

@@ -1,0 +1,1766 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>SORT THE TIME – WHICH TENSE? | Present Simple vs Present Continuous</title>
+  <script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=Lj6B8arRINegq44tE-vQ8EtrvpLM4pJhhpzLp_9Gy94Cx9TijeKPjFFqifkF-FI9--JBhHHuK75lCAkrw-EiYg7a5J2XYfsRVLojO0lEccX2crX_G8uOxct1YbEDkUQo6QdUmL6W5J7WyW0A81EkQJAoiIx4fXfPBVWwPgiPCnhcImWKIKbcLEiepXlfoS_2G54FlPEf0AamOqIxkJ-4EhSo90KivICqk0yJ1Mf_bzUdYPgrHDK13HqibQmY0rsCbLioE4529tzDbE6D_fxHmRgaVkBWI0qAPlJ5rkgiYeRbQJIIJpTLmzKKZLpyEfNGmHUERaL9DlQ8LpcFuGpebw" charset="UTF-8"></script><link rel="stylesheet" crossorigin="anonymous" href="https://gc.kis.v2.scr.kaspersky-labs.com/E3E8934C-235A-4B0E-825A-35A08381A191/abn/main.css?attr=aHR0cHM6Ly9jb250cmlidXRpb24udXNlcmNvbnRlbnQuZ29vZ2xlLmNvbS9kb3dubG9hZD9jPUNneGlZWEprWDNOMGIzSmhaMlVTVUJJTmNtVnpjRzl1YzJWZlpHRjBZUm9fQ2pBNE9UQm1OemN3TkdObE5qZGhOMkk1TURBd05qWXlZbVpoTmpVMk5qRmtNREF6WXpsalpERTRZelF5WW1Rell6a1NDeElIRU5TT3lmWGRIUmdCJmZpbGVuYW1lPXNvcnQtdGhlLXRpbWUuaHRtbCZvcGk9MTAzMTM1MDUw"/><style>
+    :root {
+      --bg-outer: #e8f4fd;
+      --bg-stage: #ffffff;
+      --primary: #2563eb;
+      --simple-main: #16a34a;
+      --simple-dark: #15803d;
+      --simple-light: #dcfce7;
+      --simple-border: #86efac;
+      --cont-main: #0284c7;
+      --cont-dark: #0369a1;
+      --cont-light: #e0f2fe;
+      --cont-border: #7dd3fc;
+      --accent-orange: #f97316;
+      --accent-amber: #f59e0b;
+      --wrong-main: #dc2626;
+      --wrong-light: #fee2e2;
+      --text-dark: #1e293b;
+      --text-muted: #64748b;
+      --shadow-soft: 0 10px 25px rgba(15, 23, 42, 0.08);
+      --shadow-card: 0 4px 0 rgba(15, 23, 42, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: linear-gradient(135deg, #e0f2fe 0%, #f0fdf4 50%, #fef9c3 100%);
+      font-family: "UTM Avo", "Segoe UI", "Trebuchet MS", Arial, sans-serif;
+      color: var(--text-dark);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      user-select: none;
+      touch-action: none;
+    }
+
+    /* 16:9 Stage with responsive scaling */
+    #game-stage {
+      position: relative;
+      width: 1280px;
+      height: 720px;
+      background: linear-gradient(180deg, #ffffff 0%, #f8fbff 100%);
+      border-radius: 24px;
+      border: 3px solid #bae6fd;
+      box-shadow: 0 22px 60px rgba(2, 132, 199, 0.18);
+      overflow: hidden;
+      transform-origin: center center;
+      display: flex;
+      flex-direction: column;
+    }
+
+    /* ================= HEADER ================= */
+    .top-header {
+      height: 74px;
+      padding: 0 24px;
+      background: #ffffff;
+      border-bottom: 2.5px solid #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-shrink: 0;
+      z-index: 10;
+    }
+
+    .brand-group {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-title {
+      font-size: 25px;
+      font-weight: 800;
+      color: #0f172a;
+      letter-spacing: 0.5px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .brand-pill {
+      font-size: 13px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: #eff6ff;
+      color: #1d4ed8;
+      border: 1.5px solid #bfdbfe;
+    }
+
+    .stats-bar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .stat-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 15px;
+      border-radius: 999px;
+      font-size: 16px;
+      font-weight: 700;
+      background: #f8fafc;
+      border: 2px solid #e2e8f0;
+      color: var(--text-dark);
+    }
+
+    .stat-badge.score {
+      background: #fef9c3;
+      border-color: #fde047;
+      color: #a16207;
+    }
+
+    .stat-badge.progress {
+      background: #e0f2fe;
+      border-color: #7dd3fc;
+      color: #0369a1;
+    }
+
+    .stat-badge.timer {
+      background: #ffedd5;
+      border-color: #fdba74;
+      color: #c2410c;
+      display: none;
+    }
+
+    .stat-badge.timer.visible {
+      display: inline-flex;
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .hdr-btn {
+      height: 44px;
+      padding: 0 18px;
+      border-radius: 14px;
+      border: 2px solid #cbd5e1;
+      background: #f8fafc;
+      color: #1e293b;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: transform 0.12s, background 0.15s, border-color 0.15s;
+    }
+
+    .hdr-btn:hover {
+      background: #e2e8f0;
+      transform: translateY(-1px);
+    }
+
+    .hdr-btn:active {
+      transform: translateY(1px);
+    }
+
+    .hdr-btn.restart {
+      background: #fff7ed;
+      border-color: #fdba74;
+      color: #c2410c;
+    }
+
+    .hdr-btn.restart:hover {
+      background: #ffedd5;
+    }
+
+    .hdr-btn.next {
+      background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+      border-color: transparent;
+      color: #ffffff;
+    }
+
+    .hdr-btn.next:hover {
+      background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+    }
+
+    /* ================= SCREENS ================= */
+    .screen {
+      flex: 1;
+      display: none;
+      flex-direction: column;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .screen.active {
+      display: flex;
+    }
+
+    /* ================= MENU SCREEN ================= */
+    .menu-screen {
+      padding: 28px 44px;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: radial-gradient(circle at 15% 20%, #dcfce7 0%, transparent 40%),
+                  radial-gradient(circle at 85% 20%, #e0f2fe 0%, transparent 40%),
+                  radial-gradient(circle at 50% 90%, #fef9c3 0%, transparent 45%);
+    }
+
+    .menu-title {
+      margin: 0;
+      font-size: 48px;
+      font-weight: 800;
+      color: #0f172a;
+      letter-spacing: 1px;
+    }
+
+    .menu-subtitle {
+      margin: 8px 0 24px;
+      font-size: 21px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .menu-tenses-preview {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px;
+      width: 100%;
+      max-width: 960px;
+      margin-bottom: 26px;
+    }
+
+    .tense-preview-card {
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 16px 22px;
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      text-align: left;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .tense-preview-card.simple {
+      border: 3px solid var(--simple-border);
+      background: linear-gradient(135deg, #ffffff 0%, #f0fdf4 100%);
+    }
+
+    .tense-preview-card.cont {
+      border: 3px solid var(--cont-border);
+      background: linear-gradient(135deg, #ffffff 0%, #f0f9ff 100%);
+    }
+
+    .tense-preview-card h3 {
+      margin: 0 0 4px;
+      font-size: 22px;
+    }
+
+    .tense-preview-card.simple h3 { color: var(--simple-dark); }
+    .tense-preview-card.cont h3 { color: var(--cont-dark); }
+
+    .tense-preview-card p {
+      margin: 0;
+      font-size: 16px;
+      color: #334155;
+      line-height: 1.4;
+    }
+
+    .mode-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+      width: 100%;
+      max-width: 1060px;
+    }
+
+    .mode-btn {
+      background: #ffffff;
+      border-radius: 22px;
+      padding: 22px 20px;
+      border: 3px solid #cbd5e1;
+      cursor: pointer;
+      font-family: inherit;
+      text-align: left;
+      box-shadow: 0 8px 0 rgba(15, 23, 42, 0.08);
+      transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .mode-btn:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 0 rgba(15, 23, 42, 0.1);
+    }
+
+    .mode-btn.r1 { border-color: #4ade80; background: linear-gradient(180deg, #ffffff 0%, #f0fdf4 100%); }
+    .mode-btn.r2 { border-color: #38bdf8; background: linear-gradient(180deg, #ffffff 0%, #f0f9ff 100%); }
+    .mode-btn.r3 { border-color: #fb923c; background: linear-gradient(180deg, #ffffff 0%, #fff7ed 100%); }
+
+    .mode-tag {
+      display: inline-block;
+      align-self: flex-start;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.5px;
+    }
+
+    .r1 .mode-tag { background: #dcfce7; color: #15803d; }
+    .r2 .mode-tag { background: #e0f2fe; color: #0369a1; }
+    .r3 .mode-tag { background: #ffedd5; color: #c2410c; }
+
+    .mode-title {
+      font-size: 24px;
+      font-weight: 800;
+      color: #0f172a;
+    }
+
+    .mode-desc {
+      font-size: 16px;
+      color: #475569;
+      line-height: 1.4;
+    }
+
+    /* ================= PLAY SCREEN ================= */
+    .play-screen {
+      padding: 14px 22px 16px;
+      gap: 12px;
+    }
+
+    /* Top Instruction / Hint Strip */
+    .hint-strip {
+      min-height: 44px;
+      background: #eff6ff;
+      border: 2px solid #bfdbfe;
+      border-radius: 14px;
+      padding: 8px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 16px;
+      font-weight: 600;
+      color: #1e3a8a;
+      flex-shrink: 0;
+    }
+
+    .hint-strip.hidden {
+      display: none;
+    }
+
+    /* Two Drop Columns */
+    .columns-area {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      min-height: 0;
+    }
+
+    .drop-column {
+      border-radius: 22px;
+      padding: 14px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
+      cursor: pointer;
+      position: relative;
+      min-height: 0;
+    }
+
+    .drop-column.simple {
+      background: linear-gradient(180deg, #f0fdf4 0%, #dcfce7 100%);
+      border: 3.5px solid var(--simple-border);
+    }
+
+    .drop-column.continuous {
+      background: linear-gradient(180deg, #f0f9ff 0%, #e0f2fe 100%);
+      border: 3.5px solid var(--cont-border);
+    }
+
+    .drop-column.drag-over {
+      transform: scale(1.015);
+      box-shadow: 0 0 0 6px rgba(59, 130, 246, 0.25);
+    }
+
+    .drop-column.simple.drag-over {
+      border-color: var(--simple-main);
+      box-shadow: 0 0 0 6px rgba(22, 163, 74, 0.25);
+    }
+
+    .drop-column.continuous.drag-over {
+      border-color: var(--cont-main);
+      box-shadow: 0 0 0 6px rgba(2, 132, 199, 0.25);
+    }
+
+    .drop-column.click-target {
+      animation: pulseTarget 1.1s infinite;
+    }
+
+    @keyframes pulseTarget {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.25); }
+      50% { box-shadow: 0 0 0 7px rgba(37, 99, 235, 0.18); }
+    }
+
+    .col-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      background: rgba(255, 255, 255, 0.88);
+      border-radius: 16px;
+      padding: 10px 14px;
+      flex-shrink: 0;
+    }
+
+    .col-icon {
+      width: 64px;
+      height: 64px;
+      flex-shrink: 0;
+    }
+
+    .col-title-wrap {
+      flex: 1;
+    }
+
+    .col-title {
+      font-size: 24px;
+      font-weight: 800;
+      margin: 0;
+    }
+
+    .simple .col-title { color: var(--simple-dark); }
+    .continuous .col-title { color: var(--cont-dark); }
+
+    .col-sub {
+      font-size: 14px;
+      color: #475569;
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .col-count {
+      font-size: 16px;
+      font-weight: 800;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: #ffffff;
+    }
+
+    .simple .col-count { color: var(--simple-dark); border: 2px solid var(--simple-border); }
+    .continuous .col-count { color: var(--cont-dark); border: 2px solid var(--cont-border); }
+
+    .sorted-tray {
+      flex: 1;
+      display: flex;
+      flex-wrap: wrap;
+      align-content: flex-start;
+      gap: 8px;
+      padding: 8px;
+      background: rgba(255, 255, 255, 0.55);
+      border-radius: 16px;
+      border: 2px dashed rgba(100, 116, 139, 0.28);
+      overflow-y: auto;
+    }
+
+    .sorted-chip {
+      padding: 7px 14px;
+      border-radius: 12px;
+      font-size: 18px;
+      font-weight: 700;
+      background: #ffffff;
+      box-shadow: 0 3px 0 rgba(0, 0, 0, 0.08);
+      animation: chipPop 0.28s cubic-bezier(0.34, 1.56, 0.64, 1);
+    }
+
+    .simple .sorted-chip {
+      color: var(--simple-dark);
+      border: 2px solid var(--simple-main);
+    }
+
+    .continuous .sorted-chip {
+      color: var(--cont-dark);
+      border: 2px solid var(--cont-main);
+    }
+
+    @keyframes chipPop {
+      from { transform: scale(0.6); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+
+    /* ================= CARD DECK (BOTTOM) ================= */
+    .deck-area {
+      background: #ffffff;
+      border: 3px solid #cbd5e1;
+      border-radius: 20px;
+      padding: 12px 16px;
+      min-height: 168px;
+      max-height: 196px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      flex-shrink: 0;
+      box-shadow: var(--shadow-soft);
+      position: relative;
+    }
+
+    .deck-cards {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: 10px;
+      width: 100%;
+    }
+
+    .word-card {
+      padding: 11px 20px;
+      border-radius: 14px;
+      background: linear-gradient(180deg, #ffffff 0%, #f8fafc 100%);
+      border: 2.5px solid #94a3b8;
+      font-size: 21px;
+      font-weight: 800;
+      color: #0f172a;
+      cursor: grab;
+      box-shadow: var(--shadow-card);
+      transition: transform 0.14s, border-color 0.14s, background 0.14s, box-shadow 0.14s;
+      touch-action: none;
+    }
+
+    .word-card:hover {
+      border-color: #3b82f6;
+      background: #eff6ff;
+      transform: translateY(-2px);
+    }
+
+    .word-card.selected {
+      border-color: #2563eb;
+      background: #dbeafe;
+      color: #1d4ed8;
+      transform: translateY(-4px) scale(1.05);
+      box-shadow: 0 8px 18px rgba(37, 99, 235, 0.28);
+    }
+
+    .word-card.single-mode {
+      font-size: 32px;
+      padding: 18px 42px;
+      border-width: 3.5px;
+      border-color: #3b82f6;
+      background: linear-gradient(180deg, #ffffff 0%, #eff6ff 100%);
+    }
+
+    .word-card.dragging-origin {
+      opacity: 0.35;
+    }
+
+    .word-card.shake {
+      animation: shakeAnim 0.4s ease;
+      border-color: var(--wrong-main);
+      background: var(--wrong-light);
+    }
+
+    @keyframes shakeAnim {
+      0%, 100% { transform: translateX(0); }
+      20% { transform: translateX(-10px); }
+      40% { transform: translateX(10px); }
+      60% { transform: translateX(-8px); }
+      80% { transform: translateX(8px); }
+    }
+
+
+    .word-card {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .sorted-chip {
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: transform 0.12s, box-shadow 0.12s;
+    }
+
+    .sorted-chip:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    /* ================= VIETNAMESE MEANING POPUP ================= */
+    #meaning-popup {
+      position: absolute;
+      z-index: 800;
+      width: 340px;
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 16px 18px;
+      border: 3px solid #3b82f6;
+      box-shadow: 0 18px 40px rgba(15, 23, 42, 0.24);
+      display: none;
+      text-align: left;
+    }
+
+    #meaning-popup.visible {
+      display: block;
+      animation: popScale 0.16s ease-out;
+    }
+
+    @keyframes popScale {
+      from { opacity: 0; transform: scale(0.92); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    .mp-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .mp-word {
+      font-size: 24px;
+      font-weight: 800;
+      color: #1e3a8a;
+    }
+
+    .mp-close {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      border: none;
+      background: #f1f5f9;
+      color: #475569;
+      font-size: 16px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+
+    .mp-actions {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .mp-speak {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: none;
+      background: #dbeafe;
+      color: #1d4ed8;
+      font-size: 16px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.15s, color 0.15s, transform 0.12s;
+    }
+
+    .mp-speak:hover {
+      background: #2563eb;
+      color: #ffffff;
+      transform: scale(1.1);
+    }
+
+    .hdr-btn.sound-off {
+      background: #fee2e2;
+      border-color: #fca5a5;
+      color: #b91c1c;
+    }
+
+    .mp-close:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+    }
+
+    .mp-ipa {
+      font-size: 15px;
+      font-weight: 600;
+      color: #0284c7;
+      margin-bottom: 8px;
+    }
+
+    .mp-vi {
+      font-size: 19px;
+      font-weight: 800;
+      color: #0f172a;
+      background: #fef9c3;
+      border: 2px solid #fde047;
+      border-radius: 12px;
+      padding: 8px 12px;
+      margin-bottom: 0;
+    }
+
+    /* Floating Drag Ghost */
+    #drag-ghost {
+      position: fixed;
+      z-index: 9999;
+      pointer-events: none;
+      display: none;
+      padding: 12px 24px;
+      border-radius: 16px;
+      background: #dbeafe;
+      border: 3px solid #2563eb;
+      color: #1e3a8a;
+      font-size: 24px;
+      font-weight: 800;
+      box-shadow: 0 18px 36px rgba(37, 99, 235, 0.32);
+      transform: translate(-50%, -50%) rotate(-2deg) scale(1.06);
+    }
+
+    /* ================= FEEDBACK TOAST & STAR BURST ================= */
+    .feedback-banner {
+      position: absolute;
+      top: 12px;
+      left: 50%;
+      transform: translateX(-50%) translateY(-20px);
+      z-index: 500;
+      padding: 12px 26px;
+      border-radius: 18px;
+      font-size: 19px;
+      font-weight: 700;
+      box-shadow: 0 14px 32px rgba(15, 23, 42, 0.2);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s, transform 0.2s;
+      max-width: 82%;
+      text-align: center;
+    }
+
+    .feedback-banner.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    .feedback-banner.correct {
+      background: #16a34a;
+      color: #ffffff;
+      border: 3px solid #bbf7d0;
+    }
+
+    .feedback-banner.wrong {
+      background: #fff1f2;
+      color: #b91c1c;
+      border: 3px solid #f87171;
+    }
+
+    .star-particle {
+      position: absolute;
+      z-index: 600;
+      pointer-events: none;
+      font-size: 28px;
+      animation: starFly 0.85s ease-out forwards;
+    }
+
+    @keyframes starFly {
+      0% { transform: translate(0, 0) scale(0.4) rotate(0deg); opacity: 1; }
+      100% { transform: translate(var(--tx), var(--ty)) scale(1.3) rotate(180deg); opacity: 0; }
+    }
+
+    /* ================= RESULT SCREEN ================= */
+    .result-screen {
+      padding: 24px 44px;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background: radial-gradient(circle at top, #fef9c3 0%, transparent 45%),
+                  linear-gradient(180deg, #ffffff 0%, #f0f9ff 100%);
+    }
+
+    .result-title {
+      margin: 0 0 6px;
+      font-size: 40px;
+      font-weight: 800;
+      color: #0f172a;
+    }
+
+    .result-sub {
+      margin: 0 0 20px;
+      font-size: 19px;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .result-stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 210px);
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .res-card {
+      background: #ffffff;
+      border-radius: 20px;
+      padding: 16px 12px;
+      border: 3px solid #e2e8f0;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .res-val {
+      font-size: 40px;
+      font-weight: 800;
+    }
+
+    .res-lbl {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    .res-card.score .res-val { color: #d97706; }
+    .res-card.correct .res-val { color: var(--simple-main); }
+    .res-card.wrong .res-val { color: var(--wrong-main); }
+    .res-card.acc .res-val { color: var(--primary); }
+
+    .wrong-review-box {
+      width: 100%;
+      max-width: 960px;
+      max-height: 190px;
+      overflow-y: auto;
+      background: #ffffff;
+      border: 2.5px solid #fecaca;
+      border-radius: 18px;
+      padding: 14px 20px;
+      text-align: left;
+      margin-bottom: 22px;
+    }
+
+    .wrong-review-box.perfect {
+      border-color: #86efac;
+      background: #f0fdf4;
+      text-align: center;
+      color: #15803d;
+      font-size: 20px;
+      font-weight: 700;
+    }
+
+    .wrong-review-title {
+      font-size: 16px;
+      font-weight: 800;
+      color: #b91c1c;
+      margin-bottom: 10px;
+    }
+
+    .wrong-item-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 7px 12px;
+      border-radius: 10px;
+      background: #fff5f5;
+      margin-bottom: 6px;
+      font-size: 16px;
+    }
+
+    .wrong-item-word {
+      font-weight: 800;
+      color: #0f172a;
+      min-width: 150px;
+    }
+
+    .wrong-item-tense {
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 14px;
+    }
+
+    .wrong-item-tense.simple { background: #dcfce7; color: #15803d; }
+    .wrong-item-tense.continuous { background: #e0f2fe; color: #0369a1; }
+
+    .result-actions {
+      display: flex;
+      gap: 16px;
+    }
+
+    .big-btn {
+      padding: 15px 38px;
+      border-radius: 999px;
+      border: none;
+      font-family: inherit;
+      font-size: 20px;
+      font-weight: 800;
+      cursor: pointer;
+      transition: transform 0.14s, box-shadow 0.14s;
+    }
+
+    .big-btn.primary {
+      background: linear-gradient(135deg, #22c55e 0%, #15803d 100%);
+      color: #ffffff;
+      box-shadow: 0 8px 20px rgba(21, 128, 61, 0.3);
+    }
+
+    .big-btn.secondary {
+      background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+      color: #ffffff;
+      box-shadow: 0 8px 20px rgba(29, 78, 216, 0.28);
+    }
+
+    .big-btn:hover {
+      transform: translateY(-2px);
+    }
+  </style>
+</head>
+<body>
+  <div id="game-stage">
+    <!-- ==================== HEADER ==================== -->
+    <header class="top-header">
+      <div class="brand-group">
+        <div class="brand-title">⏱️ SORT THE TIME</div>
+        <span id="round-pill" class="brand-pill">WHICH TENSE?</span>
+      </div>
+
+      <div class="stats-bar">
+        <div class="stat-badge score">⭐ Điểm: <span id="hdr-score">0</span></div>
+        <div class="stat-badge progress">📋 Hoàn thành: <span id="hdr-progress">0/18</span></div>
+        <div id="hdr-timer-box" class="stat-badge timer">⏳ <span id="hdr-timer">90</span>s</div>
+      </div>
+
+      <div class="header-actions">
+        <button type="button" id="btn-sound" class="hdr-btn" title="Bật/Tắt âm thanh & phát âm">🔊 Âm thanh</button>
+        <button type="button" id="btn-menu" class="hdr-btn">🏠 Menu</button>
+        <button type="button" id="btn-restart" class="hdr-btn restart">↻ Restart</button>
+        <button type="button" id="btn-next" class="hdr-btn next">Next ➔</button>
+      </div>
+    </header>
+
+    <!-- ==================== SCREEN 1: MENU ==================== -->
+    <section id="screen-menu" class="screen menu-screen active">
+      <h1 class="menu-title">SORT THE TIME – WHICH TENSE?</h1>
+      <p class="menu-subtitle">Phân loại 18 dấu hiệu thời gian của Thì Hiện tại đơn &amp; Thì Hiện tại tiếp diễn</p>
+
+      <div class="menu-tenses-preview">
+        <div class="tense-preview-card simple">
+          <!-- Cute 3D Cartoon Calendar & Clock SVG -->
+          <svg width="78" height="78" viewBox="0 0 100 100" aria-hidden="true">
+            <defs>
+              <linearGradient id="calG" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#4ade80"/><stop offset="100%" stop-color="#16a34a"/>
+              </linearGradient>
+            </defs>
+            <rect x="12" y="18" width="76" height="70" rx="16" fill="#ffffff" stroke="#16a34a" stroke-width="5"/>
+            <path d="M12 34 Q12 18 28 18 L72 18 Q88 18 88 34 L88 42 L12 42 Z" fill="url(#calG)"/>
+            <rect x="28" y="10" width="10" height="18" rx="5" fill="#15803d"/>
+            <rect x="62" y="10" width="10" height="18" rx="5" fill="#15803d"/>
+            <circle cx="50" cy="64" r="17" fill="#dcfce7" stroke="#16a34a" stroke-width="4"/>
+            <line x1="50" y1="64" x2="50" y2="53" stroke="#15803d" stroke-width="4" stroke-linecap="round"/>
+            <line x1="50" y1="64" x2="59" y2="64" stroke="#f97316" stroke-width="4" stroke-linecap="round"/>
+          </svg>
+          <div>
+            <h3>PRESENT SIMPLE</h3>
+            <p>Thói quen, lặp đi lặp lại, lịch trình cố định (8 dấu hiệu).</p>
+          </div>
+        </div>
+
+        <div class="tense-preview-card cont">
+          <!-- Cute 3D Cartoon Running Character SVG -->
+          <svg width="78" height="78" viewBox="0 0 100 100" aria-hidden="true">
+            <defs>
+              <radialGradient id="skinC" cx="35%" cy="30%" r="70%">
+                <stop offset="0%" stop-color="#ffe4c4"/><stop offset="100%" stop-color="#f1b487"/>
+              </radialGradient>
+            </defs>
+            <circle cx="50" cy="50" r="44" fill="#e0f2fe"/>
+            <line x1="14" y1="45" x2="28" y2="45" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/>
+            <line x1="10" y1="58" x2="24" y2="58" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/>
+            <line x1="48" y1="64" x2="34" y2="84" stroke="#0369a1" stroke-width="9" stroke-linecap="round"/>
+            <line x1="56" y1="64" x2="74" y2="78" stroke="#0284c7" stroke-width="9" stroke-linecap="round"/>
+            <rect x="38" y="42" width="28" height="28" rx="12" fill="#0ea5e9"/>
+            <line x1="60" y1="48" x2="78" y2="40" stroke="#f8c99e" stroke-width="8" stroke-linecap="round"/>
+            <circle cx="54" cy="27" r="15" fill="url(#skinC)"/>
+            <path d="M39 25 Q44 10 56 11 Q68 12 69 24 Q60 18 52 18 Q44 18 39 25 Z" fill="#4e342e"/>
+            <circle cx="58" cy="27" r="2.2" fill="#1e293b"/>
+            <path d="M54 33 Q59 37 64 33" stroke="#be123c" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+          </svg>
+          <div>
+            <h3>PRESENT CONTINUOUS</h3>
+            <p>Hành động đang diễn ra ngay lúc nói, câu mệnh lệnh (10 dấu hiệu).</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="mode-grid">
+        <button type="button" class="mode-btn r1" data-round="1">
+          <span class="mode-tag">ROUND 1 • EASY</span>
+          <span class="mode-title">Từng thẻ một</span>
+          <span class="mode-desc">Hiển thị từng thẻ từ vựng một, có hướng dẫn tiếng Việt giúp em làm quen dễ dàng.</span>
+        </button>
+
+        <button type="button" class="mode-btn r2" data-round="2">
+          <span class="mode-tag">ROUND 2 • SORT ALL</span>
+          <span class="mode-title">Phân loại tất cả</span>
+          <span class="mode-desc">Hiển thị toàn bộ 18 thẻ đã trộn ngẫu nhiên. Kéo thả hoặc click vào đúng cột!</span>
+        </button>
+
+        <button type="button" class="mode-btn r3" data-round="3">
+          <span class="mode-tag">ROUND 3 • CHALLENGE</span>
+          <span class="mode-title">Thử thách tốc độ</span>
+          <span class="mode-desc">Phân loại nhanh tất cả 18 thẻ có đồng hồ đếm ngược 90 giây và không có gợi ý.</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ==================== SCREEN 2: PLAY ==================== -->
+    <section id="screen-play" class="screen play-screen">
+      <div id="feedback-banner" class="feedback-banner"></div>
+
+      <div id="hint-strip" class="hint-strip">
+        <span id="hint-text">💡 Kéo thả thẻ vào cột đúng, hoặc nhấn chọn thẻ rồi nhấn vào cột PRESENT SIMPLE / PRESENT CONTINUOUS.</span>
+      </div>
+
+      <div class="columns-area">
+        <!-- LEFT COLUMN: PRESENT SIMPLE -->
+        <div id="col-simple" class="drop-column simple" data-tense="simple">
+          <div class="col-header">
+            <svg class="col-icon" viewBox="0 0 100 100" aria-hidden="true">
+              <rect x="12" y="18" width="76" height="70" rx="16" fill="#ffffff" stroke="#16a34a" stroke-width="5"/>
+              <path d="M12 34 Q12 18 28 18 L72 18 Q88 18 88 34 L88 42 L12 42 Z" fill="#22c55e"/>
+              <rect x="28" y="10" width="10" height="18" rx="5" fill="#15803d"/>
+              <rect x="62" y="10" width="10" height="18" rx="5" fill="#15803d"/>
+              <circle cx="50" cy="64" r="17" fill="#dcfce7" stroke="#16a34a" stroke-width="4"/>
+              <line x1="50" y1="64" x2="50" y2="53" stroke="#15803d" stroke-width="4" stroke-linecap="round"/>
+              <line x1="50" y1="64" x2="59" y2="64" stroke="#f97316" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+            <div class="col-title-wrap">
+              <h2 class="col-title">PRESENT SIMPLE</h2>
+              <div class="col-sub">Thì hiện tại đơn (thói quen, lặp lại)</div>
+            </div>
+            <div id="count-simple" class="col-count">0/8</div>
+          </div>
+          <div id="tray-simple" class="sorted-tray"></div>
+        </div>
+
+        <!-- RIGHT COLUMN: PRESENT CONTINUOUS -->
+        <div id="col-continuous" class="drop-column continuous" data-tense="continuous">
+          <div class="col-header">
+            <svg class="col-icon" viewBox="0 0 100 100" aria-hidden="true">
+              <circle cx="50" cy="50" r="44" fill="#e0f2fe"/>
+              <line x1="14" y1="45" x2="28" y2="45" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/>
+              <line x1="10" y1="58" x2="24" y2="58" stroke="#38bdf8" stroke-width="4" stroke-linecap="round"/>
+              <line x1="48" y1="64" x2="34" y2="84" stroke="#0369a1" stroke-width="9" stroke-linecap="round"/>
+              <line x1="56" y1="64" x2="74" y2="78" stroke="#0284c7" stroke-width="9" stroke-linecap="round"/>
+              <rect x="38" y="42" width="28" height="28" rx="12" fill="#0ea5e9"/>
+              <line x1="60" y1="48" x2="78" y2="40" stroke="#f8c99e" stroke-width="8" stroke-linecap="round"/>
+              <circle cx="54" cy="27" r="15" fill="#fde2c4"/>
+              <path d="M39 25 Q44 10 56 11 Q68 12 69 24 Q60 18 52 18 Q44 18 39 25 Z" fill="#4e342e"/>
+              <circle cx="58" cy="27" r="2.2" fill="#1e293b"/>
+              <path d="M54 33 Q59 37 64 33" stroke="#be123c" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+            </svg>
+            <div class="col-title-wrap">
+              <h2 class="col-title">PRESENT CONTINUOUS</h2>
+              <div class="col-sub">Thì hiện tại tiếp diễn (đang diễn ra)</div>
+            </div>
+            <div id="count-continuous" class="col-count">0/10</div>
+          </div>
+          <div id="tray-continuous" class="sorted-tray"></div>
+        </div>
+      </div>
+
+      <!-- BOTTOM CARD DECK -->
+      <div class="deck-area">
+        <div id="deck-cards" class="deck-cards"></div>
+      </div>
+    </section>
+
+    <!-- ==================== SCREEN 3: RESULTS ==================== -->
+    <section id="screen-result" class="screen result-screen">
+      <h2 id="res-title" class="result-title">🎉 HOÀN THÀNH!</h2>
+      <p id="res-sub" class="result-sub"></p>
+
+      <div class="result-stats-grid">
+        <div class="res-card score">
+          <div id="res-score" class="res-val">0</div>
+          <div class="res-lbl">TỔNG ĐIỂM</div>
+        </div>
+        <div class="res-card correct">
+          <div id="res-correct" class="res-val">0</div>
+          <div class="res-lbl">SỐ CÂU ĐÚNG</div>
+        </div>
+        <div class="res-card wrong">
+          <div id="res-wrong" class="res-val">0</div>
+          <div class="res-lbl">SỐ LẦN SAI</div>
+        </div>
+        <div class="res-card acc">
+          <div id="res-acc" class="res-val">0%</div>
+          <div class="res-lbl">TỶ LỆ CHÍNH XÁC</div>
+        </div>
+      </div>
+
+      <div id="wrong-review-box" class="wrong-review-box"></div>
+
+      <div class="result-actions">
+        <button type="button" id="btn-play-again" class="big-btn primary">↻ PLAY AGAIN</button>
+        <button type="button" id="btn-next-round" class="big-btn secondary">NEXT ROUND ➔</button>
+      </div>
+    </section>
+
+    <!-- ==================== VIETNAMESE MEANING POPUP ==================== -->
+    <div id="meaning-popup" role="dialog" aria-label="Nghĩa tiếng Việt">
+      <div class="mp-header">
+        <span id="mp-word" class="mp-word">usually</span>
+        <div class="mp-actions">
+          <button type="button" id="mp-speak" class="mp-speak" title="Nghe phát âm tiếng Anh">🔊</button>
+          <button type="button" id="mp-close" class="mp-close" title="Đóng">✕</button>
+        </div>
+      </div>
+      <div id="mp-ipa" class="mp-ipa">/ˈjuːʒuəli/</div>
+      <div id="mp-vi" class="mp-vi">thường xuyên</div>
+    </div>
+  </div>
+
+  <!-- Floating Drag Ghost -->
+  <div id="drag-ghost"></div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /* =====================================================================
+         1. FIXED 18 TIME MARKERS (EXACT LIST: 8 SIMPLE + 10 CONTINUOUS)
+         ===================================================================== */
+      const ITEMS = [
+        // 8 Present Simple
+        { id: "ps1", text: "every day", tense: "simple", ipa: "/ˈevri deɪ/", vi: "mỗi ngày, hằng ngày", example: "I go to school <b>every day</b>. (Tôi đi học mỗi ngày.)", explanation: '"every day" (mỗi ngày) là dấu hiệu của thì hiện tại đơn, diễn tả thói quen lặp lại hằng ngày.' },
+        { id: "ps2", text: "every week", tense: "simple", ipa: "/ˈevri wiːk/", vi: "mỗi tuần, hằng tuần", example: "We play football <b>every week</b>. (Chúng tôi đá bóng mỗi tuần.)", explanation: '"every week" (mỗi tuần) là dấu hiệu của thì hiện tại đơn, diễn tả hành động lặp lại hằng tuần.' },
+        { id: "ps3", text: "on Mondays", tense: "simple", ipa: "/ɑːn ˈmʌndeɪz/", vi: "vào các ngày thứ Hai", example: "She has English <b>on Mondays</b>. (Cô ấy có môn tiếng Anh vào các ngày thứ Hai.)", explanation: '"on Mondays" (vào các ngày thứ Hai) là dấu hiệu của thì hiện tại đơn, chỉ lịch trình hoặc thói quen lặp lại.' },
+        { id: "ps4", text: "usually", tense: "simple", ipa: "/ˈjuːʒuəli/", vi: "thường xuyên", example: "He <b>usually</b> walks to school. (Cậu ấy thường xuyên đi bộ đến trường.)", explanation: '"usually" (thường xuyên) là trạng từ tần suất quen thuộc của thì hiện tại đơn.' },
+        { id: "ps5", text: "often", tense: "simple", ipa: "/ˈɔːfn/", vi: "thường, hay", example: "They <b>often</b> read books. (Họ thường đọc sách.)", explanation: '"often" (thường) là trạng từ tần suất quen thuộc của thì hiện tại đơn.' },
+        { id: "ps6", text: "always", tense: "simple", ipa: "/ˈɔːlweɪz/", vi: "luôn luôn", example: "I <b>always</b> brush my teeth. (Tôi luôn luôn đánh răng.)", explanation: '"always" (luôn luôn) là trạng từ tần suất của thì hiện tại đơn.' },
+        { id: "ps7", text: "sometimes", tense: "simple", ipa: "/ˈsʌmtaɪmz/", vi: "thỉnh thoảng", example: "We <b>sometimes</b> watch movies. (Chúng tôi thỉnh thoảng xem phim.)", explanation: '"sometimes" (thỉnh thoảng) là trạng từ tần suất của thì hiện tại đơn.' },
+        { id: "ps8", text: "never", tense: "simple", ipa: "/ˈnevər/", vi: "không bao giờ", example: "She <b>never</b> drinks coffee. (Cô ấy không bao giờ uống cà phê.)", explanation: '"never" (không bao giờ) là trạng từ tần suất của thì hiện tại đơn.' },
+
+        // 10 Present Continuous
+        { id: "pc1", text: "now", tense: "continuous", ipa: "/naʊ/", vi: "bây giờ", example: "I am studying English <b>now</b>. (Bây giờ tôi đang học tiếng Anh.)", explanation: '"now" (bây giờ) là dấu hiệu của thì hiện tại tiếp diễn, chỉ hành động đang diễn ra.' },
+        { id: "pc2", text: "right now", tense: "continuous", ipa: "/raɪt naʊ/", vi: "ngay bây giờ", example: "It is raining <b>right now</b>. (Ngay bây giờ trời đang mưa.)", explanation: '"right now" (ngay bây giờ) là dấu hiệu của thì hiện tại tiếp diễn.' },
+        { id: "pc3", text: "at the moment", tense: "continuous", ipa: "/æt ðə ˈmoʊmənt/", vi: "vào lúc này, hiện tại", example: "Mom is cooking <b>at the moment</b>. (Lúc này mẹ đang nấu ăn.)", explanation: '"at the moment" (vào lúc này) là dấu hiệu của thì hiện tại tiếp diễn.' },
+        { id: "pc4", text: "at present", tense: "continuous", ipa: "/æt ˈpreznt/", vi: "hiện tại, lúc này", example: "They are working <b>at present</b>. (Hiện tại họ đang làm việc.)", explanation: '"at present" (hiện tại) là dấu hiệu của thì hiện tại tiếp diễn.' },
+        { id: "pc5", text: "Look!", tense: "continuous", ipa: "/lʊk/", vi: "Nhìn kìa!", example: "<b>Look!</b> The bus is coming. (Nhìn kìa! Xe buýt đang tới.)", explanation: '"Look!" (Nhìn kìa!) là câu cảm thán/mệnh lệnh thu hút sự chú ý vào việc đang diễn ra → thì hiện tại tiếp diễn.' },
+        { id: "pc6", text: "Listen!", tense: "continuous", ipa: "/ˈlɪsn/", vi: "Nghe kìa!", example: "<b>Listen!</b> Someone is singing. (Nghe kìa! Ai đó đang hát.)", explanation: '"Listen!" (Nghe kìa!) báo hiệu âm thanh/hành động đang diễn ra ngay lúc nói → thì hiện tại tiếp diễn.' },
+        { id: "pc7", text: "Hurry up!", tense: "continuous", ipa: "/ˈhɜːri ʌp/", vi: "Nhanh lên!", example: "<b>Hurry up!</b> The train is leaving. (Nhanh lên! Tàu đang rời bến.)", explanation: '"Hurry up!" (Nhanh lên!) báo hiệu sự việc đang diễn ra ngay lúc nói → thì hiện tại tiếp diễn.' },
+        { id: "pc8", text: "Pay attention!", tense: "continuous", ipa: "/peɪ əˈtenʃn/", vi: "Chú ý nào!", example: "<b>Pay attention!</b> The teacher is speaking. (Chú ý nào! Cô giáo đang giảng bài.)", explanation: '"Pay attention!" (Chú ý nào!) là lời nhắc ngay lúc nói → dấu hiệu của thì hiện tại tiếp diễn.' },
+        { id: "pc9", text: "Look out!", tense: "continuous", ipa: "/lʊk aʊt/", vi: "Cẩn thận kìa! Coi chừng!", example: "<b>Look out!</b> A car is coming. (Coi chừng! Một chiếc ô tô đang lao tới.)", explanation: '"Look out!" (Cẩn thận kìa!) cảnh báo sự việc đang xảy ra ngay lúc nói → thì hiện tại tiếp diễn.' },
+        { id: "pc10", text: "Keep silent!", tense: "continuous", ipa: "/kiːp ˈsaɪlənt/", vi: "Giữ im lặng nào!", example: "<b>Keep silent!</b> The baby is sleeping. (Giữ im lặng nào! Em bé đang ngủ.)", explanation: '"Keep silent!" (Giữ im lặng nào!) dùng khi ai đó đang làm việc gì ngay lúc nói → thì hiện tại tiếp diễn.' }
+      ];
+
+      /* =====================================================================
+         2. OFFLINE WEB AUDIO SOUND EFFECTS
+         ===================================================================== */
+      let audioCtx = null;
+      let soundEnabled = true;
+      let preferredVoice = null;
+
+      function loadEnglishVoice() {
+        if (!("speechSynthesis" in window)) return;
+        const voices = window.speechSynthesis.getVoices() || [];
+        preferredVoice =
+          voices.find((v) => v.lang === "en-US" && /natural|aria|jenny|zira|samantha|google/i.test(v.name)) ||
+          voices.find((v) => v.lang === "en-US") ||
+          voices.find((v) => v.lang && v.lang.toLowerCase().startsWith("en")) ||
+          null;
+      }
+
+      if ("speechSynthesis" in window) {
+        loadEnglishVoice();
+        window.speechSynthesis.onvoiceschanged = loadEnglishVoice;
+      }
+
+      function speakWord(text) {
+        if (!soundEnabled || !("speechSynthesis" in window)) return;
+        try {
+          window.speechSynthesis.cancel();
+          const utter = new SpeechSynthesisUtterance(text);
+          utter.lang = "en-US";
+          utter.rate = 0.92;
+          utter.pitch = 1.0;
+          if (!preferredVoice) loadEnglishVoice();
+          if (preferredVoice) utter.voice = preferredVoice;
+          window.speechSynthesis.speak(utter);
+        } catch (e) {}
+      }
+
+      function playSound(type) {
+        if (!soundEnabled) return;
+        try {
+          const AC = window.AudioContext || window.webkitAudioContext;
+          if (!AC) return;
+          if (!audioCtx) audioCtx = new AC();
+          if (audioCtx.state === "suspended") audioCtx.resume();
+          const now = audioCtx.currentTime;
+          const osc = audioCtx.createOscillator();
+          const gain = audioCtx.createGain();
+          osc.connect(gain);
+          gain.connect(audioCtx.destination);
+          if (type === "correct") {
+            osc.type = "triangle";
+            osc.frequency.setValueAtTime(523.25, now);
+            osc.frequency.setValueAtTime(659.25, now + 0.08);
+            osc.frequency.setValueAtTime(783.99, now + 0.16);
+            gain.gain.setValueAtTime(0.16, now);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + 0.36);
+            osc.start(now);
+            osc.stop(now + 0.38);
+          } else {
+            osc.type = "sawtooth";
+            osc.frequency.setValueAtTime(220, now);
+            osc.frequency.linearRampToValueAtTime(160, now + 0.25);
+            gain.gain.setValueAtTime(0.12, now);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + 0.3);
+            osc.start(now);
+            osc.stop(now + 0.32);
+          }
+        } catch (e) {}
+      }
+
+      /* =====================================================================
+         3. GAME STATE & DOM REFERENCES
+         ===================================================================== */
+      let currentRound = 1; // 1: Easy, 2: Sort All, 3: Challenge
+      let deckQueue = [];
+      let classifiedIds = new Set();
+      let wrongItemIds = new Set();
+      let score = 0;
+      let correctCount = 0;
+      let wrongAttempts = 0;
+      let simpleCount = 0;
+      let contCount = 0;
+      let selectedCardId = null;
+      let timerInterval = null;
+      let timeLeft = 90;
+      let feedbackTimeout = null;
+
+      // Drag state (unified Pointer Events for Mouse + Touchpad + Touchscreen)
+      let dragState = null;
+
+      const stageEl = document.getElementById("game-stage");
+      const screenMenu = document.getElementById("screen-menu");
+      const screenPlay = document.getElementById("screen-play");
+      const screenResult = document.getElementById("screen-result");
+
+      const roundPill = document.getElementById("round-pill");
+      const hdrScore = document.getElementById("hdr-score");
+      const hdrProgress = document.getElementById("hdr-progress");
+      const hdrTimerBox = document.getElementById("hdr-timer-box");
+      const hdrTimer = document.getElementById("hdr-timer");
+
+      const hintStrip = document.getElementById("hint-strip");
+      const hintText = document.getElementById("hint-text");
+      const feedbackBanner = document.getElementById("feedback-banner");
+
+      const colSimple = document.getElementById("col-simple");
+      const colContinuous = document.getElementById("col-continuous");
+      const traySimple = document.getElementById("tray-simple");
+      const trayContinuous = document.getElementById("tray-continuous");
+      const countSimpleEl = document.getElementById("count-simple");
+      const countContinuousEl = document.getElementById("count-continuous");
+      const deckCardsEl = document.getElementById("deck-cards");
+      const dragGhost = document.getElementById("drag-ghost");
+      const meaningPopup = document.getElementById("meaning-popup");
+      const mpWord = document.getElementById("mp-word");
+      const mpIpa = document.getElementById("mp-ipa");
+      const mpVi = document.getElementById("mp-vi");
+      const mpSpeak = document.getElementById("mp-speak");
+      const mpClose = document.getElementById("mp-close");
+      let currentPopupText = "";
+
+      function openMeaningPopup(item, anchorEl) {
+        currentPopupText = item.text;
+        mpWord.textContent = item.text;
+        speakWord(item.text);
+        mpIpa.textContent = item.ipa;
+        mpVi.textContent = "🇻🇳 " + item.vi;
+
+        meaningPopup.classList.add("visible");
+
+        const stageRect = stageEl.getBoundingClientRect();
+        const scale = stageRect.width / 1280;
+        const anchorRect = anchorEl.getBoundingClientRect();
+        const popW = meaningPopup.offsetWidth || 340;
+        const popH = meaningPopup.offsetHeight || 135;
+
+        let left = (anchorRect.left - stageRect.left) / scale + (anchorRect.width / scale) / 2 - popW / 2;
+        left = Math.max(16, Math.min(1280 - popW - 16, left));
+
+        let top = (anchorRect.top - stageRect.top) / scale - popH - 12;
+        if (top < 84) {
+          top = (anchorRect.bottom - stageRect.top) / scale + 12;
+        }
+        if (top + popH > 704) {
+          top = 704 - popH;
+        }
+
+        meaningPopup.style.left = Math.round(left) + "px";
+        meaningPopup.style.top = Math.round(top) + "px";
+      }
+
+      function closeMeaningPopup() {
+        meaningPopup.classList.remove("visible");
+      }
+
+      mpSpeak.addEventListener("click", function (e) {
+        e.stopPropagation();
+        if (currentPopupText) speakWord(currentPopupText);
+      });
+      mpClose.addEventListener("click", function (e) {
+        e.stopPropagation();
+        closeMeaningPopup();
+      });
+      meaningPopup.addEventListener("click", function (e) {
+        e.stopPropagation();
+      });
+      document.addEventListener("click", function () {
+        if (meaningPopup.classList.contains("visible")) closeMeaningPopup();
+      });
+
+      const resTitle = document.getElementById("res-title");
+      const resSub = document.getElementById("res-sub");
+      const resScore = document.getElementById("res-score");
+      const resCorrect = document.getElementById("res-correct");
+      const resWrong = document.getElementById("res-wrong");
+      const resAcc = document.getElementById("res-acc");
+      const wrongReviewBox = document.getElementById("wrong-review-box");
+      const btnNextRound = document.getElementById("btn-next-round");
+
+      function shuffle(arr) {
+        const copy = arr.slice();
+        for (let i = copy.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          const tmp = copy[i];
+          copy[i] = copy[j];
+          copy[j] = tmp;
+        }
+        return copy;
+      }
+
+      function showScreen(target) {
+        closeMeaningPopup();
+        stopTimer();
+        screenMenu.classList.remove("active");
+        screenPlay.classList.remove("active");
+        screenResult.classList.remove("active");
+        target.classList.add("active");
+      }
+
+      function stopTimer() {
+        if (timerInterval) {
+          clearInterval(timerInterval);
+          timerInterval = null;
+        }
+      }
+
+      function updateHeader() {
+        hdrScore.textContent = String(score);
+        hdrProgress.textContent = classifiedIds.size + "/18";
+        countSimpleEl.textContent = simpleCount + "/8";
+        countContinuousEl.textContent = contCount + "/10";
+      }
+
+      /* =====================================================================
+         4. START / RENDER ROUND
+         ===================================================================== */
+      function startRound(roundNum) {
+        currentRound = roundNum;
+        deckQueue = shuffle(ITEMS);
+        classifiedIds = new Set();
+        wrongItemIds = new Set();
+        score = 0;
+        correctCount = 0;
+        wrongAttempts = 0;
+        simpleCount = 0;
+        contCount = 0;
+        selectedCardId = null;
+
+        traySimple.innerHTML = "";
+        trayContinuous.innerHTML = "";
+        hideFeedback();
+        stopTimer();
+
+        if (currentRound === 1) {
+          roundPill.textContent = "ROUND 1 – EASY";
+          hintStrip.classList.remove("hidden");
+          hintText.textContent = "💡 Nhấn vào thẻ để nghe phát âm & xem nghĩa tiếng Việt, sau đó nhấn cột đúng (hoặc kéo thả trực tiếp)!";
+          hdrTimerBox.classList.remove("visible");
+        } else if (currentRound === 2) {
+          roundPill.textContent = "ROUND 2 – SORT ALL";
+          hintStrip.classList.remove("hidden");
+          hintText.textContent = "💡 Nhấn vào bất kỳ thẻ nào để nghe phát âm & xem nghĩa tiếng Việt, rồi nhấn cột đúng (hoặc kéo thả trực tiếp)!";
+          hdrTimerBox.classList.remove("visible");
+        } else {
+          roundPill.textContent = "ROUND 3 – CHALLENGE";
+          hintStrip.classList.add("hidden");
+          timeLeft = 90;
+          hdrTimer.textContent = String(timeLeft);
+          hdrTimerBox.classList.add("visible");
+          timerInterval = setInterval(function () {
+            timeLeft--;
+            hdrTimer.textContent = String(timeLeft);
+            if (timeLeft <= 0) {
+              stopTimer();
+              finishRound(true);
+            }
+          }, 1000);
+        }
+
+        updateHeader();
+        showScreen(screenPlay);
+        renderDeck();
+      }
+
+      function renderDeck() {
+        deckCardsEl.innerHTML = "";
+        const remaining = deckQueue.filter((item) => !classifiedIds.has(item.id));
+
+        if (remaining.length === 0) {
+          setTimeout(() => finishRound(false), 450);
+          return;
+        }
+
+        const toDisplay = currentRound === 1 ? [remaining[0]] : remaining;
+
+        // In Round 1, auto-select the single card so clicking a column directly works immediately too!
+        if (currentRound === 1) {
+          selectedCardId = remaining[0].id;
+          colSimple.classList.add("click-target");
+          colContinuous.classList.add("click-target");
+        } else {
+          colSimple.classList.toggle("click-target", Boolean(selectedCardId));
+          colContinuous.classList.toggle("click-target", Boolean(selectedCardId));
+        }
+
+        toDisplay.forEach(function (item) {
+          const card = document.createElement("div");
+          card.className = "word-card" + (currentRound === 1 ? " single-mode" : "");
+          if (selectedCardId === item.id) card.classList.add("selected");
+          card.textContent = item.text;
+          card.dataset.id = item.id;
+
+          attachPointerEvents(card, item);
+          deckCardsEl.appendChild(card);
+        });
+      }
+
+      /* =====================================================================
+         5. UNIFIED POINTER DRAG-AND-DROP + CLICK-TO-SELECT
+         ===================================================================== */
+      function attachPointerEvents(cardEl, item) {
+        cardEl.addEventListener("click", function (e) {
+          e.stopPropagation();
+        });
+        cardEl.addEventListener("pointerdown", function (e) {
+          if (e.button !== 0 && e.pointerType === "mouse") return;
+          e.preventDefault();
+          dragState = {
+            item: item,
+            cardEl: cardEl,
+            pointerId: e.pointerId,
+            startX: e.clientX,
+            startY: e.clientY,
+            isDragging: false
+          };
+          try { cardEl.setPointerCapture(e.pointerId); } catch (err) {}
+        });
+
+        cardEl.addEventListener("pointermove", function (e) {
+          if (!dragState || dragState.pointerId !== e.pointerId) return;
+          const dx = e.clientX - dragState.startX;
+          const dy = e.clientY - dragState.startY;
+
+          if (!dragState.isDragging && Math.hypot(dx, dy) > 8) {
+            dragState.isDragging = true;
+            closeMeaningPopup();
+            cardEl.classList.add("dragging-origin");
+            dragGhost.textContent = item.text;
+            dragGhost.style.display = "block";
+          }
+
+          if (dragState.isDragging) {
+            dragGhost.style.left = e.clientX + "px";
+            dragGhost.style.top = e.clientY + "px";
+            highlightColumnUnderPoint(e.clientX, e.clientY);
+          }
+        });
+
+        cardEl.addEventListener("pointerup", function (e) {
+          if (!dragState || dragState.pointerId !== e.pointerId) return;
+          const wasDragging = dragState.isDragging;
+          const draggedItem = dragState.item;
+          const originEl = dragState.cardEl;
+
+          originEl.classList.remove("dragging-origin");
+          dragGhost.style.display = "none";
+          colSimple.classList.remove("drag-over");
+          colContinuous.classList.remove("drag-over");
+          dragState = null;
+
+          if (wasDragging) {
+            const targetTense = getColumnTenseUnderPoint(e.clientX, e.clientY);
+            if (targetTense) {
+              evaluateClassification(draggedItem, targetTense, originEl, e.clientX, e.clientY);
+            }
+          } else {
+            // Treated as a Click: select card + pronounce + show Vietnamese meaning popup (Round 1 & 2)
+            const willSelect = (selectedCardId !== draggedItem.id) || (currentRound === 1);
+            selectedCardId = willSelect ? draggedItem.id : null;
+            renderDeck();
+            if (willSelect) {
+              const updatedCard = deckCardsEl.querySelector('[data-id="' + draggedItem.id + '"]');
+              if (currentRound !== 3 && updatedCard) {
+                openMeaningPopup(draggedItem, updatedCard);
+              } else {
+                speakWord(draggedItem.text);
+              }
+            } else {
+              closeMeaningPopup();
+            }
+          }
+        });
+
+        cardEl.addEventListener("pointercancel", function () {
+          if (!dragState) return;
+          dragState.cardEl.classList.remove("dragging-origin");
+          dragGhost.style.display = "none";
+          colSimple.classList.remove("drag-over");
+          colContinuous.classList.remove("drag-over");
+          dragState = null;
+        });
+      }
+
+      function getColumnTenseUnderPoint(x, y) {
+        const rSimple = colSimple.getBoundingClientRect();
+        if (x >= rSimple.left && x <= rSimple.right && y >= rSimple.top && y <= rSimple.bottom) {
+          return "simple";
+        }
+        const rCont = colContinuous.getBoundingClientRect();
+        if (x >= rCont.left && x <= rCont.right && y >= rCont.top && y <= rCont.bottom) {
+          return "continuous";
+        }
+        return null;
+      }
+
+      function highlightColumnUnderPoint(x, y) {
+        const t = getColumnTenseUnderPoint(x, y);
+        colSimple.classList.toggle("drag-over", t === "simple");
+        colContinuous.classList.toggle("drag-over", t === "continuous");
+      }
+
+      // Column click handler (Method 2: Click card -> Click column)
+      [colSimple, colContinuous].forEach(function (colEl) {
+        colEl.addEventListener("click", function (e) {
+          if (!selectedCardId) return;
+          const item = ITEMS.find((it) => it.id === selectedCardId);
+          if (!item || classifiedIds.has(item.id)) return;
+          const cardEl = deckCardsEl.querySelector('[data-id="' + item.id + '"]');
+          evaluateClassification(item, colEl.dataset.tense, cardEl, e.clientX, e.clientY);
+        });
+      });
+
+      /* =====================================================================
+         6. EVALUATION, STAR BURST & FEEDBACK
+         ===================================================================== */
+      function evaluateClassification(item, chosenTense, cardEl, clientX, clientY) {
+        // Prevent classifying the same card more than once
+        if (classifiedIds.has(item.id)) return;
+        closeMeaningPopup();
+
+        if (item.tense === chosenTense) {
+          // CORRECT
+          classifiedIds.add(item.id);
+          correctCount++;
+          score += 10;
+          if (chosenTense === "simple") simpleCount++;
+          else contCount++;
+
+          selectedCardId = null;
+          playSound("correct");
+
+          // Add chip to target column (clickable to review Vietnamese meaning)
+          const chip = document.createElement("div");
+          chip.className = "sorted-chip";
+          chip.textContent = item.text;
+          chip.title = "Nhấn để xem nghĩa tiếng Việt";
+          chip.addEventListener("click", function (ev) {
+            ev.stopPropagation();
+            openMeaningPopup(item, chip);
+          });
+          (chosenTense === "simple" ? traySimple : trayContinuous).appendChild(chip);
+
+          spawnStars(clientX, clientY);
+          showFeedback("correct", "⭐ CORRECT! +10 điểm");
+          updateHeader();
+          renderDeck();
+        } else {
+          // WRONG
+          wrongAttempts++;
+          wrongItemIds.add(item.id);
+          playSound("wrong");
+
+          if (cardEl) {
+            cardEl.classList.remove("shake");
+            void cardEl.offsetWidth;
+            cardEl.classList.add("shake");
+          }
+          showFeedback("wrong", "✕ TRY AGAIN! " + item.explanation);
+        }
+      }
+
+      function showFeedback(type, msg) {
+        feedbackBanner.className = "feedback-banner show " + type;
+        feedbackBanner.textContent = msg;
+        clearTimeout(feedbackTimeout);
+        feedbackTimeout = setTimeout(hideFeedback, type === "correct" ? 1300 : 3400);
+      }
+
+      function hideFeedback() {
+        feedbackBanner.classList.remove("show");
+      }
+
+      function spawnStars(clientX, clientY) {
+        const rect = stageEl.getBoundingClientRect();
+        const scale = rect.width / 1280;
+        const x = (clientX - rect.left) / scale;
+        const y = (clientY - rect.top) / scale;
+
+        for (let i = 0; i < 8; i++) {
+          const star = document.createElement("div");
+          star.className = "star-particle";
+          star.textContent = i % 2 === 0 ? "⭐" : "✨";
+          const angle = (Math.PI * 2 * i) / 8;
+          const dist = 48 + Math.random() * 44;
+          star.style.left = x + "px";
+          star.style.top = y + "px";
+          star.style.setProperty("--tx", Math.round(Math.cos(angle) * dist) + "px");
+          star.style.setProperty("--ty", Math.round(Math.sin(angle) * dist) + "px");
+          stageEl.appendChild(star);
+          setTimeout(() => star.remove(), 900);
+        }
+      }
+
+      /* =====================================================================
+         7. RESULT SCREEN
+         ===================================================================== */
+      function finishRound(timedOut) {
+        stopTimer();
+        const totalAttempts = correctCount + wrongAttempts;
+        const accuracy = totalAttempts > 0 ? Math.round((correctCount / totalAttempts) * 100) : 0;
+
+        resTitle.textContent = timedOut ? "⏰ HẾT GIỜ!" : "🎉 HOÀN THÀNH ROUND " + currentRound + "!";
+        resSub.textContent = timedOut
+          ? "Em đã phân loại được " + correctCount + "/18 thẻ trước khi hết thời gian."
+          : accuracy === 100
+          ? "Tuyệt vời! Em đã phân loại chính xác 100% không sai câu nào!"
+          : "Rất tốt! Hãy xem lại những thẻ em từng chọn nhầm bên dưới nhé.";
+
+        resScore.textContent = String(score);
+        resCorrect.textContent = String(correctCount);
+        resWrong.textContent = String(wrongAttempts);
+        resAcc.textContent = accuracy + "%";
+
+        if (wrongItemIds.size === 0 && !timedOut) {
+          wrongReviewBox.className = "wrong-review-box perfect";
+          wrongReviewBox.innerHTML = "🏆 Không có thẻ nào bị phân loại sai. Em nắm cực chắc kiến thức!";
+        } else {
+          wrongReviewBox.className = "wrong-review-box";
+          let html = '<div class="wrong-review-title">📌 Những thẻ em cần ôn lại:</div>';
+          const reviewItems = ITEMS.filter((it) => wrongItemIds.has(it.id) || !classifiedIds.has(it.id));
+          reviewItems.forEach(function (it) {
+            const label = it.tense === "simple" ? "Present Simple" : "Present Continuous";
+            html +=
+              '<div class="wrong-item-row">' +
+              '<span class="wrong-item-word">' + it.text + '</span>' +
+              '<span class="wrong-item-tense ' + it.tense + '">' + label + '</span>' +
+              '<span style="flex:1;color:#475569;font-size:14px;">' + it.explanation + '</span>' +
+              '</div>';
+          });
+          wrongReviewBox.innerHTML = html;
+        }
+
+        btnNextRound.textContent = currentRound < 3 ? "NEXT ROUND (ROUND " + (currentRound + 1) + ") ➔" : "🏠 CHỌN CHẾ ĐỘ";
+        showScreen(screenResult);
+      }
+
+      /* =====================================================================
+         8. BUTTON LISTENERS & 16:9 RESPONSIVE SCALING
+         ===================================================================== */
+      document.querySelectorAll(".mode-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          startRound(Number(btn.dataset.round));
+        });
+      });
+
+      const btnSound = document.getElementById("btn-sound");
+      btnSound.addEventListener("click", function () {
+        soundEnabled = !soundEnabled;
+        if (!soundEnabled && "speechSynthesis" in window) {
+          window.speechSynthesis.cancel();
+        }
+        btnSound.classList.toggle("sound-off", !soundEnabled);
+        btnSound.textContent = soundEnabled ? "🔊 Âm thanh" : "🔇 Tắt tiếng";
+      });
+
+      document.getElementById("btn-menu").addEventListener("click", function () {
+        roundPill.textContent = "WHICH TENSE?";
+        hdrTimerBox.classList.remove("visible");
+        showScreen(screenMenu);
+      });
+
+      document.getElementById("btn-restart").addEventListener("click", function () {
+        if (screenMenu.classList.contains("active")) {
+          startRound(1);
+        } else {
+          startRound(currentRound);
+        }
+      });
+
+      document.getElementById("btn-next").addEventListener("click", function () {
+        if (screenMenu.classList.contains("active")) {
+          startRound(1);
+        } else if (currentRound < 3) {
+          startRound(currentRound + 1);
+        } else {
+          showScreen(screenMenu);
+        }
+      });
+
+      document.getElementById("btn-play-again").addEventListener("click", function () {
+        startRound(currentRound);
+      });
+
+      btnNextRound.addEventListener("click", function () {
+        if (currentRound < 3) startRound(currentRound + 1);
+        else showScreen(screenMenu);
+      });
+
+      function fitStage() {
+        const scale = Math.min(window.innerWidth / 1280, window.innerHeight / 720);
+        stageEl.style.transform = "scale(" + scale + ")";
+      }
+      window.addEventListener("resize", fitStage);
+      fitStage();
+    })();
+  </script>
+
+  <a id="btnPortalHome" href="../index.html" style="position:fixed;bottom:14px;left:14px;z-index:9999;text-decoration:none;background:#1d4ed8;color:#fff;font-family:'Segoe UI',Arial,sans-serif;font-weight:700;font-size:13px;padding:8px 14px;border-radius:999px;box-shadow:0 4px 12px rgba(29,78,216,0.3);">📚 MỤC LỤC</a>
+</body>
+</html>

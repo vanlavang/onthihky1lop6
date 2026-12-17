@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QUY TẮC THÊM -S / -ES | 4 Bài · 56 Câu Tương Tác</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="stage-16-9">
+    <!-- HEADER -->
+    <header class="app-header">
+      <div class="header-row">
+        <div class="brand-wrap">
+          <span class="brand-pill">QUY TẮC THÊM -S / -ES</span>
+          <span class="ex-title-head" id="exTitleHead">Chọn bài tập bên dưới (4 Bài · 56 Câu)</span>
+        </div>
+        <div class="header-pills">
+          <button type="button" class="mnemonic-btn" id="btnMnemonic">★ CÂU THẦN CHÚ -ES</button>
+          <span class="q-pill" id="qCounter">QUESTION 00/56</span>
+          <span class="score-pill">
+            <span class="s-ok">✅ <span id="scoreCorrect">0</span></span>
+            <span>|</span>
+            <span class="s-bad">❌ <span id="scoreWrong">0</span></span>
+          </span>
+        </div>
+      </div>
+      <div class="progress-track" aria-hidden="true">
+        <div class="progress-fill" id="progressFill"></div>
+      </div>
+    </header>
+
+    <!-- MAIN -->
+    <main class="app-main">
+      <!-- HOME SCREEN -->
+      <section class="screen home-screen active" id="screenHome">
+        <div class="home-hero">
+          <h2>QUY TẮC THÊM -S / -ES (4 BÀI · 56 CÂU)</h2>
+          <p>Trọn bộ bài tập từ <code>quy-tac-them-s-es.docx</code> · Kèm Note câu thần chú <strong>“ÔNG SAU CHẠY XE SH ZỎM!”</strong> · Giọng <strong>Kokoro Bella (en-US)</strong> · 100% Offline.</p>
+        </div>
+        <div class="ex-grid" id="homeExGrid"></div>
+      </section>
+
+      <!-- QUIZ SCREEN (1 QUESTION PER SCREEN) -->
+      <section class="screen quiz-screen" id="screenQuiz">
+        <div class="quiz-top">
+          <div class="illus-frame">
+            <img id="qImage" src="images/shopping.jpg" alt="Illustration" />
+          </div>
+          <div class="q-panel">
+            <div class="rule-chip" id="ruleChip"></div>
+            <div class="q-box" id="qBox" role="button" tabindex="0" title="Bấm vào khung câu để nghe câu hỏi">
+              <div class="q-sentence" id="qSentence"></div>
+            </div>
+            <div class="feedback-box" id="feedbackBox" role="status" aria-live="polite"></div>
+          </div>
+        </div>
+        <div id="answerArea"></div>
+      </section>
+
+      <!-- RESULT SCREEN -->
+      <section class="screen result-screen" id="screenResult">
+        <div style="font-size:3.5rem;">🏆</div>
+        <h2 style="font-size:1.85rem; color:#1e3a8a;" id="resTitle">HOÀN THÀNH BÀI TẬP</h2>
+        <div class="res-grid">
+          <div class="res-card"><strong id="resTotal">0</strong><span>Tổng số câu</span></div>
+          <div class="res-card"><strong style="color:var(--success);" id="resCorrect">0</strong><span>Số câu đúng</span></div>
+          <div class="res-card"><strong style="color:var(--danger);" id="resWrong">0</strong><span>Số câu sai</span></div>
+          <div class="res-card"><strong style="color:var(--primary);" id="resPercent">0%</strong><span>Độ chính xác</span></div>
+        </div>
+        <div style="display:flex; gap:12px; flex-wrap:wrap; justify-content:center; margin-top:8px;">
+          <button type="button" class="f-btn primary" id="btnReviewWrong" style="display:none;">🔎 REVIEW CÂU SAI</button>
+          <button type="button" class="f-btn success" id="btnResultReplay">🔀 REPLAY (XÁO TRỘN)</button>
+          <button type="button" class="f-btn" id="btnResultHome">🏠 HOME</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="app-footer">
+      <div class="f-group">
+        <a class="f-btn" id="btnPortalHome" href="../index.html" style="text-decoration:none;display:inline-flex;align-items:center;">📚 MỤC LỤC</a>
+        <button type="button" class="f-btn" id="btnHome">🏠 HOME</button>
+        <button type="button" class="f-btn" id="btnReplay" disabled>🔀 REPLAY</button>
+        <button type="button" class="f-btn sound-on" id="btnSound">SOUND ON</button>
+      </div>
+      <div class="f-group">
+        <button type="button" class="f-btn" id="btnBack" disabled>← BACK</button>
+        <button type="button" class="f-btn primary" id="btnNext" disabled>NEXT →</button>
+      </div>
+    </footer>
+  </div>
+
+  <!-- MNEMONIC NOTE MODAL (CÂU THẦN CHÚ -ES) -->
+  <div class="mnemonic-modal" id="mnemonicModal" role="dialog" aria-modal="true" aria-label="Note câu thần chú thêm -es">
+    <div class="mnemonic-card">
+      <div class="mnemonic-head">
+        <h3>★ NOTE GHI NHỚ – CÂU THẦN CHÚ THÊM -ES</h3>
+        <button type="button" class="f-btn" id="btnCloseMnemonic">✕ Đóng</button>
+      </div>
+      <img class="mnemonic-img" src="images/than-chu-es.png" alt="Câu thần chú ÔNG SAU CHẠY XE SH ZỎM!" />
+      <div class="mnemonic-tips">
+        <span><strong>Phụ âm + y → ies</strong> (study → studies)</span>
+        <span><strong>Nguyên âm + y → +s</strong> (play → plays)</span>
+        <span><strong>Đặc biệt:</strong> have → has</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- CLICK-TO-LOOKUP WORD POPUP (NO SPEAKER ICON) -->
+  <div class="word-popup" id="wordPopup" role="dialog" aria-label="Tra từ vựng">
+    <div class="wp-head">
+      <span class="wp-word" id="wpWord"></span>
+    </div>
+    <div class="wp-meta">
+      <span class="wp-ipa" id="wpIpa"></span>
+      <span class="wp-pos" id="wpPos"></span>
+    </div>
+    <div class="wp-vi" id="wpVi"></div>
+  </div>
+
+  <script src="js/questions.js"></script>
+  <script src="js/vocabulary.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/scoring.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

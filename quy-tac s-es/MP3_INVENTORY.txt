@@ -1,0 +1,312 @@
+MP3 INVENTORY – Quy tắc thêm -s / -es (quy-tac-them-s-es.docx) | Kokoro Bella en-US
+================================================================================
+questions/S1_Q01.mp3                |   43779 B | They do their homework after school.
+options/S1_Q01_A.mp3                |   14021 B | do
+options/S1_Q01_B.mp3                |   16901 B | does
+options/S1_Q01_C.mp3                |   16431 B | doing
+options/S1_Q01_D.mp3                |   13539 B | did
+vocabulary/v_2bb3d86d95.mp3         |   13066 B | They
+vocabulary/v_0e66be14b8.mp3         |   13066 B | their
+vocabulary/v_1658f7f069.mp3         |   17866 B | homework
+vocabulary/v_632a2406bb.mp3         |   17391 B | after
+vocabulary/v_7516c3b355.mp3         |   16901 B | school
+questions/S1_Q02.mp3                |   64419 B | My friends usually play games at break time.
+options/S1_Q02_A.mp3                |   16901 B | play
+options/S1_Q02_B.mp3                |   16901 B | plays
+options/S1_Q02_C.mp3                |   18819 B | playing
+options/S1_Q02_D.mp3                |   17859 B | to play
+vocabulary/v_6864f389d9.mp3         |   14971 B | My
+vocabulary/v_28f20a02bf.mp3         |   18826 B | friends
+vocabulary/v_4a1dbf51be.mp3         |   19296 B | usually
+vocabulary/v_9cfa7aefcc.mp3         |   16906 B | games
+vocabulary/v_7d0db380a5.mp3         |   12571 B | at
+vocabulary/v_1cbfb724ce.mp3         |   18346 B | break
+vocabulary/v_07cc694b9b.mp3         |   19311 B | time
+questions/S1_Q03.mp3                |   70179 B | We usually go shopping after school on Fridays.
+options/S1_Q03_A.mp3                |   24579 B | go usually
+options/S1_Q03_B.mp3                |   24579 B | usually go
+options/S1_Q03_C.mp3                |   26979 B | usually goes
+options/S1_Q03_D.mp3                |   22659 B | are usually go
+vocabulary/v_ff1ccf57e9.mp3         |   13531 B | We
+vocabulary/v_b2fe440cb7.mp3         |   18346 B | shopping
+vocabulary/v_ed2b5c0139.mp3         |   14501 B | on
+vocabulary/v_6c8e321e2a.mp3         |   20746 B | Fridays
+questions/S1_Q04.mp3                |   80739 B | The equipment in our science room needs regular checks.
+options/S1_Q04_A.mp3                |   14979 B | need
+options/S1_Q04_B.mp3                |   18339 B | needs
+options/S1_Q04_C.mp3                |   16899 B | needing
+options/S1_Q04_D.mp3                |   17379 B | to need
+vocabulary/v_8fc42c6ddf.mp3         |   11612 B | The
+vocabulary/v_d334616758.mp3         |   19786 B | equipment
+vocabulary/v_13b5bfe96f.mp3         |   13541 B | in
+vocabulary/v_162e31afc5.mp3         |   16412 B | our
+vocabulary/v_fb5c7f9bb4.mp3         |   18831 B | science
+vocabulary/v_fef2576d54.mp3         |   14991 B | room
+vocabulary/v_af37d08ae2.mp3         |   20266 B | regular
+vocabulary/v_20f46557da.mp3         |   17386 B | checks
+questions/S1_Q05.mp3                |   74019 B | Nam and his brother walk to school together every morning.
+options/S1_Q05_A.mp3                |   16894 B | walks
+options/S1_Q05_B.mp3                |   18819 B | walking
+options/S1_Q05_C.mp3                |   16899 B | walk
+options/S1_Q05_D.mp3                |   18339 B | to walk
+vocabulary/v_22c78aadb8.mp3         |   15951 B | Nam
+vocabulary/v_be5d5d3754.mp3         |   13066 B | and
+vocabulary/v_65b50b04a6.mp3         |   15466 B | his
+vocabulary/v_e511e2a4a4.mp3         |   16911 B | brother
+vocabulary/v_01b6e20344.mp3         |   13531 B | to
+vocabulary/v_db3f3946ba.mp3         |   19306 B | together
+vocabulary/v_83ab982dd0.mp3         |   17374 B | every
+vocabulary/v_c7c3169c21.mp3         |   16896 B | morning
+questions/S1_Q06.mp3                |  108099 B | My English teacher, with two students, cleans the classroom after school.
+options/S1_Q06_A.mp3                |   17859 B | clean
+options/S1_Q06_B.mp3                |   17859 B | cleans
+options/S1_Q06_C.mp3                |   18819 B | cleaning
+options/S1_Q06_D.mp3                |   19779 B | to clean
+vocabulary/v_ba0a6ddd94.mp3         |   17856 B | English
+vocabulary/v_8d78838543.mp3         |   19306 B | teacher
+vocabulary/v_23a58bf927.mp3         |   13546 B | with
+vocabulary/v_b8a9f715db.mp3         |   14492 B | two
+vocabulary/v_75d37c6cbf.mp3         |   19306 B | students
+vocabulary/v_c756662595.mp3         |   22191 B | classroom
+questions/S1_Q07.mp3                |   77859 B | One of my classmates plays basketball every afternoon.
+vocabulary/v_f97c5d2994.mp3         |   14506 B | One
+vocabulary/v_8bf8854beb.mp3         |   13066 B | of
+vocabulary/v_a203b37a79.mp3         |   21711 B | classmates
+vocabulary/v_d0199f51d2.mp3         |   23626 B | basketball
+vocabulary/v_75631f3990.mp3         |   21706 B | afternoon
+questions/S1_Q08.mp3                |   63459 B | Each student brings a notebook to English class.
+options/S1_Q08_A.mp3                |   17386 B | bring
+options/S1_Q08_B.mp3                |   17866 B | brings
+options/S1_Q08_C.mp3                |   19299 B | bringing
+options/S1_Q08_D.mp3                |   18341 B | to bring
+vocabulary/v_933dd8674c.mp3         |   13066 B | Each
+vocabulary/v_cd73502828.mp3         |   18346 B | student
+vocabulary/v_fb5d1b4a23.mp3         |   19306 B | notebook
+vocabulary/v_a2f2ed4f8e.mp3         |   16414 B | class
+questions/S1_Q09.mp3                |   64419 B | My parents have dinner at home every evening.
+options/S1_Q09_A.mp3                |   15941 B | has
+options/S1_Q09_B.mp3                |   16899 B | having
+options/S1_Q09_C.mp3                |   14973 B | have
+options/S1_Q09_D.mp3                |   18339 B | to have
+vocabulary/v_c68ad910ed.mp3         |   20266 B | parents
+vocabulary/v_ad5acdface.mp3         |   17871 B | dinner
+vocabulary/v_106a6c241b.mp3         |   16911 B | home
+vocabulary/v_ee1150845f.mp3         |   18816 B | evening
+questions/S1_Q10.mp3                |  103779 B | The information on this notice helps students understand the school rules.
+options/S1_Q10_A.mp3                |   16911 B | help
+options/S1_Q10_B.mp3                |   17859 B | helping
+options/S1_Q10_C.mp3                |   16419 B | helps
+options/S1_Q10_D.mp3                |   16899 B | to help
+vocabulary/v_bb3ccd5881.mp3         |   22666 B | information
+vocabulary/v_9e925e9341.mp3         |   13551 B | this
+vocabulary/v_efd2af60c8.mp3         |   17866 B | notice
+vocabulary/v_67b0d7c169.mp3         |   22186 B | understand
+vocabulary/v_a4f86f7bfc.mp3         |   18346 B | rules
+questions/S1_Q11.mp3                |   73059 B | Mai and Lan do their homework before dinner every day.
+options/S1_Q11_D.mp3                |   16899 B | to do
+vocabulary/v_2b28587f6d.mp3         |   14991 B | Mai
+vocabulary/v_73f50c9f17.mp3         |   15471 B | Lan
+vocabulary/v_2f44417567.mp3         |   17871 B | before
+vocabulary/v_628b7db042.mp3         |   14506 B | day
+questions/S1_Q12.mp3                |   78819 B | The boy with his two friends plays football after school.
+vocabulary/v_1a699ad5e0.mp3         |   13546 B | boy
+vocabulary/v_37b4e2d829.mp3         |   18337 B | football
+questions/S1_Q13.mp3                |   74499 B | Every student in my class follows the school rules.
+options/S1_Q13_A.mp3                |   18339 B | follow
+options/S1_Q13_B.mp3                |   18819 B | follows
+options/S1_Q13_C.mp3                |   18819 B | following
+options/S1_Q13_D.mp3                |   20259 B | to follow
+questions/S1_Q14.mp3                |   74499 B | My bedroom has a bed, a wardrobe and a bookshelf.
+options/S1_Q14_C.mp3                |   16904 B | there is
+options/S1_Q14_D.mp3                |   16904 B | there are
+vocabulary/v_cff8b1fe93.mp3         |   18831 B | bedroom
+vocabulary/v_001cbc059a.mp3         |   14031 B | bed
+vocabulary/v_e1c8ac3399.mp3         |   22666 B | wardrobe
+vocabulary/v_b75624ce7f.mp3         |   17871 B | bookshelf
+questions/S1_Q15.mp3                |   58659 B | My sister plays the piano every evening.
+options/S1_Q15_A.mp3                |   21699 B | is playing
+vocabulary/v_daffd55e1b.mp3         |   19306 B | sister
+vocabulary/v_d113f1c3f9.mp3         |   18826 B | piano
+questions/S1_Q16.mp3                |   62499 B | Jack visits his grandparents every weekend.
+options/S1_Q16_A.mp3                |   21699 B | is visiting
+options/S1_Q16_B.mp3                |   17861 B | visits
+options/S1_Q16_C.mp3                |   16901 B | visit
+options/S1_Q16_D.mp3                |   18341 B | visiting
+vocabulary/v_4ff9fc6e4e.mp3         |   15946 B | Jack
+vocabulary/v_b20461cc7d.mp3         |   24586 B | grandparents
+vocabulary/v_4ca4f434da.mp3         |   18826 B | weekend
+questions/S2_Q01.mp3                |   62979 B | Lan usually studies English after school.
+options/S2_Q01_A.mp3                |   55779 B | Lan usually study English after school.
+options/S2_Q01_B.mp3                |   59139 B | Lan studies usually English after school.
+options/S2_Q01_C.mp3                |   62979 B | Lan usually studies English after school.
+options/S2_Q01_D.mp3                |   63459 B | Lan usually studying English after school.
+vocabulary/v_2cd1c6ecec.mp3         |   18826 B | study
+questions/S2_Q02.mp3                |   32259 B | Lan studies English.
+options/S2_Q02_A.mp3                |   30339 B | Lan study English.
+options/S2_Q02_B.mp3                |   32259 B | Lan studies English.
+options/S2_Q02_C.mp3                |   32739 B | Lan studying English.
+options/S2_Q02_D.mp3                |   32259 B | Lan is study English.
+questions/S2_Q03.mp3                |   60099 B | My classmate usually helps me with maths.
+options/S2_Q03_A.mp3                |   56259 B | My classmate helps usually me at maths.
+options/S2_Q03_B.mp3                |   63459 B | My classmate usually helping me with maths.
+options/S2_Q03_C.mp3                |   59619 B | My classmate usually help me for maths.
+options/S2_Q03_D.mp3                |   60099 B | My classmate usually helps me with maths.
+vocabulary/v_d044d5b7d5.mp3         |   20751 B | classmate
+vocabulary/v_657f8b8da6.mp3         |   16911 B | help
+vocabulary/v_ab86a1e1ef.mp3         |   14986 B | me
+vocabulary/v_d939e7a6b1.mp3         |   16911 B | maths
+questions/S2_Q04.mp3                |   62021 B | My brother often does his homework in the evening.
+options/S2_Q04_A.mp3                |   62021 B | My brother often does his homework in the evening.
+options/S2_Q04_B.mp3                |   62981 B | My brother often do his homework in the evening.
+options/S2_Q04_C.mp3                |   63941 B | My brother does often his homework in the evening.
+options/S2_Q04_D.mp3                |   64421 B | My brother often does his homework on the evening.
+vocabulary/v_fd168b4a17.mp3         |   16901 B | often
+vocabulary/v_d4579b2688.mp3         |   14021 B | do
+questions/S2_Q05.mp3                |   67781 B | My cousin has a round face and a small nose.
+options/S2_Q05_A.mp3                |   67301 B | My cousin have a round face and a small nose.
+options/S2_Q05_B.mp3                |   62021 B | My cousin has round face and small nose.
+options/S2_Q05_C.mp3                |   68261 B | My cousin is a round face and a small nose.
+options/S2_Q05_D.mp3                |   67781 B | My cousin has a round face and a small nose.
+vocabulary/v_73d0622855.mp3         |   18346 B | cousin
+vocabulary/v_b42dad5453.mp3         |   14973 B | have
+vocabulary/v_9bbd993d9d.mp3         |   16426 B | round
+vocabulary/v_d5ca322453.mp3         |   16906 B | face
+vocabulary/v_eb5c1399a8.mp3         |   16906 B | small
+vocabulary/v_41d1de28e9.mp3         |   17386 B | nose
+questions/S2_Q06.mp3                |   36104 B | Nam doesn't like Maths.
+options/S2_Q06_A.mp3                |   33224 B | Nam isn't like Maths.
+options/S2_Q06_B.mp3                |   36104 B | Nam doesn't like Maths.
+options/S2_Q06_C.mp3                |   33224 B | Nam don't like Maths.
+options/S2_Q06_D.mp3                |   35144 B | Nam doesn't likes Maths.
+vocabulary/v_d529e94150.mp3         |   15941 B | not
+vocabulary/v_be1ab1632e.mp3         |   16431 B | like
+questions/S2_Q07.mp3                |   32739 B | Does Nam study art?
+options/S2_Q07_A.mp3                |   32739 B | Does Nam study art?
+options/S2_Q07_B.mp3                |   34179 B | Do Nam study art?
+options/S2_Q07_C.mp3                |   32259 B | Nam does study art?
+options/S2_Q07_D.mp3                |   35139 B | Does Nam studies art?
+vocabulary/v_2c5f64ab07.mp3         |   14991 B | art
+questions/S2_Q08.mp3                |   49059 B | Mai go to school by bus every day.
+options/S2_Q08_A.mp3                |   14021 B | go
+options/S2_Q08_B.mp3                |   16901 B | school
+options/S2_Q08_C.mp3                |   18821 B | by bus
+options/S2_Q08_D.mp3                |   20741 B | every day
+sentences/S2_Q08_fixed.mp3          |   53385 B | Mai goes to school by bus every day.
+vocabulary/v_34d1f91fb2.mp3         |   14021 B | go
+vocabulary/v_df3f079de6.mp3         |   14506 B | by
+vocabulary/v_d20f83ee69.mp3         |   14506 B | bus
+questions/S2_Q09.mp3                |   60579 B | Nam does not often plays chess after school.
+options/S2_Q09_B.mp3                |   16901 B | often
+options/S2_Q09_D.mp3                |   23621 B | after school
+sentences/S2_Q09_fixed.mp3          |   60585 B | Nam does not often play chess after school.
+vocabulary/v_5440e70c43.mp3         |   16901 B | does
+vocabulary/v_ed4018190d.mp3         |   16901 B | plays
+vocabulary/v_b016f48d89.mp3         |   15946 B | chess
+questions/S3_Q01.mp3                |   14021 B | go
+sentences/S3_Q01_ans.mp3            |   16903 B | goes
+questions/S3_Q02.mp3                |   14021 B | do
+sentences/S3_Q02_ans.mp3            |   16901 B | does
+questions/S3_Q03.mp3                |   14499 B | miss
+sentences/S3_Q03_ans.mp3            |   18823 B | misses
+vocabulary/v_de13fc4490.mp3         |   14506 B | miss
+questions/S3_Q04.mp3                |   15459 B | pass
+sentences/S3_Q04_ans.mp3            |   18823 B | passes
+vocabulary/v_1a1dc91c90.mp3         |   15466 B | pass
+questions/S3_Q05.mp3                |   14979 B | wash
+sentences/S3_Q05_ans.mp3            |   20743 B | washes
+vocabulary/v_15c74daa22.mp3         |   14986 B | wash
+questions/S3_Q06.mp3                |   14499 B | wish
+sentences/S3_Q06_ans.mp3            |   18343 B | wishes
+vocabulary/v_27e76ef6b6.mp3         |   14506 B | wish
+questions/S3_Q07.mp3                |   16899 B | watch
+sentences/S3_Q07_ans.mp3            |   20736 B | watches
+vocabulary/v_d2974c96dc.mp3         |   16906 B | watch
+questions/S3_Q08.mp3                |   14979 B | teach
+sentences/S3_Q08_ans.mp3            |   19783 B | teaches
+vocabulary/v_38cc16707c.mp3         |   14986 B | teach
+questions/S3_Q09.mp3                |   15939 B | fix
+sentences/S3_Q09_ans.mp3            |   19783 B | fixes
+vocabulary/v_8ab87d4fb3.mp3         |   15946 B | fix
+questions/S3_Q10.mp3                |   15939 B | buzz
+sentences/S3_Q10_ans.mp3            |   18823 B | buzzes
+vocabulary/v_b9056d71ac.mp3         |   15946 B | buzz
+questions/S3_Q11.mp3                |   16899 B | finish
+sentences/S3_Q11_ans.mp3            |   19783 B | finishes
+vocabulary/v_3248bc7547.mp3         |   16906 B | finish
+questions/S3_Q12.mp3                |   14499 B | buy
+sentences/S3_Q12_ans.mp3            |   16903 B | buys
+vocabulary/v_0461ebd2b7.mp3         |   14506 B | buy
+questions/S3_Q13.mp3                |   18826 B | study
+sentences/S3_Q13_ans.mp3            |   18346 B | studies
+questions/S3_Q14.mp3                |   16899 B | carry
+sentences/S3_Q14_ans.mp3            |   16903 B | carries
+vocabulary/v_f9c0540334.mp3         |   16906 B | carry
+questions/S3_Q15.mp3                |   15939 B | try
+sentences/S3_Q15_ans.mp3            |   17863 B | tries
+vocabulary/v_080f651e3f.mp3         |   15946 B | try
+questions/S3_Q16.mp3                |   16901 B | play
+sentences/S3_Q16_ans.mp3            |   16901 B | plays
+vocabulary/v_a3b34c0871.mp3         |   16901 B | play
+questions/S3_Q17.mp3                |   18339 B | enjoy
+sentences/S3_Q17_ans.mp3            |   20743 B | enjoys
+vocabulary/v_76e3692572.mp3         |   18346 B | enjoy
+questions/S3_Q18.mp3                |   15939 B | stay
+sentences/S3_Q18_ans.mp3            |   18823 B | stays
+vocabulary/v_99be1ee67a.mp3         |   15946 B | stay
+questions/S3_Q19.mp3                |   14973 B | have
+sentences/S3_Q19_ans.mp3            |   15941 B | has
+questions/S3_Q20.mp3                |   17859 B | clean
+sentences/S3_Q20_ans.mp3            |   17859 B | cleans
+vocabulary/v_123402c04d.mp3         |   17859 B | clean
+questions/S3_Q21.mp3                |   17386 B | bring
+sentences/S3_Q21_ans.mp3            |   17866 B | brings
+vocabulary/v_3413e60c4b.mp3         |   17386 B | bring
+questions/S3_Q22.mp3                |   16911 B | help
+sentences/S3_Q22_ans.mp3            |   16419 B | helps
+questions/S3_Q23.mp3                |   16899 B | walk
+sentences/S3_Q23_ans.mp3            |   16894 B | walks
+vocabulary/v_46f9631576.mp3         |   16899 B | walk
+questions/S3_Q24.mp3                |   16901 B | visit
+sentences/S3_Q24_ans.mp3            |   17861 B | visits
+vocabulary/v_9de70f6546.mp3         |   16901 B | visit
+questions/S4_Q01.mp3                |   65379 B | lessons, games, uniforms, subjects
+options/S4_Q01_A.mp3                |   19779 B | lessons
+options/S4_Q01_B.mp3                |   16906 B | games
+options/S4_Q01_C.mp3                |   22179 B | uniforms
+options/S4_Q01_D.mp3                |   20259 B | subjects
+sentences/S4_Q01_ans.mp3            |   20263 B | subjects
+questions/S4_Q02.mp3                |   54819 B | pictures, floors, sofas, lamps
+options/S4_Q02_A.mp3                |   19311 B | pictures
+options/S4_Q02_B.mp3                |   18339 B | floors
+options/S4_Q02_C.mp3                |   19779 B | sofas
+options/S4_Q02_D.mp3                |   16911 B | lamps
+sentences/S4_Q02_ans.mp3            |   16911 B | lamps
+questions/S4_Q03.mp3                |   51459 B | buys, keeps, finds, brings
+options/S4_Q03_A.mp3                |   16899 B | buys
+options/S4_Q03_B.mp3                |   15939 B | keeps
+options/S4_Q03_C.mp3                |   18819 B | finds
+sentences/S4_Q03_ans.mp3            |   15943 B | keeps
+questions/S4_Q04.mp3                |   51459 B | cheeks, friends, shoulders, photos
+options/S4_Q04_A.mp3                |   17379 B | cheeks
+options/S4_Q04_B.mp3                |   18826 B | friends
+options/S4_Q04_C.mp3                |   19779 B | shoulders
+options/S4_Q04_D.mp3                |   17859 B | photos
+sentences/S4_Q04_ans.mp3            |   17383 B | cheeks
+questions/S4_Q05.mp3                |   50499 B | books, maps, rooms, shops
+options/S4_Q05_A.mp3                |   14501 B | books
+options/S4_Q05_B.mp3                |   16419 B | maps
+options/S4_Q05_C.mp3                |   18339 B | rooms
+options/S4_Q05_D.mp3                |   16419 B | shops
+sentences/S4_Q05_ans.mp3            |   18343 B | rooms
+questions/S4_Q06.mp3                |   59139 B | islands, rivers, caves, rocks
+options/S4_Q06_A.mp3                |   19791 B | islands
+options/S4_Q06_B.mp3                |   19299 B | rivers
+options/S4_Q06_C.mp3                |   16899 B | caves
+options/S4_Q06_D.mp3                |   16899 B | rocks
+sentences/S4_Q06_ans.mp3            |   16903 B | rocks
+questions/S4_Q07.mp3                |   62979 B | wishes, dishes, boxes, envelopes
+options/S4_Q07_A.mp3                |   18339 B | wishes
+options/S4_Q07_B.mp3                |   17379 B | dishes
+options/S4_Q07_C.mp3                |   20259 B | boxes
+options/S4_Q07_D.mp3                |   20751 B | envelopes
+sentences/S4_Q07_ans.mp3            |   20751 B | envelopes

@@ -1,0 +1,333 @@
+MP3 INVENTORY – Present_Simple_To_Be (Kokoro Bella en-US)
+=================================================================
+questions/B1_Q01.mp3                |   49544 B | There is a big sofa in the living room.
+options/B1_Q01_A.mp3                |   14501 B | are
+options/B1_Q01_B.mp3                |   13061 B | is
+options/B1_Q01_C.mp3                |   13541 B | am
+options/B1_Q01_D.mp3                |   14021 B | be
+vocabulary/v_d850f04cdb.mp3         |   14511 B | There
+vocabulary/v_d861877da5.mp3         |   14031 B | big
+vocabulary/v_7a2cc8b443.mp3         |   18831 B | sofa
+vocabulary/v_13b5bfe96f.mp3         |   13541 B | in
+vocabulary/v_8fc42c6ddf.mp3         |   11612 B | the
+vocabulary/v_42f5ad1fd9.mp3         |   16431 B | living
+vocabulary/v_fef2576d54.mp3         |   14991 B | room
+questions/B1_Q02.mp3                |   46664 B | There are three chairs around the table.
+options/B1_Q02_B.mp3                |   15941 B | has
+vocabulary/v_35d6d33467.mp3         |   16911 B | three
+vocabulary/v_086f25da48.mp3         |   17871 B | chairs
+vocabulary/v_29a5417a3e.mp3         |   17871 B | around
+vocabulary/v_aab9e1de16.mp3         |   18831 B | table
+questions/B1_Q03.mp3                |   40904 B | There is a lamp on Lan's desk.
+options/B1_Q03_A.mp3                |   19784 B | This is
+options/B1_Q03_B.mp3                |   16904 B | That is
+options/B1_Q03_C.mp3                |   16904 B | There is
+options/B1_Q03_D.mp3                |   16904 B | There are
+vocabulary/v_263addb761.mp3         |   16911 B | lamp
+vocabulary/v_ed2b5c0139.mp3         |   14501 B | on
+vocabulary/v_95a26d4928.mp3         |   16911 B | Lan's
+vocabulary/v_b506e098cf.mp3         |   15951 B | desk
+questions/B1_Q04.mp3                |   62504 B | There are two pictures on the living-room wall.
+vocabulary/v_b8a9f715db.mp3         |   14492 B | two
+vocabulary/v_9ed98e5c3e.mp3         |   19311 B | pictures
+vocabulary/v_0af3f3583e.mp3         |   22671 B | living-room
+vocabulary/v_2d86bdac01.mp3         |   14991 B | wall
+questions/B1_Q05.mp3                |   41384 B | There is a lamp next to my bed.
+options/B1_Q05_C.mp3                |   14973 B | have
+vocabulary/v_d0cab90d8d.mp3         |   16911 B | next
+vocabulary/v_01b6e20344.mp3         |   13531 B | to
+vocabulary/v_6864f389d9.mp3         |   14971 B | my
+vocabulary/v_001cbc059a.mp3         |   14031 B | bed
+questions/B1_Q06.mp3                |   48104 B | There is a little water left in the bottle.
+vocabulary/v_aae6635e04.mp3         |   15951 B | little
+vocabulary/v_9460370bb0.mp3         |   17374 B | water
+vocabulary/v_811882fecd.mp3         |   15951 B | left
+vocabulary/v_3a385ac07d.mp3         |   16911 B | bottle
+questions/B1_Q07.mp3                |   60584 B | There are a few boats near the island this morning.
+vocabulary/v_7c3daa31f8.mp3         |   15951 B | few
+vocabulary/v_59d4a4a5e5.mp3         |   16431 B | boats
+vocabulary/v_85f06cc816.mp3         |   14991 B | near
+vocabulary/v_3dbacfd76b.mp3         |   18351 B | island
+vocabulary/v_9e925e9341.mp3         |   13551 B | this
+vocabulary/v_c7c3169c21.mp3         |   16896 B | morning
+questions/B1_Q08.mp3                |   56744 B | Linh is often quiet around new people.
+options/B1_Q08_A.mp3                |   20744 B | often is
+options/B1_Q08_B.mp3                |   20264 B | is often
+options/B1_Q08_C.mp3                |   23144 B | often being
+options/B1_Q08_D.mp3                |   26024 B | is often being
+vocabulary/v_892da3d819.mp3         |   14991 B | Linh
+vocabulary/v_556966c783.mp3         |   16911 B | quiet
+vocabulary/v_22af645d18.mp3         |   14031 B | new
+vocabulary/v_12a032ce91.mp3         |   18351 B | people
+questions/B1_Q09.mp3                |   49544 B | What is your brother doing in the kitchen?
+options/B1_Q09_A.mp3                |   14021 B | do
+options/B1_Q09_C.mp3                |   16901 B | does
+vocabulary/v_4a2028ecea.mp3         |   13071 B | What
+vocabulary/v_62cc0b4ebb.mp3         |   13071 B | your
+vocabulary/v_e511e2a4a4.mp3         |   16911 B | brother
+vocabulary/v_562a5db52b.mp3         |   16431 B | doing
+vocabulary/v_09228dac15.mp3         |   19311 B | kitchen
+questions/B1_Q10.mp3                |   54824 B | Our new classmate is friendly and helpful.
+options/B1_Q10_A.mp3                |   55304 B | Our new classmate are friendly and helpful.
+options/B1_Q10_B.mp3                |   54824 B | Our new classmate is friendly and helpful.
+options/B1_Q10_C.mp3                |   50984 B | Our new classmate friendly and helpful.
+options/B1_Q10_D.mp3                |   52904 B | Our new classmate is friend and helpful.
+vocabulary/v_162e31afc5.mp3         |   16412 B | our
+vocabulary/v_d044d5b7d5.mp3         |   20751 B | classmate
+vocabulary/v_910955a907.mp3         |   14021 B | be
+vocabulary/v_be68582f77.mp3         |   18351 B | friendly
+vocabulary/v_c158b33d64.mp3         |   19791 B | helpful
+questions/B1_Q11.mp3                |   45224 B | Lan is good at drawing pictures.
+options/B1_Q11_A.mp3                |   45224 B | Lan is good at drawing pictures.
+options/B1_Q11_B.mp3                |   44744 B | Lan is good in drawing pictures.
+options/B1_Q11_C.mp3                |   39944 B | Lan be good at draw pictures.
+options/B1_Q11_D.mp3                |   41864 B | Lan is good at draw pictures.
+vocabulary/v_73f50c9f17.mp3         |   15471 B | Lan
+vocabulary/v_755f85c272.mp3         |   14031 B | good
+vocabulary/v_7d0db380a5.mp3         |   12571 B | at
+vocabulary/v_817491bc77.mp3         |   16911 B | draw
+questions/B1_Q12.mp3                |   55304 B | There is little time before the boat leaves.
+options/B1_Q12_A.mp3                |   57224 B | There are little time before the boat leaves.
+options/B1_Q12_B.mp3                |   55304 B | There is little time before the boat leaves.
+options/B1_Q12_C.mp3                |   55304 B | There is a few time before the boat leaves.
+options/B1_Q12_D.mp3                |   55304 B | There is little times before the boat leaves.
+vocabulary/v_07cc694b9b.mp3         |   19311 B | time
+vocabulary/v_2f44417567.mp3         |   17871 B | before
+vocabulary/v_dd8fc45d87.mp3         |   14991 B | boat
+vocabulary/v_79f7d2ef17.mp3         |   17855 B | leaves
+questions/B1_Q13.mp3                |   39941 B | There are two lamps on the desk.
+options/B1_Q13_A.mp3                |   41381 B | There is two lamps on the desk.
+options/B1_Q13_B.mp3                |   39941 B | There are two lamps on the desk.
+options/B1_Q13_C.mp3                |   38501 B | There are two lamp on the desk.
+options/B1_Q13_D.mp3                |   40901 B | There be two lamps on the desk.
+vocabulary/v_399daecacc.mp3         |   16911 B | lamps
+questions/B1_Q14.mp3                |   38981 B | There is some water in the bottle.
+options/B1_Q14_A.mp3                |   39461 B | There are some water in the bottle.
+options/B1_Q14_B.mp3                |   39941 B | There is some waters in the bottle.
+options/B1_Q14_C.mp3                |   38981 B | There is some water in the bottle.
+options/B1_Q14_D.mp3                |   40901 B | There be some water in the bottle.
+vocabulary/v_03d59e663c.mp3         |   14981 B | some
+questions/B1_Q15.mp3                |   64421 B | The library is opposite the supermarket.
+options/B1_Q15_A.mp3                |   64421 B | The library is opposite the supermarket.
+options/B1_Q15_B.mp3                |   64901 B | The library are opposite the supermarket.
+options/B1_Q15_C.mp3                |   72101 B | The library is opposite to the supermarket at.
+options/B1_Q15_D.mp3                |   64901 B | The library be opposite the supermarket.
+vocabulary/v_d521f765a4.mp3         |   20751 B | library
+vocabulary/v_90b669f262.mp3         |   19311 B | opposite
+vocabulary/v_46d7115f40.mp3         |   24591 B | supermarket
+questions/B2_Q01.mp3                |   44264 B | There isn't a TV in my bedroom.
+options/B2_Q01_A.mp3                |   16424 B | isn't
+options/B2_Q01_B.mp3                |   18824 B | aren't
+options/B2_Q01_C.mp3                |   16424 B | don't
+options/B2_Q01_D.mp3                |   16904 B | doesn't
+vocabulary/v_c9a1fdac6e.mp3         |   18811 B | TV
+vocabulary/v_cff8b1fe93.mp3         |   18831 B | bedroom
+questions/B2_Q02.mp3                |   43784 B | There aren't any pictures on the wall.
+options/B2_Q02_D.mp3                |   19784 B | hasn't
+questions/B2_Q03.mp3                |   47621 B | There are not any biscuits in the cupboard.
+options/B2_Q03_A.mp3                |   48101 B | There is not any biscuits in the cupboard.
+options/B2_Q03_B.mp3                |   47621 B | There are not any biscuits in the cupboard.
+options/B2_Q03_C.mp3                |   47141 B | There are not some biscuits in the cupboard.
+options/B2_Q03_D.mp3                |   51941 B | There not are any biscuits in the cupboard.
+vocabulary/v_d529e94150.mp3         |   15941 B | not
+vocabulary/v_e046ebae62.mp3         |   19311 B | biscuits
+vocabulary/v_cba460eae6.mp3         |   18351 B | cupboard
+questions/B2_Q04.mp3                |   46664 B | We don't have any fireworks at home.
+options/B2_Q04_A.mp3                |   44264 B | There are some fireworks at our home.
+options/B2_Q04_B.mp3                |   47144 B | There are many fireworks near our home.
+options/B2_Q04_C.mp3                |   45224 B | There are no fireworks at our home.
+options/B2_Q04_D.mp3                |   52424 B | There are no red envelopes at our home.
+vocabulary/v_ff1ccf57e9.mp3         |   13531 B | We
+vocabulary/v_5970929a42.mp3         |   16431 B | don't
+vocabulary/v_b42dad5453.mp3         |   14973 B | have
+vocabulary/v_ee75a2f41a.mp3         |   21711 B | fireworks
+vocabulary/v_106a6c241b.mp3         |   16911 B | home
+questions/B2_Q05.mp3                |   49064 B | Ben is not wearing glasses today.
+sentences/B2_Q05_ans.mp3            |   49068 B | Ben is not wearing glasses today.
+vocabulary/v_7fe4771c00.mp3         |   14991 B | Ben
+vocabulary/v_a2a551a645.mp3         |   13061 B | is
+vocabulary/v_4ac0803bda.mp3         |   16911 B | wearing
+vocabulary/v_215207dff5.mp3         |   20751 B | glasses
+vocabulary/v_c5e7dfaf77.mp3         |   16911 B | today
+questions/B2_Q06.mp3                |   50984 B | There are no fireworks in our classroom.
+sentences/B2_Q06_ans.mp3            |   53388 B | There aren't any fireworks in our classroom.
+vocabulary/v_4015e9ce43.mp3         |   14501 B | are
+vocabulary/v_7fa3b767c4.mp3         |   14031 B | no
+vocabulary/v_c756662595.mp3         |   22191 B | classroom
+vocabulary/v_66e10e9ff6.mp3         |   19791 B | ng
+questions/B2_Q07.mp3                |   74984 B | We don't have any peach flowers to decorate the house today.
+sentences/B2_Q07_ans.mp3            |   73548 B | There aren't any peach flowers to decorate the house today.
+vocabulary/v_889560d935.mp3         |   16431 B | peach
+vocabulary/v_7d37c580f9.mp3         |   19791 B | flowers
+vocabulary/v_0ca3346b55.mp3         |   20751 B | decorate
+vocabulary/v_2ca63cddd5.mp3         |   15471 B | house
+questions/B2_Q08.mp3                |   45704 B | There are no oranges in the basket.
+sentences/B2_Q08_ans.mp3            |   51468 B | There aren't any oranges in the basket.
+vocabulary/v_91b07b3169.mp3         |   21231 B | oranges
+vocabulary/v_0f6cdb621b.mp3         |   18831 B | basket
+questions/B3_Q01.mp3                |   38024 B | Is there a cooker in the kitchen?
+vocabulary/v_1872ecb7cb.mp3         |   17871 B | cooker
+questions/B3_Q02.mp3                |   43784 B | Are there two bathrooms in your house?
+vocabulary/v_f2ad7c4068.mp3         |   20751 B | bathrooms
+questions/B3_Q03.mp3                |   34664 B | Is this Lan's bedroom?
+options/B3_Q03_A.mp3                |   34664 B | Is this Lan's bedroom?
+options/B3_Q03_B.mp3                |   34184 B | Is that Lan's bedroom?
+options/B3_Q03_C.mp3                |   35624 B | Is this Lan's bathroom?
+options/B3_Q03_D.mp3                |   45224 B | Is this Lan's brother's bedroom?
+questions/B3_Q04.mp3                |   39944 B | Is there a fridge in the kitchen?
+options/B3_Q04_A.mp3                |   24584 B | Yes, there are.
+options/B3_Q04_B.mp3                |   24584 B | Yes, there is.
+options/B3_Q04_C.mp3                |   25064 B | It is a fridge.
+options/B3_Q04_D.mp3                |   27944 B | Next to the sofa.
+vocabulary/v_2be977f3ff.mp3         |   17381 B | fridge
+vocabulary/v_9810784ce1.mp3         |   16911 B | Hoa
+questions/B3_Q05.mp3                |   26504 B | Where is the lamp?
+sentences/B3_Q05_ans.mp3            |   26508 B | Where is the lamp?
+vocabulary/v_567904efe9.mp3         |   14031 B | where
+questions/B3_Q06.mp3                |   32264 B | Who is your best friend?
+sentences/B3_Q06_ans.mp3            |   32268 B | Who is your best friend?
+vocabulary/v_db82206b1d.mp3         |   15471 B | best
+vocabulary/v_53d670af9b.mp3         |   14991 B | who
+vocabulary/v_3af00c6cad.mp3         |   16911 B | friend
+questions/B3_Q07.mp3                |   38984 B | What are your classmates doing?
+sentences/B3_Q07_ans.mp3            |   38988 B | What are your classmates doing?
+vocabulary/v_a203b37a79.mp3         |   21711 B | classmates
+questions/B4_Q01.mp3                |   46664 B | My favourite subject is science.
+sentences/B4_Q01_ans.mp3            |   46668 B | My favourite subject is science.
+vocabulary/v_914b0d3f5a.mp3         |   19311 B | favourite
+vocabulary/v_b5e3374e43.mp3         |   20751 B | subject
+vocabulary/v_fb5c7f9bb4.mp3         |   18831 B | science
+questions/B4_Q02.mp3                |   45224 B | Minh is never late for class.
+sentences/B4_Q02_ans.mp3            |   45228 B | Minh is never late for class.
+vocabulary/v_c7561db7a4.mp3         |   15951 B | never
+vocabulary/v_c92f1d1f26.mp3         |   14031 B | Minh
+vocabulary/v_f2c67381db.mp3         |   15471 B | late
+vocabulary/v_d55669822f.mp3         |   14991 B | for
+vocabulary/v_a2f2ed4f8e.mp3         |   16414 B | class
+questions/B4_Q03.mp3                |   46184 B | There is a sofa in the living room.
+sentences/B4_Q03_ans.mp3            |   46188 B | There is a sofa in the living room.
+vocabulary/v_0cc175b9c0.mp3         |   13061 B | a
+vocabulary/v_595201ede4.mp3         |   24591 B | living room
+questions/B4_Q04.mp3                |   41864 B | There are two pictures on the wall.
+sentences/B4_Q04_ans.mp3            |   41868 B | There are two pictures on the wall.
+questions/B4_Q05.mp3                |   32744 B | This is Lan's desk.
+sentences/B4_Q05_ans.mp3            |   32748 B | This is Lan's desk.
+questions/B4_Q06.mp3                |   40904 B | My parents' room is upstairs.
+sentences/B4_Q06_ans.mp3            |   40908 B | My parents' room is upstairs.
+vocabulary/v_2b3dbc5582.mp3         |   20271 B | parents'
+vocabulary/v_e0e3c86472.mp3         |   21231 B | upstairs
+questions/B4_Q07.mp3                |   47624 B | The bookshelf is next to the sofa.
+sentences/B4_Q07_ans.mp3            |   47628 B | The bookshelf is next to the sofa.
+vocabulary/v_c9e244f799.mp3         |   22191 B | next to
+vocabulary/v_b75624ce7f.mp3         |   17871 B | bookshelf
+questions/B4_Q08.mp3                |   43784 B | My classmate is very careful.
+sentences/B4_Q08_ans.mp3            |   43788 B | My classmate is very careful.
+vocabulary/v_4623a63aa0.mp3         |   19311 B | careful
+vocabulary/v_f016441d00.mp3         |   16911 B | very
+questions/B4_Q09.mp3                |   51464 B | The railway station is on your left.
+sentences/B4_Q09_ans.mp3            |   51468 B | The railway station is on your left.
+vocabulary/v_0edf49df27.mp3         |   20751 B | railway
+vocabulary/v_e8ed3f2846.mp3         |   20751 B | station
+questions/B4_Q10.mp3                |   47624 B | There are a few islands near the coast.
+sentences/B4_Q10_ans.mp3            |   47628 B | There are a few islands near the coast.
+vocabulary/v_d32356ae23.mp3         |   17871 B | a few
+vocabulary/v_13f7a2a09e.mp3         |   19791 B | islands
+vocabulary/v_756d153ba8.mp3         |   16431 B | coast
+questions/B4_Q11.mp3                |   50024 B | There are some peach flowers on the table.
+sentences/B4_Q11_ans.mp3            |   50028 B | There are some peach flowers on the table.
+questions/B4_Q12.mp3                |   47144 B | This is a custom in our family.
+sentences/B4_Q12_ans.mp3            |   47148 B | This is a custom in our family.
+vocabulary/v_8b90358078.mp3         |   19791 B | custom
+vocabulary/v_0d3fda0bdb.mp3         |   16911 B | family
+questions/B4_Q13.mp3                |   91784 B | We have some peach flowers in the living room for the Tet holiday.
+sentences/B4_Q13_ans.mp3            |   90828 B | There are some peach flowers in the living room for the Tet holiday.
+vocabulary/v_129cc883df.mp3         |   14031 B | Tet
+vocabulary/v_79d8e34081.mp3         |   19791 B | holiday
+questions/B4_Q14.mp3                |   86504 B | We have some special food for our relatives on New Year's Eve.
+sentences/B4_Q14_ans.mp3            |   82188 B | There is some special food for our relatives on New Year's Eve.
+vocabulary/v_0bd6506986.mp3         |   18351 B | special
+vocabulary/v_62506be34d.mp3         |   15951 B | food
+vocabulary/v_e5e157178e.mp3         |   21711 B | relatives
+vocabulary/v_a25fe3c12b.mp3         |   16431 B | Year's
+vocabulary/v_fa6a91ef9b.mp3         |   13071 B | Eve
+questions/B4_Q15.mp3                |   44744 B | My classroom has thirty desks.
+sentences/B4_Q15_ans.mp3            |   52428 B | There are thirty desks in my classroom.
+vocabulary/v_3309a7a794.mp3         |   15941 B | has
+vocabulary/v_1a3161e2dd.mp3         |   16911 B | thirty
+vocabulary/v_5b95846bde.mp3         |   16911 B | desks
+questions/B4_Q16.mp3                |   41384 B | The cat is behind the sofa.
+sentences/B4_Q16_ans.mp3            |   42828 B | The sofa is in front of the cat.
+vocabulary/v_d077f244de.mp3         |   13551 B | cat
+vocabulary/v_9da3be8f92.mp3         |   18341 B | behind
+questions/B5_Q01.mp3                |   40904 B | There is some apples on the table.
+options/B5_Q01_B.mp3                |   14981 B | some
+options/B5_Q01_C.mp3                |   17861 B | apples
+options/B5_Q01_D.mp3                |   22661 B | on the table
+sentences/B5_Q01_fixed.mp3          |   39950 B | There are some apples on the table.
+vocabulary/v_daeccf0ad3.mp3         |   17861 B | apples
+questions/B5_Q02.mp3                |   43784 B | There is not some milk in the fridge.
+options/B5_Q02_A.mp3                |   18341 B | is not
+options/B5_Q02_C.mp3                |   13541 B | in
+options/B5_Q02_D.mp3                |   17381 B | fridge
+sentences/B5_Q02_fixed.mp3          |   44750 B | There is not any milk in the fridge.
+vocabulary/v_ecbdb882ae.mp3         |   15471 B | milk
+questions/B5_Q03.mp3                |   37544 B | She doesn't like school lunch.
+vocabulary/v_9eb0d040ef.mp3         |   14492 B | She
+vocabulary/v_be1ab1632e.mp3         |   16431 B | like
+vocabulary/v_7516c3b355.mp3         |   16901 B | school
+vocabulary/v_bba63abce2.mp3         |   16431 B | lunch
+questions/B5_Q04.mp3                |   44264 B | Do you play football after school?
+vocabulary/v_639bae9ac6.mp3         |   13551 B | you
+vocabulary/v_a3b34c0871.mp3         |   16901 B | play
+vocabulary/v_37b4e2d829.mp3         |   18337 B | football
+vocabulary/v_632a2406bb.mp3         |   17391 B | after
+questions/B5_Q05.mp3                |   38984 B | Does Minh have science today?
+questions/B5_Q06.mp3                |   38504 B | How often do you have English?
+vocabulary/v_db88a0257c.mp3         |   14031 B | How
+vocabulary/v_fd168b4a17.mp3         |   16901 B | often
+vocabulary/v_ba0a6ddd94.mp3         |   17856 B | English
+questions/B5_Q07.mp3                |   58664 B | Does Mai usually help her mother after dinner?
+vocabulary/v_2b28587f6d.mp3         |   14991 B | Mai
+vocabulary/v_4a1dbf51be.mp3         |   19296 B | usually
+vocabulary/v_657f8b8da6.mp3         |   16911 B | help
+vocabulary/v_a43b4caa46.mp3         |   13071 B | her
+vocabulary/v_6ee6a213cb.mp3         |   13071 B | mother
+vocabulary/v_ad5acdface.mp3         |   17871 B | dinner
+questions/B5_Q08.mp3                |   36104 B | Nam doesn't like Maths.
+options/B5_Q08_A.mp3                |   33224 B | Nam isn't like Maths.
+options/B5_Q08_B.mp3                |   36104 B | Nam doesn't like Maths.
+options/B5_Q08_C.mp3                |   33224 B | Nam don't like Maths.
+options/B5_Q08_D.mp3                |   35144 B | Nam doesn't likes Maths.
+vocabulary/v_22c78aadb8.mp3         |   15951 B | Nam
+vocabulary/v_d939e7a6b1.mp3         |   16911 B | Maths
+questions/B5_Q09.mp3                |   39944 B | How often do you read books?
+options/B5_Q09_A.mp3                |   39944 B | How often do you read books?
+options/B5_Q09_B.mp3                |   39464 B | How often are you read books?
+options/B5_Q09_C.mp3                |   40904 B | How often you do read books?
+options/B5_Q09_D.mp3                |   39944 B | How often does you read books?
+vocabulary/v_ecae13117d.mp3         |   15951 B | read
+vocabulary/v_7d8949bcbf.mp3         |   14501 B | books
+questions/B5_Q10.mp3                |   43784 B | Do you have any red envelopes?
+options/B5_Q10_A.mp3                |   43784 B | Do you have any red envelopes?
+options/B5_Q10_B.mp3                |   47624 B | Do you have some red envelopes any?
+options/B5_Q10_C.mp3                |   41864 B | Are you have any red envelopes?
+options/B5_Q10_D.mp3                |   43784 B | Do you any have red envelopes?
+vocabulary/v_bda9643ac6.mp3         |   13071 B | red
+vocabulary/v_b3320b825e.mp3         |   20751 B | envelopes
+questions/B5_Q11.mp3                |   73064 B | The art gallery is next to the famous cathedral.
+options/B5_Q11_A.mp3                |   73064 B | The art gallery is next to the famous cathedral.
+options/B5_Q11_B.mp3                |   71624 B | The art gallery is next the famous cathedral.
+options/B5_Q11_C.mp3                |   78344 B | The art gallery is next at the famous cathedral.
+options/B5_Q11_D.mp3                |   73544 B | The art gallery next to is the famous cathedral.
+vocabulary/v_2c5f64ab07.mp3         |   14991 B | art
+vocabulary/v_2767cc3ede.mp3         |   17871 B | gallery
+vocabulary/v_8d0b660470.mp3         |   18351 B | famous
+vocabulary/v_6a60142718.mp3         |   20271 B | cathedral
+questions/B5_Q12.mp3                |   61544 B | This square is more modern than the old square.
+options/B5_Q12_A.mp3                |   46664 B | This square modern than the old square.
+options/B5_Q12_B.mp3                |   61544 B | This square is more modern than the old square.
+options/B5_Q12_C.mp3                |   56264 B | This square is moderner than the old square.
+options/B5_Q12_D.mp3                |   59144 B | This square is most modern than the old square.
+vocabulary/v_2fc01ec765.mp3         |   17391 B | square
+vocabulary/v_ae74ea4e2e.mp3         |   17391 B | modern
+vocabulary/v_149603e6c0.mp3         |   14991 B | old

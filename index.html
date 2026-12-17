@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mục Lục Ôn Thi Học Kỳ I – Tiếng Anh Lớp 6</title>
+  <style>
+    @font-face {
+      font-family: "UTM Avo";
+      src: url("Present_Simple_To_Be/fonts/UTM_Avo.ttf") format("truetype");
+      font-weight: normal;
+      font-style: normal;
+    }
+    :root {
+      --bg: #f4f8ff;
+      --card: #ffffff;
+      --primary: #1d4ed8;
+      --primary-dark: #1e3a8a;
+      --accent: #0ea5e9;
+      --text: #1e293b;
+      --muted: #64748b;
+      --border: #dbeafe;
+      --hover-bg: #eff6ff;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "UTM Avo", "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(160deg, #eff6ff 0%, #f8fafc 55%, #ecfeff 100%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 26px 16px 46px;
+      line-height: 1.55;
+    }
+    .container {
+      max-width: 940px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 20px;
+      box-shadow: 0 12px 32px rgba(30, 58, 138, 0.08);
+      padding: 26px 34px 32px;
+    }
+    .page-header {
+      border-bottom: 2px solid var(--border);
+      padding-bottom: 16px;
+      margin-bottom: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .page-header h1 {
+      font-size: 1.55rem;
+      color: var(--primary-dark);
+      letter-spacing: 0.2px;
+    }
+    .page-header p {
+      font-size: 0.94rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+    .summary-pill {
+      background: #dbeafe;
+      color: var(--primary-dark);
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 6px 14px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .group {
+      margin-bottom: 20px;
+    }
+    .group:last-of-type {
+      margin-bottom: 6px;
+    }
+    .group-title {
+      font-size: 1.06rem;
+      font-weight: 700;
+      color: var(--primary);
+      background: #f0f7ff;
+      border-left: 4px solid var(--primary);
+      padding: 7px 12px;
+      border-radius: 6px;
+      margin-bottom: 8px;
+    }
+    ul.lesson-list {
+      list-style: none;
+      padding-left: 6px;
+    }
+    ul.lesson-list li {
+      margin-bottom: 5px;
+    }
+    ul.lesson-list a {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 8px 14px;
+      border-radius: 10px;
+      text-decoration: none;
+      color: var(--text);
+      border: 1px solid transparent;
+      transition: background 0.15s ease, border-color 0.15s ease, transform 0.12s ease;
+    }
+    ul.lesson-list a:hover {
+      background: var(--hover-bg);
+      border-color: #bfdbfe;
+      transform: translateX(3px);
+    }
+    .item-left {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      flex: 1;
+      min-width: 0;
+    }
+    .bullet {
+      color: var(--accent);
+      font-weight: 800;
+      font-size: 1.02rem;
+      flex-shrink: 0;
+    }
+    .item-title {
+      font-weight: 700;
+      color: #0f172a;
+      font-size: 0.99rem;
+    }
+    .item-desc {
+      color: var(--muted);
+      font-size: 0.87rem;
+      margin-left: 6px;
+    }
+    .item-meta {
+      font-size: 0.81rem;
+      font-weight: 700;
+      color: var(--primary);
+      background: #eff6ff;
+      border: 1px solid #dbeafe;
+      padding: 2px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .footer-note {
+      margin-top: 20px;
+      padding-top: 14px;
+      border-top: 1px dashed #cbd5e1;
+      font-size: 0.86rem;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    @media (max-width: 640px) {
+      .container { padding: 18px 16px; }
+      .page-header h1 { font-size: 1.25rem; line-height: 1.35; }
+      ul.lesson-list a { flex-direction: column; gap: 4px; }
+      .item-desc { display: block; margin-left: 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="page-header">
+      <div>
+        <h1>TRANG CHỦ – ÔN THI HỌC KỲ I TIẾNG ANH LỚP 6</h1>
+        <p>Chọn chuyên đề bên dưới để luyện tập tương tác · Âm thanh Kokoro Bella (en-US) · Từ điển offline · 100% Offline</p>
+      </div>
+      <span class="summary-pill">21 Bài học · 828+ Câu hỏi</span>
+    </header>
+
+    <!-- NHÓM I -->
+    <section class="group">
+      <h2 class="group-title">I. Thì Hiện Tại Đơn (Present Simple)</h2>
+      <ul class="lesson-list">
+        <li>
+          <a href="Present_Simple_Uses/index.html">
+            <span class="item-left">
+              <span class="bullet">✦</span>
+              <span><span class="item-title">Present Simple – Uses</span><span class="item-desc">Phân biệt 3 cách dùng: Habit / Schedule / Fact</span></span>
+            </span>
+            <span class="item-meta">10 câu</span>
+          </a>
+        </li>
+        <li>
+          <a href="Present_Simple_To_Be/index.html">
+            <span class="item-left">
+              <span class="bullet">✦</span>
+              <span><span class="item-title">Present Simple – Động từ TO BE (am / is / are)</span><span class="item-desc">Khẳng định, phủ định, nghi vấn, sửa lỗi</span></span>
+            </span>
+            <span class="item-meta">5 bài · 58 câu</span>
+          </a>
+        </li>
+        <li>
+          <a href="Present_Simple_HT_Don/index.html">
+            <span class="item-left">
+              <span class="bullet">✦</span>
+              <span><span class="item-title">Present Simple – Động từ thường</span><span class="item-desc">V / V-s/es, do / does, don't / doesn't, phân biệt To Be</span></span>
+            </span>
+            <span class="item-meta">7 bài · 77 câu</span>
+          </a>
+        </li>
+        <li>
+          <a href="quy-tac%20s-es/index.html">
+            <span class="item-left">
+              <span class="bullet">✦</span>
+              <span><span class="item-title">Quy tắc thêm -s / -es</span><span class="item-desc">Thần chú "ÔNG SAU CHẠY XE SH ZỎM!" &amp; phụ âm + y</span></span>
+            </span>
+            <span class="item-meta">4 bài · 56 câu</span>
+          </a>
+        </li>
+        <li>
+          <a href="Adverbs%20of%20frequency/index.html">
+            <span class="item-left">
+              <span class="bullet">✦</span>
+              <span><span class="item-title">Trạng từ chỉ tần suất (Adverbs of Frequency)</span><span class="item-desc">always, usually, often, sometimes, rarely, never</span></span>
+            </span>
+            <span class="item-meta">5 bài · 32 câu</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- NHÓM II -->
+    <section class="group">
+      <h2 class="group-title">II. Thì Hiện Tại Tiếp Diễn &amp; Phân Biệt Hai Thì</h2>
+      <ul class="lesson-list">
+        <li>
+          <a href="Present-continuous-use-form/index.html">
+            <span class="item-left">
+              <span class="bullet">✦</span>
+              <span><span class="item-title">Present Continuous – Cách dùng &amp; Công thức</span><span class="item-desc">S + am/is/are + V-ing, dấu hiệu now, at the moment, Look!</span></span>
+            </span>
+            <span class="item-meta">5 bài · 46 câu</span>
+          </a>
+        </li>
+        <li>
+          <a href="Present%20continuous%20-%20simple%20present/index.html">
+            <span class="item-left">
+              <span class="bullet">✦</span>
+              <span><span class="item-title">Present Continuous vs. Present Simple</span><span class="item-desc">Phân biệt hành động thường xuyên với hành động đang diễn ra</span></span>
+            </span>
+            <span class="item-meta">3 bài · 27 câu</span>
+          </a>
+        </li>
+        <li>
+          <a href="Present%20continuous%20-%20simple%20present/sort-the-time.html">
+            <span class="item-left">
+              <span class="bullet">✦</span>
+              <span><span class="item-title">Sort the Time – Which Tense?</span><span class="item-desc">Trò chơi phân loại dấu hiệu thời gian Hiện tại đơn / Hiện tại tiếp diễn</span></span>
+            </span>
+            <span class="item-meta">Mini Game</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- NHÓM III -->
+    <section class="group">
+      <h2 class="group-title">III. Cấu Trúc Câu, Vị Trí, Sở Hữu Cách, So Sánh &amp; Miêu Tả</h2>
+      <ul class="lesson-list">
+        <li>
+          <a href="there-is-are/index.html">
+            <span class="item-left">
+              <span class="bullet">✦</span>
+              <span><span class="item-title">There is / There are</span><span class="item-desc">Khẳng định, phủ định, nghi vấn &amp; viết lại với have/has</span></span>
+            </span>
+            <span class="item-meta">6 bài · 52 câu</span>
+          </a>
+        </li>
+        <li>
+          <a href="Prepositions%20of%20place/index.html">
+            <span class="item-left">
+              <span class="bullet">✦</span>
+              <span><span class="item-title">Giới từ chỉ vị trí (Prepositions of Place)</span><span class="item-desc">in, on, under, next to, behind, in front of, between, opposite</span></span>
+            </span>
+            <span class="item-meta">5 bài · 32 câu</span>
+          </a>
+        </li>
+        <li>
+          <a href="Possessive%20case/index.html">
+            <span class="item-left">
+              <span class="bullet">✦</span>
+              <span><span class="item-title">Sở hữu cách (Possessive Case)</span><span class="item-desc">Quy tắc thêm 's và dấu ' sau danh từ số ít / số nhiều</span></span>
+            </span>
+            <span class="item-meta">5 bài · 50 câu</span>
+          </a>
+        </li>
+        <li>
+          <a href="Comparative-Adjectives/index.html">
+            <span class="item-left">
+              <span class="bullet">✦</span>
+              <span><span class="item-title">So sánh hơn (Comparative Adjectives)</span><span class="item-desc">Tính từ ngắn (-er + than), tính từ dài (more + adj + than) &amp; bất quy tắc</span></span>
+            </span>
+            <span class="item-meta">6 bài · 54 câu</span>
+          </a>
+        </li>
+        <li>
+          <a href="cau-truc-ho-tro/index.html">
+            <span class="item-left">
+              <span class="bullet">✦</span>
+              <span><span class="item-title">Cấu trúc bổ trợ thường gặp</span><span class="item-desc">Like/Love/Enjoy + V-ing &amp; Câu rủ rê (Let's, How about, Why don't we, Shall we)</span></span>
+            </span>
+            <span class="item-meta">5 bài · 41 câu</span>
+          </a>
+        </li>
+        <li>
+          <a href="mieu-ta-nguoi/index.html">
+            <span class="item-left">
+              <span class="bullet">✦</span>
+              <span><span class="item-title">Cấu trúc miêu tả người (Ngoại hình &amp; Tính cách)</span><span class="item-desc">What is she like? / What does she look like? / be + adj / have + N</span></span>
+            </span>
+            <span class="item-meta">5 bài · 46 câu</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- NHÓM IV -->
+    <section class="group">
+      <h2 class="group-title">IV. Danh Từ, Lượng Từ &amp; Động Từ Khuyết Thiếu</h2>
+      <ul class="lesson-list">
+        <li>
+          <a href="countable%20%26%20uncountable-noun/index.html">
+            <span class="item-left">
+              <span class="bullet">✦</span>
+              <span><span class="item-title">Danh từ đếm được &amp; không đếm được</span><span class="item-desc">a/an/the, How many / How much, many/much, a few/a little</span></span>
+            </span>
+            <span class="item-meta">5 bài · 48 câu</span>
+          </a>
+        </li>
+        <li>
+          <a href="luong-tu/index.html">
+            <span class="item-left">
+              <span class="bullet">✦</span>
+              <span><span class="item-title">Lượng từ thường gặp (Quantifiers)</span><span class="item-desc">many, much, a few, few, a little, little, several, a lot of</span></span>
+            </span>
+            <span class="item-meta">4 bài · 27 câu</span>
+          </a>
+        </li>
+        <li>
+          <a href="some-any/index.html">
+            <span class="item-left">
+              <span class="bullet">✦</span>
+              <span><span class="item-title">Lượng từ Some / Any</span><span class="item-desc">Khẳng định, phủ định, nghi vấn &amp; lời mời/yêu cầu lịch sự</span></span>
+            </span>
+            <span class="item-meta">4 bài · 33 câu</span>
+          </a>
+        </li>
+        <li>
+          <a href="Must-Mustnt/index.html">
+            <span class="item-left">
+              <span class="bullet">✦</span>
+              <span><span class="item-title">Động từ khuyết thiếu Must / Mustn't</span><span class="item-desc">Bắt buộc, cấm đoán &amp; phân biệt với have to / don't have to</span></span>
+            </span>
+            <span class="item-meta">4 bài · 28 câu</span>
+          </a>
+        </li>
+        <li>
+          <a href="should-shouldn/index.html">
+            <span class="item-left">
+              <span class="bullet">✦</span>
+              <span><span class="item-title">Động từ khuyết thiếu Should / Shouldn't</span><span class="item-desc">Đưa ra lời khuyên nên làm / không nên làm</span></span>
+            </span>
+            <span class="item-meta">4 bài · 27 câu</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- NHÓM V -->
+    <section class="group">
+      <h2 class="group-title">V. Phát Âm, Trọng Âm &amp; Luyện Tập Tổng Hợp</h2>
+      <ul class="lesson-list">
+        <li>
+          <a href="Pronunciation-and-Stress/index.html">
+            <span class="item-left">
+              <span class="bullet">✦</span>
+              <span><span class="item-title">Pronunciation &amp; Stress (Phát âm &amp; Trọng âm)</span><span class="item-desc">Tổng hợp bài tập phát âm và trọng âm Units 1–6</span></span>
+            </span>
+            <span class="item-meta">84 câu</span>
+          </a>
+        </li>
+        <li>
+          <a href="PRACTICE%E2%80%93%20READING%20%26%20WRITING/PRACTICE%E2%80%93%20READING%20%26%20WRITING.html">
+            <span class="item-left">
+              <span class="bullet">✦</span>
+              <span><span class="item-title">Practice – Reading &amp; Writing (Ôn thi HK1 Tổng hợp)</span><span class="item-desc">Luyện tập tổng hợp &amp; Đọc hiểu chạy chữ karaoke</span></span>
+            </span>
+            <span class="item-meta">Tổng hợp</span>
+          </a>
+        </li>
+      </ul>
+    </section>
+
+    <footer class="footer-note">
+      <span>💡 Trong mọi bài học, bấm nút <strong>📚 MỤC LỤC</strong> (hoặc <strong>🏠 HOME</strong> ở màn hình chính bài học) để quay lại trang này.</span>
+      <span>Chạy 100% Offline · Tiếng Anh 6 HK1</span>
+    </footer>
+  </div>
+</body>
+</html>
